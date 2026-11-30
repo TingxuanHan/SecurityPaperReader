@@ -1,8 +1,103 @@
 # Security Paper Reader
 
-自动抓取并总结安全相关论文。更新时间：2026-11-29 11:08 Asia/Shanghai
+自动抓取并总结安全相关论文。更新时间：2026-11-30 11:36 Asia/Shanghai
 
 ## 今日论文
+
+### [SudoBench: A Contextual Authorization Benchmark for LLM Agents](https://arxiv.org/abs/2611.35886v1)
+
+**作者**：Vincent Siu, Tianneng Shi, Shangding Gu, Zhun Wang, Dawn Song, Chenguang Wang
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-11-26 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.35886v1)
+
+**摘要总结**：LLM agents act for users on content that other parties wrote.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-ai` `cs-cr`
+
+---
+
+### [ReSAT: Training LLMs Resistant against Refusal Ablation Attacks](https://arxiv.org/abs/2611.35313v1)
+
+**作者**：Yikun Zong, Yarin Gal, Lin Li
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-11-25 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.35313v1)
+
+**摘要总结**：Open-weight language models allow downstream users to modify internal computations as well as prompts, creating a distinct challenge for preserving learned safeguards.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-lg`
+
+---
+
+### [Clustering-Based Stateful Defences Won't Prevent Iterative Jailbreaking](https://arxiv.org/abs/2611.35163v1)
+
+**作者**：Ivan Sabolić, Advik Raj Basani, Jasmijn Remmers, Rich Barton-Cooper, Yarin Gal, Eric Winsor, Xander Davies
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-11-25 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.35163v1)
+
+**摘要总结**：AI model providers use classifiers to block jailbreak attempts.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-ai` `cs-lg`
+
+---
+
+### [Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems](https://arxiv.org/abs/2611.35150v1)
+
+**作者**：Vishnu Asutosh Dasu, Lilit Avetisyan, Jorge Guajardo, Gang Tan
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-11-25 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.35150v1)
+
+**摘要总结**：AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-ai`
+
+---
+
+### [Conf-Guard: Dynamic Multi-Turn Jailbreak Detection with Conformal Guarantees](https://arxiv.org/abs/2611.35088v1)
+
+**作者**：Kevin Zhang, Dae Yon Hwang, Gabriel Loaiza-Ganem
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-11-25 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.35088v1)
+
+**摘要总结**：As the applications of large language models (LLMs) expand to critical domains, their capacity for abstention becomes increasingly vital.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-lg` `cs-ai` `stat-ml`
+
+---
 
 ### [Latent-in-the-Middle: On the Security of Cross-Model Latent Communication in Multi-Agent Systems](https://arxiv.org/abs/2611.34278v1)
 
@@ -115,6 +210,25 @@
 **推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
 
 `cs-cv`
+
+---
+
+### [A Layered Input-Output Defense for Open-Weight Language Models under Adaptive Jailbreak Attack](https://arxiv.org/abs/2611.35031v1)
+
+**作者**：Yousef Bayoumi, Roozbeh Razavi-Far, Ehsan Hallaji
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-11-24 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.35031v1)
+
+**摘要总结**：Defenses that rewrite a language model's prompt or check its response are cheap and usually evaluated against a fixed set of attack prompts.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-ai`
 
 ---
 
@@ -1407,117 +1521,3 @@
 **推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
 
 `cs-cr`
-
----
-
-### [Between Rigor and Reality: How AI Safety Benchmark Developers Understand Benchmark Use and Maintenance](https://arxiv.org/abs/2611.18930v1)
-
-**作者**：Megan Li, Ningjing Tang, Christopher Stewart, Hoda Heidari, Hong Shen
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-11-13 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.18930v1)
-
-**摘要总结**：Safety benchmarks are cited as the primary tool to understand the risks posed by generative AI (GenAI) systems, yet growing evidence suggests they often fail to meet the needs of real-world safety evaluation.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-ai` `cs-cy` `cs-hc` `cs-se`
-
----
-
-### [LLMs are Vulnerable to Malicious Requests with Indistinguishable Intent](https://arxiv.org/abs/2611.17818v1)
-
-**作者**：Wenzhuo Xu, Zonghao Ying, Deyue Zhang, Dongdong Yang, Xiangzheng Zhang, Quanchen Zou
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-11-13 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.17818v1)
-
-**摘要总结**：Jailbreak attacks can circumvent the safety mechanisms of Large Language Models (LLMs) and lead to the generation of harmful or policy-violating content.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cr`
-
----
-
-### [Representational Geometry as a Diagnostic for Adversarial Robustness](https://arxiv.org/abs/2611.17684v1)
-
-**作者**：Brandon Ismalej, Alex Cloninger, Gal Mishne
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-11-13 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.17684v1)
-
-**摘要总结**：Adversarial training is a common technique for making neural networks more robust to small, intentionally crafted input perturbations, and robustness is commonly measured through accuracy under attack.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-lg` `cs-cr`
-
----
-
-### [Only as Safe as the Weakest Agent: A Break That Appears Only When the System Is Multi-Agent](https://arxiv.org/abs/2611.17520v1)
-
-**作者**：Keegan Wang, Anantika Mannby
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-11-12 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.17520v1)
-
-**摘要总结**：Major industry multi-agent systems like Codex and Claude Code can be broken by attacks that have long been unsuccessful against modern frontier models.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-ma` `cs-ai`
-
----
-
-### [Creating Steering Vectors via Input Optimisation](https://arxiv.org/abs/2611.17481v1)
-
-**作者**：Batuhan Akar
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-11-12 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.17481v1)
-
-**摘要总结**：Activation steering influences a language model's behaviour by adding a steering vector to its residual stream during generation, but it requires white-box access to modify the hidden states at every generation step.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cl` `cs-lg`
-
----
-
-### [Alignment with Reflect-Reasoning: Learning How To Follow Principles](https://arxiv.org/abs/2611.17398v1)
-
-**作者**：Henry Bell, Caroline Zhang, Dhaval Potdar, Mohammed Mobasserul Haque, Brandon Fain
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-11-12 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.17398v1)
-
-**摘要总结**：The appropriate governing norms and principles for the alignment of Large Language Models (LLMs) often depend on cultural context and deployment application.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-lg`
