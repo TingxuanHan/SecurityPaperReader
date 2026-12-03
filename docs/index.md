@@ -1,6 +1,6 @@
 # Security Paper Reader
 
-自动抓取并总结安全相关论文。更新时间：2026-12-03 01:40 Asia/Shanghai
+自动抓取并总结安全相关论文。更新时间：2026-12-04 05:39 Asia/Shanghai
 
 ## 今日论文
 
@@ -162,13 +162,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-01 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.00864v1)
 
-**摘要总结**：暂无
+**摘要总结**：LLM assistants are being proposed to turn data-release requests into differential privacy (DP) configurations: the mechanism, sensitivity, noise scale and privacy budget.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-ai`
 
 ---
 
@@ -178,13 +181,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-01 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.00836v1)
 
-**摘要总结**：暂无
+**摘要总结**：Emerging code vulnerability detection agents (VDAs) enhance conventional LLM-based vulnerability detectors (LLM-VDs) by using tools to acquire program structure, non-local context, or vulnerability knowledge, enabling reasoning beyond initial prompts.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr`
 
 ---
 
@@ -194,13 +200,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-01 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.00787v1)
 
-**摘要总结**：暂无
+**摘要总结**：Activation steering controls the behavior of large language models (LLMs) by intervening in their internal activations.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-lg`
 
 ---
 
@@ -210,13 +219,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-11-30 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.00409v1)
 
-**摘要总结**：暂无
+**摘要总结**：Can a fact verifier lose the evidence for a conclusion even when the relevant abstract stays in view?
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-ai` `cs-db` `cs-ir` `cs-lg`
 
 ---
 
@@ -226,13 +238,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-11-30 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.00254v1)
 
-**摘要总结**：暂无
+**摘要总结**：Defenses against jailbreak and prompt injection attacks on large language models are compared by their attack success rates, which mean little if the paper does not say how they were measured.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cl`
 
 ---
 
@@ -242,13 +257,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-11-30 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.00222v1)
 
-**摘要总结**：暂无
+**摘要总结**：Two published measures disagree on how adversarial training affects superposition, one finding that it falls and the other that it rises; each is used to judge the degree to which robust models are interpretable.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-lg` `cs-ai`
 
 ---
 
@@ -296,13 +314,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-11-30 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.41870v2)
 
-**摘要总结**：暂无
+**摘要总结**：Linear probes on frozen language model activations cheaply monitor safety, truthfulness, and prompt injection, yet require retraining across model upgrades.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-lg` `cs-cl` `cs-cr`
 
 ---
 
@@ -350,13 +371,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-11-30 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.00092v1)
 
-**摘要总结**：暂无
+**摘要总结**：Artificial intelligence systems are growing increasingly vulnerable to data-level threats, where even a handful of malicious entries can silently compromise an entire pipeline.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr`
 
 ---
 
