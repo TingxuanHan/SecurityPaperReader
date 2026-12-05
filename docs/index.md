@@ -1,6 +1,6 @@
 # Security Paper Reader
 
-自动抓取并总结安全相关论文。更新时间：2026-12-04 19:08 Asia/Shanghai
+自动抓取并总结安全相关论文。更新时间：2026-12-05 11:43 Asia/Shanghai
 
 ## 今日论文
 
@@ -162,13 +162,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-02 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.04159v1)
 
-**摘要总结**：暂无
+**摘要总结**：The growing use of machine learning in safety-critical settings heightens vulnerability to adversarial attacks.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-lg`
 
 ---
 
@@ -178,13 +181,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-02 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.03862v1)
 
-**摘要总结**：暂无
+**摘要总结**：Developers cannot yet guarantee that AI systems will always behave as intended, and recent incidents show that they sometimes do not.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-ai`
 
 ---
 
@@ -194,13 +200,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-02 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.03697v2)
 
-**摘要总结**：暂无
+**摘要总结**：Multi-agent software engineering increasingly relies on specialized agents to generate, review, and validate code, creating redundancy when the same program is processed across different contexts.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr`
 
 ---
 
@@ -210,13 +219,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-02 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.03021v1)
 
-**摘要总结**：暂无
+**摘要总结**：Internal-state probes can flag hallucinations, unsafe outputs, and prompt injections while an LLM is still generating, at a fraction of the cost of text judges.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-lg` `cs-dc`
 
 ---
 
@@ -226,13 +238,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-01 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.02676v1)
 
-**摘要总结**：暂无
+**摘要总结**：Camera-based autonomous systems rely on dense perception models that jointly estimate motion, geometry, and semantics from video.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cv`
 
 ---
 
@@ -242,13 +257,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-01 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.04420v1)
 
-**摘要总结**：暂无
+**摘要总结**：AI alignment is commonly framed as a fixed target: an AI system learns what people want and then optimizes for it.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-ai` `cs-ma`
 
 ---
 
@@ -714,13 +732,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-11-30 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.40302v1)
 
-**摘要总结**：暂无
+**摘要总结**：Multimodal large reasoning (MLRMs) models can reason over images and text, but remain vulnerable to multimodal jailbreaks.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cv`
 
 ---
 
@@ -730,13 +751,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-11-30 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.40293v1)
 
-**摘要总结**：暂无
+**摘要总结**：Content Warning: this research paper includes hostile or harmful model outputs.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cv`
 
 ---
 
