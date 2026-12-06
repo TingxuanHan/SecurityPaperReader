@@ -1,6 +1,6 @@
 # Security Paper Reader
 
-自动抓取并总结安全相关论文。更新时间：2026-12-05 11:43 Asia/Shanghai
+自动抓取并总结安全相关论文。更新时间：2026-12-06 11:22 Asia/Shanghai
 
 ## 今日论文
 
@@ -770,13 +770,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-11-29 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.40097v1)
 
-**摘要总结**：暂无
+**摘要总结**：A model trained to represent a community's judgments depends on who is asked to evaluate which items.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-gt` `cs-cl` `cs-ma`
 
 ---
 
@@ -786,13 +789,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-11-29 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.39420v1)
 
-**摘要总结**：暂无
+**摘要总结**：Coding agents use auto mode to delegate some approval decisions to permission checkers, reducing the need for repeated user confirmation.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-ai` `cs-cr` `cs-lg`
 
 ---
 
@@ -802,13 +808,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-11-28 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.39112v1)
 
-**摘要总结**：暂无
+**摘要总结**：Tool-integrated large language model (LLM) agents enable functionalities such as accessing information, managing databases, and sending emails.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr`
 
 ---
 
@@ -818,13 +827,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-11-28 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.38925v1)
 
-**摘要总结**：暂无
+**摘要总结**：Instruction-tuned language models refuse a harmful request written in Arabic or Hindi script and answer the same request written in Latin letters.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cl` `cs-ai` `cs-cr`
 
 ---
 
@@ -834,13 +846,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-11-28 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.38450v1)
 
-**摘要总结**：暂无
+**摘要总结**：We introduce a simple yet powerful jailbreak framework for LLMs: Jailbreaking with Alignment Research Context (JARC).
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-lg` `cs-cr`
 
 ---
 
@@ -850,13 +865,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-11-28 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.38407v1)
 
-**摘要总结**：暂无
+**摘要总结**：Safety in frontier artificial intelligence is now defined largely by the frameworks that developers write for their own models, and increasingly by laws that require those frameworks to be published and followed.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cy` `cs-ai`
 
 ---
 
@@ -866,13 +884,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-11-27 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.38261v1)
 
-**摘要总结**：暂无
+**摘要总结**：Language models are being proposed for assessing aviation NOTAMs, which carry coded fields (the Q line) and a free text field (Item E).
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-ai`
 
 ---
 
@@ -882,13 +903,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-11-27 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.37511v1)
 
-**摘要总结**：暂无
+**摘要总结**：Autonomous artificial intelligence systems sometimes pursue goals their developers did not intend.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-ai` `cs-lg`
 
 ---
 
