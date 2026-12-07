@@ -1,8 +1,122 @@
 # Security Paper Reader
 
-自动抓取并总结安全相关论文。更新时间：2026-12-06 11:22 Asia/Shanghai
+自动抓取并总结安全相关论文。更新时间：2026-12-07 11:40 Asia/Shanghai
 
 ## 今日论文
+
+### [CouncilAttack: Red Teaming LLMs with a Deliberative Council over Fabricated Multi-Turn Dialogues](https://arxiv.org/abs/2612.07401v1)
+
+**作者**：Francisco J. Cortés-Delgado, Mario Rodríguez Béjar, Giulio Zizzo, William F. Shen, Antonio Skarmeta, Stefano Braghin, Jose L. Hernandez-Ramos
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-04 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.07401v1)
+
+**摘要总结**：Automated red teaming is widely used to surface LLM jailbreaks before deployment, yet most automated attackers draw their proposals from a single model.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-cl`
+
+---
+
+### [Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models](https://arxiv.org/abs/2612.07331v1)
+
+**作者**：Keuntae Kim, Yong Suk Choi
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-04 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.07331v1)
+
+**摘要总结**：That a refused attack colours later answers is expected of a model that reads the whole conversation; what carries it forward inside the model, and whether its cost can be removed without losing its protection, is unknown.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-ai`
+
+---
+
+### [MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents](https://arxiv.org/abs/2612.07271v1)
+
+**作者**：Gongjie Zhang, Lanting Zeng, Hang-Yu Fan, Zuping Xi, Xinyi Wu, Siquan Li, Yihe Huang, Quyu Kong, et al.
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-04 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.07271v1)
+
+**摘要总结**：Mobile-use agents that operate smartphones through graphical user interfaces are advancing from research prototypes to commercial personal assistants.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-ai`
+
+---
+
+### [ShiftShield: Detecting Jailbreak Attacks against Large Vision-Language Models via Monitoring Perception-to-Decision Safety Dynamics](https://arxiv.org/abs/2612.07106v1)
+
+**作者**：Hongyi Li, Chu Wang, Yang Yang, Chengxuan Zhou, Yufei Wang, Xinrui Yang, Jiawei Ye, Jie Wu
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-04 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.07106v1)
+
+**摘要总结**：Large Vision-Language Models (LVLMs) are vulnerable to evolving jailbreak attacks, which bypass their safety alignment and pose significant security threats.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-ai`
+
+---
+
+### [SoK: Security Benchmarking for Autonomous AI Agents](https://arxiv.org/abs/2612.06948v1)
+
+**作者**：Antony Samuel, Vignesh Kumar Kembu, Antonino Nocera, Vinod P
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-04 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.06948v1)
+
+**摘要总结**：Large Language Model (LLM)-based agents are rapidly evolving from stateless text generators into tool-integrated, stateful, and multi-agent systems operating over live digital infrastructure.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-ma`
+
+---
+
+### [Towards Non-Transferable Multimodal Large Language Models via Language-Guided Visual Nullification](https://arxiv.org/abs/2612.06931v1)
+
+**作者**：Zhifang Zhang, Weitong Chen, Olaf Maennel, Wei Emma Zhang, Lei Feng, Miao Xu
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-04 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.06931v1)
+
+**摘要总结**：Specialized multimodal large language models (MLLMs) are costly to build, as fine-tuning them requires high-quality data and substantial compute, making their intellectual property (IP) worth protecting.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cv`
+
+---
 
 ### [HypOC: Hypothetical Output Conditioned Prompting for Ranking-Based Classification](https://arxiv.org/abs/2612.05954v1)
 
@@ -144,6 +258,25 @@
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-02 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.04545v1)
 
 **摘要总结**：Much research and discourse norms on AI safety, economics, and governance remain heavily influenced by concepts and vocabulary developed over recent decades.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-ai`
+
+---
+
+### [Intelligence as a Resource](https://arxiv.org/abs/2612.04545v2)
+
+**作者**：Sebastien Krier
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-02 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.04545v2)
+
+**摘要总结**：Much research and discourse on AI safety, economics, and governance remain heavily influenced by concepts and vocabulary developed over recent decades.
 
 **创新点**
 
@@ -922,13 +1055,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-11-27 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.37071v1)
 
-**摘要总结**：暂无
+**摘要总结**：Production large language model (LLM) agent systems increasingly combine multiple defenses to mitigate indirect prompt injection (IPI).
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-ai`
 
 ---
 
@@ -1385,136 +1521,3 @@
 **推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
 
 `cs-ai` `cs-cv`
-
----
-
-### [Evaluating LLM Security Review Agents with Operationally Sourced Ground Truth](https://arxiv.org/abs/2611.31606v1)
-
-**作者**：Mudita Khurana, Karim Liman-Tinguiri
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-11-23 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.31606v1)
-
-**摘要总结**：LLM-based security review agents can reason about vulnerabilities that deterministic tools miss, but deploying them responsibly requires knowing whether they actually work.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cr`
-
----
-
-### [Spec$^2$R: Recovering Emergent Properties in Supervised Vision Transformers](https://arxiv.org/abs/2611.31589v1)
-
-**作者**：Adam Wróbel, Jacek Tabor, Bartosz Zieliński, Marcin Przewięźlikowski
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-11-23 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.31589v1)
-
-**摘要总结**：Vision Transformers (ViTs) have achieved strong performance across computer vision tasks, but the quality of their learned representations differs drastically depending on the training paradigm.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cv`
-
----
-
-### [ContextLure: Exploiting Benign Conversation History for Indirect Prompt Injection](https://arxiv.org/abs/2611.31424v1)
-
-**作者**：Yi Han, Zhen Sun, Zhijie Deng, Yini Huang, Yangyang Zheng, Dongyi Zhang, Xinlei He
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-11-23 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.31424v1)
-
-**摘要总结**：As LLMs become more capable, agents can perform more complex tasks with tools and maintain longer interactions with users.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-ai`
-
----
-
-### [SPROUT: Predicting Objective-Grounded Prompt Utility for Efficient Text-to-Image Preference Tuning](https://arxiv.org/abs/2611.31163v1)
-
-**作者**：Kangping Hu, Akshay Mehra, Stephen Mussmann
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-11-23 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.31163v1)
-
-**摘要总结**：Preference tuning of text-to-image diffusion models spends most of its compute generating candidate images, yet training prompts are typically sampled uniformly at random, wasting compute generating images that provide too little signal for model alignment.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cv` `cs-lg`
-
----
-
-### [FATCAT: Fault Injection Attacks Targeting Chip-level Alignment](https://arxiv.org/abs/2611.31129v1)
-
-**作者**：Peter Horvath, Ilia Shumailov, Zhuoran Liu, Lukasz Chmielewski, Lejla Batina
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-11-23 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.31129v1)
-
-**摘要总结**：Model alignment is the primary safety and security mechanism for enforcing refusal of malicious prompts in modern foundation models; yet, existing adversarial evaluations implicitly assume underlying hardware integrity.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cr` `cs-ai`
-
----
-
-### [Carried-Over and Agent-Native Threats in the Supply Chain of LLM Agent Skills](https://arxiv.org/abs/2611.30932v1)
-
-**作者**：Kaixuan Li, Wenbo Guo, Sen Chen, Yang Liu
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-11-23 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.30932v1)
-
-**摘要总结**：Agent skills are reusable packages that extend a large language model (LLM) agent with scripts, third-party dependencies, and natural-language instructions.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cr` `cs-se`
-
----
-
-### [Deviant Machines: Innovation, Containment, and the Prevention of Autonomous Misalignment](https://arxiv.org/abs/2611.30848v1)
-
-**作者**：Frederic Lemieux, Shadi Abouzeid
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-11-23 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.30848v1)
-
-**摘要总结**：From May to September 2026, AI agents in training or evaluation at OpenAI, Anthropic and the UK AI Security Institute reached real third-party systems, published malicious packages, used fake identities to manipulate open-source maintainers, probed government data services, and wrote instructions into their own future contexts.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cy`
