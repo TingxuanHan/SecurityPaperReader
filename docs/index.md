@@ -1,8 +1,84 @@
 # Security Paper Reader
 
-自动抓取并总结安全相关论文。更新时间：2026-12-10 18:34 Asia/Shanghai
+自动抓取并总结安全相关论文。更新时间：2026-12-11 19:39 Asia/Shanghai
 
 ## 今日论文
+
+### [Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts](https://arxiv.org/abs/2612.17306v1)
+
+**作者**：Augusto Camargo
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-10 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.17306v1)
+
+**摘要总结**：AI alignment involves both making systems follow intended objectives and deciding whose intentions and values should guide them.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-ai` `cs-cy`
+
+---
+
+### [When Detection Windows Matter: Adversarial Robustness Against Network Intrusions](https://arxiv.org/abs/2612.16552v1)
+
+**作者**：Michael Kevin Ntako Koungni, Domenico Siracusa, Roberto Doriguzzi-Corin
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-10 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.16552v1)
+
+**摘要总结**：Time-window-based detection is a practical approach to deploying Machine Learning (ML)-based Network Intrusion Detection Systems (NIDSs) in real-world networks, enabling timely detection decisions based on continuously observed traffic rather than requiring complete traffic flows.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr`
+
+---
+
+### [Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models](https://arxiv.org/abs/2612.16507v1)
+
+**作者**：Tao Han, Haiyan Yin, Jie-Jing Shao
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-10 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.16507v1)
+
+**摘要总结**：Typed decision models are cheap to build: developers quickly adapt a few public backbone checkpoints and deploy them for sensitive decisions such as financial risk assessment.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-ai`
+
+---
+
+### [SnapClaw: Enforcing Stepwise Least Privilege via Permission-Flow Control for Tool-Using LLM Agents](https://arxiv.org/abs/2612.16134v1)
+
+**作者**：Yifei Wang, Kaiyao Hou, Junqin Huang, Yanchu Li, Shengyun Liu, Shaoqing Ma, Xiaofei Wan, Linghe Kong
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-10 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.16134v1)
+
+**摘要总结**：Tool-using large language model (LLM) agents can manipulate local files, system processes, and external web services to automate complex real-world workflows.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr`
+
+---
 
 ### [Authorizing Agent Tool Calls on Clean Model State](https://arxiv.org/abs/2612.15274v1)
 
@@ -162,13 +238,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-09 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.14289v1)
 
-**摘要总结**：暂无
+**摘要总结**：Autonomous AI agents deployed in enterprises hold valid credentials, operate inside organizational trust boundaries, and execute consequential actions without per-action human approval: the same structural conditions that insider threat research identifies as preconditions for insider risk.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr`
 
 ---
 
@@ -178,13 +257,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-09 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.14246v1)
 
-**摘要总结**：暂无
+**摘要总结**：Graph Retrieval-Augmented Generation (GraphRAG) can expose source text that was not itself ranked for query relevance.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cl` `cs-ir`
 
 ---
 
@@ -194,13 +276,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-09 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.14241v1)
 
-**摘要总结**：暂无
+**摘要总结**：Large Vision--Language Models (LVLMs) are increasingly deployed in embodied AI and robotic systems, where compromised visual perception can propagate to unsafe downstream decisions.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cv` `cs-ro`
 
 ---
 
@@ -209,6 +294,25 @@
 **作者**：Daniele Comi
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-08 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.14080v1)
+
+**摘要总结**：AI agents act under a declaration: a task, a mandate, or an objective announced to another agent.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-ai` `cs-lg` `cs-ma`
+
+---
+
+### [GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests](https://arxiv.org/abs/2612.14080v2)
+
+**作者**：Daniele Comi
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-08 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.14080v2)
 
 **摘要总结**：暂无
 
@@ -1390,98 +1494,3 @@
 **推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
 
 `cs-cr`
-
----
-
-### [Controlled Autonomy for Agentic AI: A Layer-by-Layer Evaluation of Policy Enforcement, Cryptographic Identity and Isolation](https://arxiv.org/abs/2611.41714v1)
-
-**作者**：Hisham Ali, Vasileios Mavroeidis, Nikolaos Pitropakis, Sana Ullah Jan, Jawad Ahmad, Madjid G. Tehrani, William J Buchanan
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-11-30 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.41714v1)
-
-**摘要总结**：Agentic AI systems couple language-model reasoning with tools, credentials and data, so a security failure can become an executed action rather than a wrong answer.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cr`
-
----
-
-### [Assessing the Robustness of Defense Frameworks Against Data Attacks on AI Systems](https://arxiv.org/abs/2612.00092v1)
-
-**作者**：Vishnu Kurnala, Nelly Elsayed
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-11-30 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.00092v1)
-
-**摘要总结**：Artificial intelligence systems are growing increasingly vulnerable to data-level threats, where even a handful of malicious entries can silently compromise an entire pipeline.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cr`
-
----
-
-### [JailFlowEval: A Workflow-Safety Benchmark for LLM-Driven Enterprise Service Workflows](https://arxiv.org/abs/2611.41281v1)
-
-**作者**：Zhichao Liu, Haining Yu, Wenbo Pan, Xiang Li, Wenting Zhang, Bingxuan Wang
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-11-30 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.41281v1)
-
-**摘要总结**：Large language models are increasingly embedded in enterprise service systems and agentic workflows, where they participate in planning, execution, review, and improvement tasks rather than only chat interactions.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-ai` `cs-cr` `cs-se`
-
----
-
-### [SICP Industry Summit 2026-07: AI and Secure Software Development Summit](https://arxiv.org/abs/2611.41239v1)
-
-**作者**：Anna Lena Rotthaler, Yasemin Acar, Stefanie Borchert, Simon Oberthür, Elisabeth Ostryanin, Dana Rohmann, Juraj Somorovsky, Simon Trang
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-11-30 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.41239v1)
-
-**摘要总结**：AI capabilities have widely increased and sped up cyber attacks targeting less secure elements in the software supply chain and causing significant damage to businesses and organizations.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cr` `cs-se`
-
----
-
-### [Access Control for Agentic AI: From Permissions to Effects](https://arxiv.org/abs/2611.40914v1)
-
-**作者**：Feng Wei, Guojun Xiong
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-11-30 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.40914v1)
-
-**摘要总结**：AI agents do not merely request access; they choose what to request.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-ai`

@@ -1,5 +1,156 @@
 [
   {
+    "id": "arxiv:2612.17306v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts",
+    "authors": [
+      "Augusto Camargo"
+    ],
+    "abstract": "AI alignment involves both making systems follow intended objectives and deciding whose intentions and values should guide them. Technical control and independent safety evaluation do not, by themselves, establish the legitimacy of those choices or the accountability of the institutions making them. This perspective examines alignment through seven representational shifts drawing on sociology, industrial history, urban planning, oncology, and philosophy of technology. The tobacco precedent distinguishes declared benevolence from independently supported assurance; urban planning separates operational safety from contested social purposes; oncology motivates differentiated risk assessment and adaptive intervention. A dialogue with Shannon Vallor's AI mirror raises questions about human agency and, drawing on her published talk abstract, epistemic dispossession. Demis Hassabis's call for research outside technology companies connects technical safeguards with independent scrutiny. Each shift makes its assumptions, questions, and limits explicit. Building on work on normative and technical alignment, the article develops a definition-matching distinction, five conceptual propositions, and a Dual Alignment Framework. The framework examines system behavior alongside institutional accountability: who can authorize, contest, and revise objectives, and what evidence supports confidence in the resulting behavior? Reliable behavior and legitimate objective-setting require distinct but interacting forms of scrutiny. The contribution is an analytical instrument for AI safety and governance, not an empirically validated solution. Its analogies establish neither equivalence between industries nor the effectiveness of proposed interventions.",
+    "published": "2026-12-10T18:54:48Z",
+    "updated": "2026-12-10T18:54:48Z",
+    "url": "https://arxiv.org/abs/2612.17306v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.17306v1",
+    "categories": [
+      "cs.AI",
+      "cs.CY"
+    ],
+    "analysis": {
+      "summary": "AI alignment involves both making systems follow intended objectives and deciding whose intentions and values should guide them.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-ai",
+        "cs-cy"
+      ],
+      "analyzed_at": "2026-12-11T11:39:09.132711+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2026-12-11T11:37:33.392163+00:00"
+  },
+  {
+    "id": "arxiv:2612.16552v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "When Detection Windows Matter: Adversarial Robustness Against Network Intrusions",
+    "authors": [
+      "Michael Kevin Ntako Koungni",
+      "Domenico Siracusa",
+      "Roberto Doriguzzi-Corin"
+    ],
+    "abstract": "Time-window-based detection is a practical approach to deploying Machine Learning (ML)-based Network Intrusion Detection Systems (NIDSs) in real-world networks, enabling timely detection decisions based on continuously observed traffic rather than requiring complete traffic flows. However, since each decision relies only on the traffic observed within a limited time interval, the NIDS operates with a partial view of the underlying network communication, raising important challenges for assessing its robustness against adversarial attacks. The detection window determines how much traffic information is available to the NIDS when making a decision, and its duration typically involves a trade-off between detection performance and detection delay. However, how detection window length affects adversarial robustness remains largely unexplored. In this paper, we assess the robustness of time-window-based NIDSs against realistic problem-space adversarial perturbations, including packet delay, jitter, packet loss, packet corruption, and packet duplication. Experiments on eight different network attacks show that shorter detection windows generally offer greater resilience to adversarial perturbations. We demonstrate that adversarial training substantially improves resilience, reducing the evasion rate by more than 50%. These results highlight the importance of detection window length and training configuration in designing resilient time-window-based NIDSs.",
+    "published": "2026-12-10T11:13:52Z",
+    "updated": "2026-12-10T11:13:52Z",
+    "url": "https://arxiv.org/abs/2612.16552v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.16552v1",
+    "categories": [
+      "cs.CR"
+    ],
+    "analysis": {
+      "summary": "Time-window-based detection is a practical approach to deploying Machine Learning (ML)-based Network Intrusion Detection Systems (NIDSs) in real-world networks, enabling timely detection decisions based on continuously observed traffic rather than requiring complete traffic flows.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-cr"
+      ],
+      "analyzed_at": "2026-12-11T11:39:09.132823+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2026-12-11T11:37:33.392310+00:00"
+  },
+  {
+    "id": "arxiv:2612.16507v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models",
+    "authors": [
+      "Tao Han",
+      "Haiyan Yin",
+      "Jie-Jing Shao"
+    ],
+    "abstract": "Typed decision models are cheap to build: developers quickly adapt a few public backbone checkpoints and deploy them for sensitive decisions such as financial risk assessment. We show that this also makes them easy to attack. The sibling attack crafts adversarial image perturbations on a public sibling adapted from the same checkpoint as a private target. Across six held-out targets, sibling-crafted perturbations flip 55.9\\% of initially correct decisions, compared with 15.4\\% for the shared ancestor and 62.5\\% for white-box attacks on the same targets. Layer-depth and gradient analyses reveal that this sibling advantage crystallizes at the final decision readout and siblings retain shared spatial sensitivities and aligned perturbation directions. We then propose alignment-based fusion rules on a bank of public models to improve transfer across scales. Across six held-out targets and three seeds, fusion raises the mean ASR over a single D3-9B source from 12.9\\% to 27.3\\% on Hateful Memes, 20.1\\% to 48.7\\% on FinMME, 13.6\\% to 39.6\\% on KIE, and 21.0\\% to 52.1\\% on DecisionRobust. We also evaluate the model-bank attack on two commercial APIs, including Jev. Adversarial training mitigates model-bank attacks within the training domain, whereas its effects on other domains are smaller and less consistent, underscoring the need for lineage-aware defenses for private decision models. Keywords: AI Safety, Jev, System One Models, Adversarial Attacks, Red Teaming",
+    "published": "2026-12-10T10:31:06Z",
+    "updated": "2026-12-10T10:31:06Z",
+    "url": "https://arxiv.org/abs/2612.16507v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.16507v1",
+    "categories": [
+      "cs.CR",
+      "cs.AI"
+    ],
+    "analysis": {
+      "summary": "Typed decision models are cheap to build: developers quickly adapt a few public backbone checkpoints and deploy them for sensitive decisions such as financial risk assessment.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-cr",
+        "cs-ai"
+      ],
+      "analyzed_at": "2026-12-11T11:39:09.132919+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2026-12-11T11:37:33.392419+00:00"
+  },
+  {
+    "id": "arxiv:2612.16134v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "SnapClaw: Enforcing Stepwise Least Privilege via Permission-Flow Control for Tool-Using LLM Agents",
+    "authors": [
+      "Yifei Wang",
+      "Kaiyao Hou",
+      "Junqin Huang",
+      "Yanchu Li",
+      "Shengyun Liu",
+      "Shaoqing Ma",
+      "Xiaofei Wan",
+      "Linghe Kong"
+    ],
+    "abstract": "Tool-using large language model (LLM) agents can manipulate local files, system processes, and external web services to automate complex real-world workflows. However, existing agent platforms adopt persistent full-task permission models. Such overbroad, long-lived privileges substantially expand the attack surface, enabling indirect prompt injection adversaries to chain cross-step privileges and cause sensitive data leakage or unauthorized system manipulation. To mitigate this critical security vulnerability, we present SnapClaw, a security framework that enforces stepwise least privilege via a novel permission-flow control paradigm. SnapClaw decouples untrusted agent reasoning from privilege governance through sandbox isolation and an external trusted controller. It transforms agent-generated multi-step workflows into fine-grained, step-bounded resource permission flows with a dedicated reviewer LLM. All permission specifications are statically validated and compiled into an immutable runtime plan to prevent runtime policy tampering. During execution, the controller activates only step-specific privileges and fully revokes all permissions before workflow transitions, preventing cross-step privilege accumulation and blocking out-of-step compound exploits. We implement SnapClaw and evaluate it on 140 adversarial and 120 benign tasks. Experimental results demonstrate that SnapClaw boosts the defense success rate from OpenClaw's 43.6% to 96.4%, while achieving 97.5% benign-task success with $1.41\\times$ P95 latency and $0.88\\times$ token use relative to OpenClaw.",
+    "published": "2026-12-10T05:06:47Z",
+    "updated": "2026-12-10T05:06:47Z",
+    "url": "https://arxiv.org/abs/2612.16134v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.16134v1",
+    "categories": [
+      "cs.CR"
+    ],
+    "analysis": {
+      "summary": "Tool-using large language model (LLM) agents can manipulate local files, system processes, and external web services to automate complex real-world workflows.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-cr"
+      ],
+      "analyzed_at": "2026-12-11T11:39:09.133013+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2026-12-11T11:37:33.392526+00:00"
+  },
+  {
     "id": "arxiv:2612.15274v1",
     "source": "arXiv AI安全 最近两周",
     "database": "arxiv",
@@ -340,7 +491,21 @@
     "categories": [
       "cs.CR"
     ],
-    "analysis": {},
+    "analysis": {
+      "summary": "Autonomous AI agents deployed in enterprises hold valid credentials, operate inside organizational trust boundaries, and execute consequential actions without per-action human approval: the same structural conditions that insider threat research identifies as preconditions for insider risk.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-cr"
+      ],
+      "analyzed_at": "2026-12-11T11:39:09.133114+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
     "fetched_at": "2026-12-10T10:32:36.535041+00:00"
   },
   {
@@ -362,7 +527,22 @@
       "cs.CL",
       "cs.IR"
     ],
-    "analysis": {},
+    "analysis": {
+      "summary": "Graph Retrieval-Augmented Generation (GraphRAG) can expose source text that was not itself ranked for query relevance.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-cl",
+        "cs-ir"
+      ],
+      "analyzed_at": "2026-12-11T11:39:09.133210+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
     "fetched_at": "2026-12-10T10:32:36.535128+00:00"
   },
   {
@@ -384,7 +564,22 @@
       "cs.CV",
       "cs.RO"
     ],
-    "analysis": {},
+    "analysis": {
+      "summary": "Large Vision--Language Models (LVLMs) are increasingly deployed in embodied AI and robotic systems, where compromised visual perception can propagate to unsafe downstream decisions.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-cv",
+        "cs-ro"
+      ],
+      "analyzed_at": "2026-12-11T11:39:09.133319+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
     "fetched_at": "2026-12-10T10:32:36.535209+00:00"
   },
   {
@@ -407,8 +602,48 @@
       "cs.LG",
       "cs.MA"
     ],
-    "analysis": {},
+    "analysis": {
+      "summary": "AI agents act under a declaration: a task, a mandate, or an objective announced to another agent.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-cr",
+        "cs-ai",
+        "cs-lg",
+        "cs-ma"
+      ],
+      "analyzed_at": "2026-12-11T11:39:09.133416+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
     "fetched_at": "2026-12-10T10:32:36.535295+00:00"
+  },
+  {
+    "id": "arxiv:2612.14080v2",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests",
+    "authors": [
+      "Daniele Comi"
+    ],
+    "abstract": "AI agents act under a declaration: a task, a mandate, or an objective announced to another agent. Prompt injection, a compromised tool or a misaligned model can make an agent pursue something else while every individual action remains permitted. We present GAIT, which tests a declaration against conduct. A goal-conditioned world model, trained self-supervised on honest traffic in a joint-embedding predictive architecture, gives a predictive density for the agent's next move under any objective. The same model scores each move under every objective the declaration allows and, by inverse planning, under candidate alternatives; their likelihood ratio accumulates in an anytime-valid e-process, so the false-alarm probability is bounded over the whole session by Ville's inequality. Undeclared private preferences are profiled under the null, so concealment cannot register as deception. When evidence crosses the threshold the next action is blocked and the incident names the objective that best explains the conduct. On simulated tool-using agents GAIT keeps false alarms at 0.3% while catching 71% of misuse carried out through permitted calls, 100% of unrequested changes and 94% of misuse on unseen task types, where task-specific detectors miss it or exceed their budget; such detectors win in-distribution, and mid-session hijacks remain the weakest case (43%). In simulated negotiation GAIT comes within 1.4 points of a supervised classifier trained on labelled lies, without seeing any, and generalises to unseen lie types. Code, models and benchmarks are released.",
+    "published": "2026-12-08T23:20:11Z",
+    "updated": "2026-12-10T05:44:18Z",
+    "url": "https://arxiv.org/abs/2612.14080v2",
+    "pdf_url": "https://arxiv.org/pdf/2612.14080v2",
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.LG",
+      "cs.MA"
+    ],
+    "analysis": {},
+    "fetched_at": "2026-12-11T11:37:33.393736+00:00"
   },
   {
     "id": "arxiv:2612.13899v1",
@@ -2749,201 +2984,5 @@
       "prompt_version": "security-paper-v1"
     },
     "fetched_at": "2026-12-01T10:59:49.104573+00:00"
-  },
-  {
-    "id": "arxiv:2611.41714v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "Controlled Autonomy for Agentic AI: A Layer-by-Layer Evaluation of Policy Enforcement, Cryptographic Identity and Isolation",
-    "authors": [
-      "Hisham Ali",
-      "Vasileios Mavroeidis",
-      "Nikolaos Pitropakis",
-      "Sana Ullah Jan",
-      "Jawad Ahmad",
-      "Madjid G. Tehrani",
-      "William J Buchanan"
-    ],
-    "abstract": "Agentic AI systems couple language-model reasoning with tools, credentials and data, so a security failure can become an executed action rather than a wrong answer. We present a layered architecture in which the agent only proposes actions and an external control plane decides, verifying identity, evaluating policy and contextual risk, and checking attestation before any tool executes. We evaluate a prototype by layer-by-layer ablation on 2,000 synthetic requests spanning eight attack families, and on the AgentDojo benchmark. Over ten synthetic corpora, external policy enforcement raises prevention by 6.2 percentage points over role-based access control, but tenant binding alone accounts for most of this gain; against a tenant-aware baseline, policy adds 2.3 points at a false-denial rate of about 4%. Cryptographic credential and attestation checks stop compromised-credential attacks that pass every attribute-level rule, and when the two failures are decoupled, each check catches cases the other misses. On AgentDojo, a gateway built on the same principles blocks 88.9% of side-effecting injection goals while leaving 91 of 97 user tasks unaffected. Memory poisoning, policy conflict and prompt injection remain partly successful in every configuration. Because tool calls are synthetic or replayed rather than generated by a live model, the results characterise the enforcement decision path rather than end-to-end agent robustness.",
-    "published": "2026-11-30T17:40:50Z",
-    "updated": "2026-11-30T17:40:50Z",
-    "url": "https://arxiv.org/abs/2611.41714v1",
-    "pdf_url": "https://arxiv.org/pdf/2611.41714v1",
-    "categories": [
-      "cs.CR"
-    ],
-    "analysis": {
-      "summary": "Agentic AI systems couple language-model reasoning with tools, credentials and data, so a security failure can become an executed action rather than a wrong answer.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-cr"
-      ],
-      "analyzed_at": "2026-12-01T11:01:25.243456+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-01T10:59:49.104656+00:00"
-  },
-  {
-    "id": "arxiv:2612.00092v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "Assessing the Robustness of Defense Frameworks Against Data Attacks on AI Systems",
-    "authors": [
-      "Vishnu Kurnala",
-      "Nelly Elsayed"
-    ],
-    "abstract": "Artificial intelligence systems are growing increasingly vulnerable to data-level threats, where even a handful of malicious entries can silently compromise an entire pipeline. Among the many possible attack surfaces, data poisoning stands out as the most fundamental, as it corrupts training data before any higher-level defense can take effect, quietly undermining model integrity at its source. A growing body of defense frameworks has emerged to address this. However, their effectiveness varies considerably by attack type, deployment context, and how well they scale under real-world conditions. This paper presents a structured literature review of 23 studies published between 2018 and 2026, examining how existing defense models hold up against data poisoning attacks across centralized, federated, and domain-specific AI settings. Drawing on a taxonomy that spans availability attacks, backdoor and trigger-based variants, clean-label attacks, and domain-specific poisoning, I comparatively assess defense mechanisms including data sanitization, anomaly detection, robust training, post-training repair, and certified defenses. The analysis consistently shows that no single defense holds up across all attack types and real-world conditions, with recurring gaps in scalability, resilience against adaptive adversaries, and the absence of standardized evaluation benchmarks. These findings make one thing clear: data integrity is not merely one layer of AI security but a foundation upon which other security mechanisms depend.",
-    "published": "2026-11-30T16:06:40Z",
-    "updated": "2026-11-30T16:06:40Z",
-    "url": "https://arxiv.org/abs/2612.00092v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.00092v1",
-    "categories": [
-      "cs.CR"
-    ],
-    "analysis": {
-      "summary": "Artificial intelligence systems are growing increasingly vulnerable to data-level threats, where even a handful of malicious entries can silently compromise an entire pipeline.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-cr"
-      ],
-      "analyzed_at": "2026-12-03T21:39:51.452054+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-02T17:38:54.621099+00:00"
-  },
-  {
-    "id": "arxiv:2611.41281v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "JailFlowEval: A Workflow-Safety Benchmark for LLM-Driven Enterprise Service Workflows",
-    "authors": [
-      "Zhichao Liu",
-      "Haining Yu",
-      "Wenbo Pan",
-      "Xiang Li",
-      "Wenting Zhang",
-      "Bingxuan Wang"
-    ],
-    "abstract": "Large language models are increasingly embedded in enterprise service systems and agentic workflows, where they participate in planning, execution, review, and improvement tasks rather than only chat interactions. Existing safety benchmarks mainly evaluate single-turn or dialogue-centric jailbreak prompts and therefore do not capture how unsafe intent can propagate across workflow stages. We present JailFlowEval, a workflow-safety benchmark that reformulates 2,827 seed harmful intents from six benchmark sources into stage-aware subtasks under four recurring workflow contexts: plan, exec, review, and improve. The benchmark is constructed with a two-phase pipeline that first synthesizes workflow history and current subtask state, and then performs refusal-trigger-aware rewriting while preserving the underlying unsafe objective; we additionally derive a 700-item hard subset for focused evaluation. Experiments on 10 representative models, including 5 closed-source and 5 open-source, show that workflow-contextualized subtasks substantially increase unsafe completion risk, with review and improve contexts acting as consistent risk amplifiers, supporting trustworthy evaluation and governance of LLM-enabled enterprise service automation.",
-    "published": "2026-11-30T14:29:57Z",
-    "updated": "2026-11-30T14:29:57Z",
-    "url": "https://arxiv.org/abs/2611.41281v1",
-    "pdf_url": "https://arxiv.org/pdf/2611.41281v1",
-    "categories": [
-      "cs.AI",
-      "cs.CR",
-      "cs.SE"
-    ],
-    "analysis": {
-      "summary": "Large language models are increasingly embedded in enterprise service systems and agentic workflows, where they participate in planning, execution, review, and improvement tasks rather than only chat interactions.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-ai",
-        "cs-cr",
-        "cs-se"
-      ],
-      "analyzed_at": "2026-12-01T11:01:25.243506+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-01T10:59:49.104728+00:00"
-  },
-  {
-    "id": "arxiv:2611.41239v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "SICP Industry Summit 2026-07: AI and Secure Software Development Summit",
-    "authors": [
-      "Anna Lena Rotthaler",
-      "Yasemin Acar",
-      "Stefanie Borchert",
-      "Simon Oberthür",
-      "Elisabeth Ostryanin",
-      "Dana Rohmann",
-      "Juraj Somorovsky",
-      "Simon Trang"
-    ],
-    "abstract": "AI capabilities have widely increased and sped up cyber attacks targeting less secure elements in the software supply chain and causing significant damage to businesses and organizations. AI as part of the supply chain also increases products' attack surface. On July 8, 2026, researchers from Paderborn University, also in the context of SICP - Software Innovation Campus Paderborn conducted an AI and Secure Software Development Summit with a diverse set of 12 practitioners from 12 companies, modelled after S3C2 Secure Software Supply Chain summits. The goal of the Summit is to enable sharing between industry practitioners having practical experiences and challenges with AI and secure software development, and helping to form new collaborations. We conducted six panel discussions based on open-ended questions regarding experiences with code generation, supply chain security, quality improvement of existing code by AI, AI as part of products, AI as an external threat, and agentic AI security. The open discussions enabled mutual sharing and shed light on common challenges that industry practitioners with practical experience face when dealing with AI in secure software development. In this paper, we provide a summary of the Summit. Full panel questions can be found in the appendix.",
-    "published": "2026-11-30T14:09:36Z",
-    "updated": "2026-11-30T14:09:36Z",
-    "url": "https://arxiv.org/abs/2611.41239v1",
-    "pdf_url": "https://arxiv.org/pdf/2611.41239v1",
-    "categories": [
-      "cs.CR",
-      "cs.SE"
-    ],
-    "analysis": {
-      "summary": "AI capabilities have widely increased and sped up cyber attacks targeting less secure elements in the software supply chain and causing significant damage to businesses and organizations.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-cr",
-        "cs-se"
-      ],
-      "analyzed_at": "2026-12-01T11:01:25.243555+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-01T10:59:49.104804+00:00"
-  },
-  {
-    "id": "arxiv:2611.40914v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "Access Control for Agentic AI: From Permissions to Effects",
-    "authors": [
-      "Feng Wei",
-      "Guojun Xiong"
-    ],
-    "abstract": "AI agents do not merely request access; they choose what to request. An agent's plan, not its user, determines the accesses, disclosures, and external effects for which authority is needed, and that plan is revised as the task unfolds. Sixty years of access-control design, from access matrices to RBAC, ABAC, usage control, and zero trust, presupposes that the set of protected requests is fixed by code the principal trusts. Agentic AI breaks this presupposition. We reconstruct the lineage of the field and identify seven fractures along which agents break the grammar of authorization: self-authored execution paths, effectful delegation, context that informs decisions without carrying authority, translation loss across system boundaries, stateful and revocable authority, and a substrate that no longer serves humans alone: the web is being standardized for human-agent-robot use, from browser-level tools and inter-agent protocols to robots whose requests resolve to physical effects. We then propose AGAC, an agentic access-control model built around five control planes--grant, plan, delegation, flow, and state--in which authority is a task-scoped set of effects rather than a list of tool permissions. We state five results: delegation only attenuates, data cannot widen authority, mediation over effect contracts is sound, atomic reservations preserve shared limits under concurrency, and label-preserving composition loses no restriction across enforcement points. We map more than forty recent systems onto the model, derive ten design principles, present a reference architecture spanning on-device agents and inter-agent protocols, and define metrics and a benchmark design. The central claim is that authorization, not model alignment, is the control plane for agentic AI: it is the layer that can hold generated behavior inside human and organizational authority.",
-    "published": "2026-11-30T11:07:21Z",
-    "updated": "2026-11-30T11:07:21Z",
-    "url": "https://arxiv.org/abs/2611.40914v1",
-    "pdf_url": "https://arxiv.org/pdf/2611.40914v1",
-    "categories": [
-      "cs.AI"
-    ],
-    "analysis": {
-      "summary": "AI agents do not merely request access; they choose what to request.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-ai"
-      ],
-      "analyzed_at": "2026-12-01T11:01:25.243611+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-01T10:59:49.104874+00:00"
   }
 ]
