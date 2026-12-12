@@ -1,6 +1,6 @@
 # Security Paper Reader
 
-自动抓取并总结安全相关论文。更新时间：2026-12-11 19:39 Asia/Shanghai
+自动抓取并总结安全相关论文。更新时间：2026-12-12 19:55 Asia/Shanghai
 
 ## 今日论文
 
@@ -314,13 +314,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-08 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.14080v2)
 
-**摘要总结**：暂无
+**摘要总结**：AI agents act under a declaration: a task, a mandate, or an objective announced to another agent.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-ai` `cs-lg` `cs-ma`
 
 ---
 
@@ -330,13 +333,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-08 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.13899v1)
 
-**摘要总结**：暂无
+**摘要总结**：Coding agents can now program robots by iteratively developing code in simulation and delivering a standalone program that runs without the agent in the loop.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-ro` `cs-ai` `cs-cr` `cs-cv`
 
 ---
 
@@ -650,13 +656,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-06 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.09713v1)
 
-**摘要总结**：暂无
+**摘要总结**：An AI agent's susceptibility to prompt injection depends on both its harness and its underlying large language model (LLM).
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr`
 
 ---
 
@@ -666,13 +675,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-06 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.09619v1)
 
-**摘要总结**：暂无
+**摘要总结**：Vision-language models such as CLIP exhibit strong zero-shot generalization but remain highly vulnerable to adversarial perturbations.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cv`
 
 ---
 
@@ -682,13 +694,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-06 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.09306v1)
 
-**摘要总结**：暂无
+**摘要总结**：Agent harnesses increasingly decide termination outside the model: a harness-level completion check must clear a threshold reported by a delegated external channel.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-ai`
 
 ---
 
@@ -698,13 +713,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-06 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.09284v1)
 
-**摘要总结**：暂无
+**摘要总结**：We study prompt injections in reasoning language models.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-lg` `cs-cl`
 
 ---
 
@@ -714,13 +732,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-06 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.09263v1)
 
-**摘要总结**：暂无
+**摘要总结**：Deepfake detection is a natural target for adversarial examples: digital data that are meant to fool both humans and detection algorithms alike.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr`
 
 ---
 
@@ -730,13 +751,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-05 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.09242v1)
 
-**摘要总结**：暂无
+**摘要总结**：Artificial intelligence (AI) failures are already being reported, and failures in real-world applications could have serious consequences.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cy`
 
 ---
 
