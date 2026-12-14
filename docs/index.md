@@ -1,8 +1,160 @@
 # Security Paper Reader
 
-自动抓取并总结安全相关论文。更新时间：2026-12-13 17:43 Asia/Shanghai
+自动抓取并总结安全相关论文。更新时间：2026-12-14 18:04 Asia/Shanghai
 
 ## 今日论文
+
+### [Text Preprocessing for Red Teaming of Large Language Models](https://arxiv.org/abs/2612.18946v1)
+
+**作者**：Erion Çano, Ivan Habernal
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-11 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.18946v1)
+
+**摘要总结**：The growing popularity of LLMs (Large Language Models) comes with additional safety, security, and ethical risks because of potential misuses.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr`
+
+---
+
+### [Argox: A Framework for Securing Large Language Models from Model Inversion Attacks](https://arxiv.org/abs/2612.18849v1)
+
+**作者**：Mansi Krishnakant Modi, Robert Hortua Leal, Maryam Tanha, Hamed Jelodar, Sajjad Dadkhah
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-11 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.18849v1)
+
+**摘要总结**：Large language models are increasingly vulnerable to privacy attacks at inference time, including model inversion, training data extraction, and prompt injection.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr`
+
+---
+
+### [Automated Brand Impersonation Detection through Proactive Domain Discovery and AI-Assisted Classification](https://arxiv.org/abs/2612.18826v1)
+
+**作者**：Bence Korpa, Gergely Zsolt Kovács, Richard A. Dubniczky
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-11 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.18826v1)
+
+**摘要总结**：Phishing sites that impersonate a brand are often overlooked by traditional phishing detection.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-ai`
+
+---
+
+### [ZOLTRAAK-SC: Adversarial Robustness of ML-Based Detection of Malicious Smart Contracts](https://arxiv.org/abs/2612.18628v1)
+
+**作者**：Samy Bettaieb, Charles-Henry Bertrand Van Ouytsel, Simon Queyrut, Etienne Rivière, Valerio Schiavoni
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-11 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.18628v1)
+
+**摘要总结**：Millions of contracts are deployed on Ethereum every month, and some are malicious by design, e.g., to support rug pulls, phishing, or Ponzi schemes.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr`
+
+---
+
+### [No Words Needed: Automated Semantic Prompt Injection via Text-Free Images](https://arxiv.org/abs/2612.18611v1)
+
+**作者**：Chih Yang, Jia-Hong Wang, Jiahao Peng, Yu-Lin Tsai, Chia-Mu Yu
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-11 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.18611v1)
+
+**摘要总结**：Input guardrails for multimodal large language models (MLLMs) mostly look for harmful intent that is written: in the prompt, in text rendered into an image, or in a caption derived from it.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-et` `cs-lg`
+
+---
+
+### [RefCompiler: Compiling Declarative Specifications over Opaque Data References for Tool-Augmented LLM Agents](https://arxiv.org/abs/2612.18054v1)
+
+**作者**：Xiangcheng Zhan, Zile Chen
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-11 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.18054v1)
+
+**摘要总结**：Tool-augmented large language model (LLM) agents increasingly query structured tabular databases to generate interactive visualizations and analytical reports.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-ai` `cs-cl`
+
+---
+
+### [Back to Reverse-Time Dynamics: Quantifying Intrinsic Text-Conditioned Jailbreak Sensitivity in Text-to-Image Generative Models](https://arxiv.org/abs/2612.18001v1)
+
+**作者**：Yuhan Lyu, Lu Yu, Shuofeng Liu, Shijie Zhang, Guangdong Bai
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-11 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.18001v1)
+
+**摘要总结**：Text-to-image (T2I) models remain vulnerable to jailbreak attacks despite increasingly sophisticated safeguards.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-lg` `cs-ai`
+
+---
+
+### [TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection](https://arxiv.org/abs/2612.17952v1)
+
+**作者**：Ruofan Liu, Yun Lin, Jin Song Dong
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-11 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.17952v1)
+
+**摘要总结**：Indirect prompt injection (IPI) hijacks LLM-based tool-calling agents through instructions hidden in tool outputs.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-ai`
+
+---
 
 ### [Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts](https://arxiv.org/abs/2612.17306v1)
 
@@ -1360,158 +1512,6 @@
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-01 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.00836v1)
 
 **摘要总结**：Emerging code vulnerability detection agents (VDAs) enhance conventional LLM-based vulnerability detectors (LLM-VDs) by using tools to acquire program structure, non-local context, or vulnerability knowledge, enabling reasoning beyond initial prompts.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cr`
-
----
-
-### [Extending Difference-in-Means Activation Steering with Reference Points and Covariance Structure](https://arxiv.org/abs/2612.00787v1)
-
-**作者**：Keiji Inoue, Chansu Han, Yoshinari Takeishi, Takeshi Takahashi, Jun'ichi Takeuchi
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-01 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.00787v1)
-
-**摘要总结**：Activation steering controls the behavior of large language models (LLMs) by intervening in their internal activations.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-lg`
-
----
-
-### [Source Exclusion and Datamarking in Scientific Claim Verification under Prompt Injection](https://arxiv.org/abs/2612.00409v1)
-
-**作者**：Kainan Zhou, Janet Sung, Lu Yi, Zhaoyi Li, Hang Xiao
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-11-30 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.00409v1)
-
-**摘要总结**：Can a fact verifier lose the evidence for a conclusion even when the relevant abstract stays in view?
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-ai` `cs-db` `cs-ir` `cs-lg`
-
----
-
-### [What Do Evaluations of LLM Defenses Report? An Audit of Papers on Jailbreak and Prompt Injection Defenses](https://arxiv.org/abs/2612.00254v1)
-
-**作者**：Abrar Alotaibi, Muhammad Shahid Jabbar, Sadam Al-Azani, Moataz Ahmed
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-11-30 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.00254v1)
-
-**摘要总结**：Defenses against jailbreak and prompt injection attacks on large language models are compared by their attack success rates, which mean little if the paper does not say how they were measured.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cl`
-
----
-
-### [Superposition and Adversarial Robustness Under Controlled Scale](https://arxiv.org/abs/2612.00222v1)
-
-**作者**：Indranil Das, Ashlesha Chaudhari, Umamaheswar Edara, Monica Spisar
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-11-30 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.00222v1)
-
-**摘要总结**：Two published measures disagree on how adversarial training affects superposition, one finding that it falls and the other that it rises; each is used to judge the degree to which robust models are interpretable.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-lg` `cs-ai`
-
----
-
-### [SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection](https://arxiv.org/abs/2611.41910v1)
-
-**作者**：Chenchen Jing, Hongli Guo, Huarong Jia, Tianwei Bai, Che Sun, Yang Liu, Chunhua Shen
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-11-30 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.41910v1)
-
-**摘要总结**：Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-ai`
-
----
-
-### [Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer](https://arxiv.org/abs/2611.41870v1)
-
-**作者**：Engin Deniz Alpman, Hüseyin Oktay Altun
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-11-30 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.41870v1)
-
-**摘要总结**：Linear probes on large language model activations are cheap monitors for safety, truthfulness, and prompt injection, but normally require retraining when models change.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-lg` `cs-cl` `cs-cr`
-
----
-
-### [Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer](https://arxiv.org/abs/2611.41870v2)
-
-**作者**：Engin Deniz Alpman, Hüseyin Oktay Altun
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-11-30 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.41870v2)
-
-**摘要总结**：Linear probes on frozen language model activations cheaply monitor safety, truthfulness, and prompt injection, yet require retraining across model upgrades.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-lg` `cs-cl` `cs-cr`
-
----
-
-### [Flowsh: An Information Flow-Controlled Shell for AI Agents](https://arxiv.org/abs/2611.41839v1)
-
-**作者**：Juhee Kim, Leon Trampert, Boris Köpf, Aashish Kolluri, Shruti Tople, Santiago Zanella-Béguelin
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-11-30 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2611.41839v1)
-
-**摘要总结**：The shell empowers AI agents with filesystem, network, and code execution capabilities.
 
 **创新点**
 
