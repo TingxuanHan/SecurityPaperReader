@@ -1,8 +1,46 @@
 # Security Paper Reader
 
-自动抓取并总结安全相关论文。更新时间：2026-12-16 17:55 Asia/Shanghai
+自动抓取并总结安全相关论文。更新时间：2026-12-17 10:37 Asia/Shanghai
 
 ## 今日论文
+
+### [SafeServe: Securing LLM Agents via Introspective Serving](https://arxiv.org/abs/2612.25579v1)
+
+**作者**：Yibo Zhao, Yunze Zhao, Nengneng Yu, Sixian Xiong, Zaoxing Liu
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-15 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.25579v1)
+
+**摘要总结**：LLM agents execute privileged actions over untrusted external inputs, where text-only guardrails struggle to stop attacks such as indirect prompt injection reliably and efficiently.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-dc` `cs-lg`
+
+---
+
+### [ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security](https://arxiv.org/abs/2612.25451v1)
+
+**作者**：Nathan Libman, Mahmood Sharif
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-15 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.25451v1)
+
+**摘要总结**：Language-model agents act on web pages, emails, and files that may contain indirect prompt injections: instructions planted to redirect agents toward an attacker's goals.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-ai` `cs-lg`
+
+---
 
 ### [Agnosia: Removing Harmful Visual Concepts from VLMs without Fine-tuning](https://arxiv.org/abs/2612.25035v1)
 
@@ -162,13 +200,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-14 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.23265v1)
 
-**摘要总结**：暂无
+**摘要总结**：Architectural defenses such as CaMeL, Progent, ROPE and FORGE stop prompt injection by constraining where tool-call arguments come from or which calls may run.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-ai`
 
 ---
 
@@ -178,13 +219,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-14 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.23209v1)
 
-**摘要总结**：暂无
+**摘要总结**：Content Warning: this paper discusses multimodal jailbreak attacks and reports safety evaluation metrics.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-ai` `cs-cv`
 
 ---
 
@@ -194,13 +238,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-14 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.23195v1)
 
-**摘要总结**：暂无
+**摘要总结**：Agents built on large language models (LLMs) now run security tools against live systems.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-ai`
 
 ---
 
@@ -248,13 +295,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-14 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.23098v1)
 
-**摘要总结**：暂无
+**摘要总结**：Agentic systems are reshaping human-computer interaction by allowing users to specify goals in natural language while the system plans and acts across tools, applications, and resources.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr`
 
 ---
 
@@ -378,13 +428,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-11 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.19294v1)
 
-**摘要总结**：暂无
+**摘要总结**：Large language models are increasingly used to rewrite code inside compilers, where flawed rewrites still compile while silently altering program behavior.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-ai` `cs-cr` `cs-se`
 
 ---
 
@@ -394,13 +447,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-11 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.19281v1)
 
-**摘要总结**：暂无
+**摘要总结**：Red teaming analysis of large language models by developing and trying jailbreak attacks for harvesting unsafe or harmful content has been a rapidly growing research direction in recent years.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cl` `cs-ai` `cs-cr`
 
 ---
 
@@ -1462,41 +1518,3 @@
 **推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
 
 `cs-cv`
-
----
-
-### [HypOC: Hypothetical Output Conditioned Prompting for Ranking-Based Classification](https://arxiv.org/abs/2612.05954v1)
-
-**作者**：Benoît Ronval, Pierre Dupont, Siegfried Nijssen
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-03 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.05954v1)
-
-**摘要总结**：Selecting a limited number of instances from a large set of candidate texts is challenging.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-lg`
-
----
-
-### [Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped Jailbreaks](https://arxiv.org/abs/2612.05682v1)
-
-**作者**：Sarthak Senapati, Parijat Chatterjee, Sutanshu Saksena Raj, Daksh Maan, Avinash Benki
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-03 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.05682v1)
-
-**摘要总结**：Multilingual jailbreak results are scored by LLM judges and safety guards that are validated, if at all, on original-script text.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-ai` `cs-cl`
