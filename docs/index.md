@@ -1,8 +1,65 @@
 # Security Paper Reader
 
-自动抓取并总结安全相关论文。更新时间：2026-12-17 10:37 Asia/Shanghai
+自动抓取并总结安全相关论文。更新时间：2026-12-18 09:37 Asia/Shanghai
 
 ## 今日论文
+
+### [Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents](https://arxiv.org/abs/2612.26947v1)
+
+**作者**：Aymen Fakhreddine
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-16 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.26947v1)
+
+**摘要总结**：Delegated LLM agents act for a principal, yet text written by third parties, such as a product listing, can redirect them.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-ai` `cs-ma`
+
+---
+
+### [Reward is All You Need for Adversarial Evaluation and Hardening of Agentic AI Systems](https://arxiv.org/abs/2612.26283v1)
+
+**作者**：Ilias Tsingenopoulos, Shae McFadden, Abel Rodriguez Romero, Joppe Bos
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-16 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.26283v1)
+
+**摘要总结**：The security of agentic AI systems is inseparable from our ability to discover their vulnerabilities.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-ai` `cs-cr` `cs-lg`
+
+---
+
+### [Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents](https://arxiv.org/abs/2612.26127v1)
+
+**作者**：Yang Gao, Wei Li
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-16 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.26127v1)
+
+**摘要总结**：Indirect prompt injection is usually studied as a wording problem: find text that makes an agent obey.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-cl`
+
+---
 
 ### [SafeServe: Securing LLM Agents via Introspective Serving](https://arxiv.org/abs/2612.25579v1)
 
@@ -218,6 +275,25 @@
 **作者**：Yuyu Guo, Hao Wu, Pengpeng Zeng, Hang Yu, Jingkuan Song
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-14 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.23209v1)
+
+**摘要总结**：Content Warning: this paper discusses multimodal jailbreak attacks and reports safety evaluation metrics.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-ai` `cs-cv`
+
+---
+
+### [Multimodal Authority Routing for Inference-Time Jailbreak Defense](https://arxiv.org/abs/2612.23209v2)
+
+**作者**：Yuyu Guo, Hao Wu, Pengpeng Zeng, Hang Yu, Jingkuan Song
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-14 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.23209v2)
 
 **摘要总结**：Content Warning: this paper discusses multimodal jailbreak attacks and reports safety evaluation metrics.
 
@@ -580,13 +656,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-11 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.19208v1)
 
-**摘要总结**：暂无
+**摘要总结**：Private LLM inference effectively protects both user inputs and model parameters from exposure.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr`
 
 ---
 
@@ -1442,79 +1521,3 @@
 **推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
 
 `cs-ai`
-
----
-
-### [MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents](https://arxiv.org/abs/2612.07271v1)
-
-**作者**：Gongjie Zhang, Lanting Zeng, Hang-Yu Fan, Zuping Xi, Xinyi Wu, Siquan Li, Yihe Huang, Quyu Kong, et al.
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-04 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.07271v1)
-
-**摘要总结**：Mobile-use agents that operate smartphones through graphical user interfaces are advancing from research prototypes to commercial personal assistants.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-ai`
-
----
-
-### [ShiftShield: Detecting Jailbreak Attacks against Large Vision-Language Models via Monitoring Perception-to-Decision Safety Dynamics](https://arxiv.org/abs/2612.07106v1)
-
-**作者**：Hongyi Li, Chu Wang, Yang Yang, Chengxuan Zhou, Yufei Wang, Xinrui Yang, Jiawei Ye, Jie Wu
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-04 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.07106v1)
-
-**摘要总结**：Large Vision-Language Models (LVLMs) are vulnerable to evolving jailbreak attacks, which bypass their safety alignment and pose significant security threats.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cr` `cs-ai`
-
----
-
-### [SoK: Security Benchmarking for Autonomous AI Agents](https://arxiv.org/abs/2612.06948v1)
-
-**作者**：Antony Samuel, Vignesh Kumar Kembu, Antonino Nocera, Vinod P
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-04 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.06948v1)
-
-**摘要总结**：Large Language Model (LLM)-based agents are rapidly evolving from stateless text generators into tool-integrated, stateful, and multi-agent systems operating over live digital infrastructure.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cr` `cs-ma`
-
----
-
-### [Towards Non-Transferable Multimodal Large Language Models via Language-Guided Visual Nullification](https://arxiv.org/abs/2612.06931v1)
-
-**作者**：Zhifang Zhang, Weitong Chen, Olaf Maennel, Wei Emma Zhang, Lei Feng, Miao Xu
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-04 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.06931v1)
-
-**摘要总结**：Specialized multimodal large language models (MLLMs) are costly to build, as fine-tuning them requires high-quality data and substantial compute, making their intellectual property (IP) worth protecting.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cv`
