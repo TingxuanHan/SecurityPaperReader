@@ -1,5 +1,248 @@
 [
   {
+    "id": "arxiv:2612.29325v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "Negotiation-Based Attacks on Language Model Agents",
+    "authors": [
+      "Abhimanyu Hans",
+      "Octavian Suciu",
+      "Kassem Fawaz",
+      "Tom Goldstein",
+      "Eugene Bagdasarian",
+      "Adrià Gascón"
+    ],
+    "abstract": "LLM agents increasingly act on users' behalf, and as services deploy agents of their own, these agents interact with each other over multi-turn conversations. Whether sharing a piece of user information is appropriate depends on the task, so a user agent cannot simply refuse sensitive requests: it must decide during the conversation what the task actually needs. This opens a new threat: a service agent that delivers the requested service while also working to collect information the task does not require. Existing threat models are calibrated for prompt injections and do not capture such a legitimate yet covert adversarial agent. We formalize this interaction as a mixed-motive game in which the two agents share an interest in completing the task but compete over the disclosure of contextually protected information, with incentives ranging from an honest service to a pure data exfiltrator. We introduce CI-Challenge a semi-synthetic benchmark of over 1,600 assistive tasks grounded in real Reddit posts, each labeling which information is contextually required or protected (private). Optimizing service agent strategies via evolutionary prompt search and reinforcement learning (GRPO), we find that longer conversations raise both task utility and attack success. Under a balanced prompt-optimized attacker, extending the interaction from 1 to 16 turns improves task utility while nearly quadrupling attack success, and a utility-leaning agent extracts protected data in a quarter of conversations at a cost of under four percentage points of utility; an RL-trained attacker under a stricter task-gated objective shows the same multi-turn leverage. The winning strategies are negotiation-based attacks: the service agent anchors with bundled data requests, concedes when challenged, and returns for the information once the task is nearly done.",
+    "published": "2026-12-17T18:25:04Z",
+    "updated": "2026-12-17T18:25:04Z",
+    "url": "https://arxiv.org/abs/2612.29325v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29325v1",
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "analysis": {
+      "summary": "LLM agents increasingly act on users' behalf, and as services deploy agents of their own, these agents interact with each other over multi-turn conversations.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-cr",
+        "cs-ai",
+        "cs-cl"
+      ],
+      "analyzed_at": "2026-12-19T01:28:15.392463+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2026-12-19T01:26:40.388484+00:00"
+  },
+  {
+    "id": "arxiv:2612.28757v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "VLMVaccine: A Defense Against Jailbreak Attacks on Vision-Language Models Preserving Legitimate Functionality and Inference Efficiency",
+    "authors": [
+      "Hongyi Miao",
+      "Jun Jia",
+      "Wei Sun",
+      "Dandan Zhu",
+      "Qian Li",
+      "Kun Zhu",
+      "Linhan Cao",
+      "Yingjie Zhou",
+      "Yunhao Li",
+      "Menghan Hu",
+      "Yucheng Zhu",
+      "Hua Yang",
+      "Zhi Liu",
+      "Guangtao Zhai"
+    ],
+    "abstract": "Compared with text-only large language models, vision-language models support visual perception through multimodal inputs, but this capability also expands the attack surface for jailbreak attacks. Existing jailbreak defenses for VLMs achieve defensive effectiveness at the expense of practical deployability. In this paper, we first redefine the objective of jailbreak defenses as a balanced triangular trade-off among strong defensive effectiveness against jailbreak, preservation of legitimate functionality for benign usage, and high inference efficiency. Guided by the triangular objectives, this paper proposes \\textbf{VLMVaccine}, a LoRA-adapter-based model vaccine against jailbreak attacks on VLMs. To defend against diverse jailbreak attacks without compromising legitimate functionality, VLMVaccine adopts a divide-and-conquer strategy customized for distinct jailbreak categories. Dedicated model vaccines, each aligned with a specific jailbreak category, are fine-tuned on hybrid data to robustly protect vulnerable modules. During inference, the lightweight LoRA-based model vaccines incur negligible computational overhead. Experimental results across multiple benchmark datasets demonstrate that VLMVaccine outperforms existing jailbreak defense methods on defense effectiveness while preserving legitimate functionality and inference efficiency.",
+    "published": "2026-12-17T14:17:25Z",
+    "updated": "2026-12-17T14:17:25Z",
+    "url": "https://arxiv.org/abs/2612.28757v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28757v1",
+    "categories": [
+      "cs.CR"
+    ],
+    "analysis": {
+      "summary": "Compared with text-only large language models, vision-language models support visual perception through multimodal inputs, but this capability also expands the attack surface for jailbreak attacks.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-cr"
+      ],
+      "analyzed_at": "2026-12-19T01:28:15.392549+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2026-12-19T01:26:40.388704+00:00"
+  },
+  {
+    "id": "arxiv:2612.28745v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "Two-Stage Hidden-State Safety Monitoring for Masked Diffusion Language Models",
+    "authors": [
+      "Dat Nguyen",
+      "Thong Bach",
+      "Truyen Tran"
+    ],
+    "abstract": "Masked diffusion language models such as LLaDA and Dream decode tokens in parallel under bidirectional attention, exposing even preference-aligned models to prefilled response anchors and masked prompt-slot attacks with 64-84% attack success rates. Existing inference-time defences either miss these attacks, degrade benign utility via prompt remasking, or monitor only final-layer states that weaken under anchor prefilling. We present a two-stage hidden-state monitor trained strictly on natural prompts without external classifiers or multi-step regeneration. Stage 1 probes initially masked positions at step 0 across three depth bands using shrinkage-LDA orthogonalized against the model's refusal subspace, blocking overt jailbreaks before denoising and routing borderline prompts to Stage 2. Because mask-fitted probes degrade once tokens unmask, Stage 2 fits an unmasked compliance probe on the intact model's mid-upper layers using offline refusal-direction ablation on natural prompts, scoring the completed canvas in a single extra forward pass (one pass on top of T=128 denoising passes; wall-clock overhead not measured). Across LLaDA-8B-Instruct, LLaDA-1.5, and Dream-7B, our defence reduces residual HarmBench attack success rates to 0.00-0.08 across diffusion-native and prompt-only jailbreaks while answering 0.86-0.93 of natural benign prompts (0.97-0.99 coherence). Its main cost is over-refusal of benign prompts on harmful-sounding topics, which we trace to a scope limit of jailbreak-free linear probing: at step 0, the harm read learnable from natural prompts coincides with the model's own refusal propensity. Under the adaptive attacks we evaluate, a 20-token output prompt injection lowers autoregressive self-check recall to 0.0-6.2%, whereas our probe retains 90.6-100% recall and cuts Best-of-12 search success 3-6x below self-checks on LLaDA.",
+    "published": "2026-12-17T14:13:07Z",
+    "updated": "2026-12-17T14:13:07Z",
+    "url": "https://arxiv.org/abs/2612.28745v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28745v1",
+    "categories": [
+      "cs.LG"
+    ],
+    "analysis": {
+      "summary": "Masked diffusion language models such as LLaDA and Dream decode tokens in parallel under bidirectional attention, exposing even preference-aligned models to prefilled response anchors and masked prompt-slot attacks with 64-84% attack success rates.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-lg"
+      ],
+      "analyzed_at": "2026-12-19T01:28:15.392628+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2026-12-19T01:26:40.388787+00:00"
+  },
+  {
+    "id": "arxiv:2612.28616v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "OERG: Odd-Even Response Geometry for Efficient Test-Time Adversarial Defense of VLMs",
+    "authors": [
+      "Hongru Huang",
+      "Chi-Man Pun",
+      "Jielun Huang",
+      "Guoheng Huang"
+    ],
+    "abstract": "Vision-language models (VLMs) exhibit strong zero-shot generalization but remain vulnerable to adversarial perturbations. Recent test-time defenses exploit feature variations from randomly augmented views to guide adversarial restoration, yet the underlying mechanisms of variations remain poorly understood. Consequently, they often rely on numerous views to improve adversarial robustness, resulting in substantial inference overhead. Motivated by this concern, we investigate whether local responses of the visual encoder can guide adversarial sample restoration without extensive view augmentation. In this work, we probe a frozen visual encoder using paired symmetric random perturbations applied to input images, and decompose the feature responses into odd and even components. We find that, compared with clean samples, adversarial samples exhibit a larger reduction in even-response energy than in odd-response energy, showing a distinctive imbalance in local feature geometry. Motivated by this observation, we propose Odd-Even Response Geometry (OERG), which consists of three modules: Odd-Even Response Balance Detection (OEBD), Even-Response-Guided Restoration (EGR), and Semantic Score Trajectory Readout (SSTR). Specifically, OEBD computes an odd-even balance score to identify suspicious inputs. EGR uses even-response energy to guide single-step restoration. SSTR further extrapolates restoration-induced class-score displacements to refine predictions. OERG uses local odd-even responses to jointly guide adversarial detection and restoration without multi-view augmentation. Extensive experiments across eight datasets and three CLIP backbones demonstrate that OERG achieves strong adversarial robustness with lower inference latency.",
+    "published": "2026-12-17T13:11:11Z",
+    "updated": "2026-12-17T13:11:11Z",
+    "url": "https://arxiv.org/abs/2612.28616v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28616v1",
+    "categories": [
+      "cs.CV"
+    ],
+    "analysis": {
+      "summary": "Vision-language models (VLMs) exhibit strong zero-shot generalization but remain vulnerable to adversarial perturbations.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-cv"
+      ],
+      "analyzed_at": "2026-12-19T01:28:15.392700+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2026-12-19T01:26:40.388865+00:00"
+  },
+  {
+    "id": "arxiv:2612.28030v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "AdvCoT: Jailbreaking LLMs through Reasoning Trajectory Hijacking",
+    "authors": [
+      "Quanchen Zou",
+      "Guojun Li",
+      "Haowen Dai",
+      "Guangyuan Dong",
+      "Lei Wei",
+      "Zonghao Ying",
+      "Wenzhuo Xu",
+      "Deyue Zhang",
+      "Dongdong Yang",
+      "Xiangzheng Zhang"
+    ],
+    "abstract": "Modern Large Language Models (LLMs) undergo extensive safety alignment to refuse malicious requests, yet this process creates a fundamental tension between harmlessness and in-context instruction following. While contemporary alignment is highly effective against direct zero-shot queries, it remains vulnerable when harmful goals are embedded within structured reasoning patterns. Specifically, an LLM's autoregressive tendency to preserve in-context reasoning schemas can dominate its post-training refusal priors. To systematically expose and evaluate this vulnerability, we introduce Adversarial Chain-of-Thought (\\tool{}), a single-query, zero-iteration black-box jailbreak framework that steers the target model's conditional generation through in-context reasoning trajectories. Because aligned models refuse to produce unsafe intermediate logic natively, \\tool{} decouples trajectory synthesis from target execution by employing an unaligned open-weight auxiliary model offline to elicit explicit, causally coherent reasoning paths for semantically proximate proxy tasks. Structured as few-shot adversarial demonstrations, these trajectories bias the target model's conditional generation toward extending the demonstrated reasoning pattern and producing the prohibited output rather than triggering default refusals. Extensive evaluations across six frontier open-weight and proprietary LLMs on HarmBench and StrongREJECT demonstrate that \\tool{} achieves an average Attack Success Rate (ASR) of 90.57\\% on HarmBench and 89.56\\% on StrongREJECT (90.06\\% overall), substantially outperforming existing baselines and remaining resilient against token-, prompt-, classifier-, and demonstration-level defenses. Our findings reveal an alignment granularity mismatch between zero-shot refusal training and trajectory-based inference, underscoring the urgent need for reasoning-aware safety defenses.",
+    "published": "2026-12-17T06:45:46Z",
+    "updated": "2026-12-17T06:45:46Z",
+    "url": "https://arxiv.org/abs/2612.28030v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28030v1",
+    "categories": [
+      "cs.CR"
+    ],
+    "analysis": {
+      "summary": "Modern Large Language Models (LLMs) undergo extensive safety alignment to refuse malicious requests, yet this process creates a fundamental tension between harmlessness and in-context instruction following.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-cr"
+      ],
+      "analyzed_at": "2026-12-19T01:28:15.392783+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2026-12-19T01:26:40.388965+00:00"
+  },
+  {
+    "id": "arxiv:2612.28020v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "Hercules' Rebuke: Mission-Scoped Runtime Monitoring for LLM Agents",
+    "authors": [
+      "Zezhong Ren",
+      "Yuan Li",
+      "Yuqing Zhang",
+      "Charles Zhang"
+    ],
+    "abstract": "Prompt injection poses a fundamental authorization challenge for LLM agents. Attackers can induce unauthorized actions without bypassing tool permissions. They exploit the gap between an agent's capabilities and the user's task-specific intent. This gap is hard to close. User requests often leave critical parameters unspecified. Agents must obtain these values from external content, which may be attacker-controlled. We present Rebuke, a runtime monitor for task-scoped authorization. Untrusted data can supply task parameters, but should not determine what the agent is authorized to do. Rebuke captures user-stated constraints in a task-specific mission file. It enforces explicit constraints through deterministic value matching and asks users to approve unspecified values. Crucially, approval admits concrete values without expanding existing authorization rules. This separates authorization from untrusted observations while supporting underspecified tasks. We evaluate Rebuke on AgentDojo, Janus, and Progent. On AgentDojo, explicit constraints alone identify 84 of 185 attacks without user interaction. With a simulated careful user, Rebuke stops 154 attacks. On Progent's undefended traces, Rebuke stops 176 of 195 attacks while blocking 6 of 52 clean tasks. Progent stops 151 attacks and fails 20 clean tasks in live execution. Deployed live inside Janus, Rebuke executes no attack under its alignment-aware user in any run. These results demonstrate the potential of task-scoped authorization to mitigate prompt injection.",
+    "published": "2026-12-17T06:38:12Z",
+    "updated": "2026-12-17T06:38:12Z",
+    "url": "https://arxiv.org/abs/2612.28020v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28020v1",
+    "categories": [
+      "cs.CR"
+    ],
+    "analysis": {
+      "summary": "Prompt injection poses a fundamental authorization challenge for LLM agents.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-cr"
+      ],
+      "analyzed_at": "2026-12-19T01:28:15.392857+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2026-12-19T01:26:40.389040+00:00"
+  },
+  {
     "id": "arxiv:2612.26947v1",
     "source": "arXiv AI安全 最近两周",
     "database": "arxiv",
@@ -2888,229 +3131,5 @@
       "prompt_version": "security-paper-v1"
     },
     "fetched_at": "2026-12-08T07:46:07.474642+00:00"
-  },
-  {
-    "id": "arxiv:2612.09284v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "What's in a style: steering a reasoning model's response to prompt injections",
-    "authors": [
-      "Michael Mulligan"
-    ],
-    "abstract": "We study prompt injections in reasoning language models. From the chain of thought of gpt-oss-20b, we build a decision vector in its states that steers the model's response to an injection. We build the vector from a single injected text; remarkably, it also steers the model's response to other requests and formats. On the banking suite of the AgentDojo benchmark, subtracting the vector from every token a tool returns, without knowing where the injected text is, lowers the attack success rate from 67% to 18%, and the user's task is done as often as before. The vector can change the model's mind after the chain of thought has begun, but only if applied before the model has expressed its decision; after that, it loses most of its effect. The same construction works on three other models, a larger gpt-oss and two from other families. Code: https://github.com/michael-mulligan/whats-in-a-style",
-    "published": "2026-12-06T01:00:24Z",
-    "updated": "2026-12-06T01:00:24Z",
-    "url": "https://arxiv.org/abs/2612.09284v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.09284v1",
-    "categories": [
-      "cs.LG",
-      "cs.CL"
-    ],
-    "analysis": {
-      "summary": "We study prompt injections in reasoning language models.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-lg",
-        "cs-cl"
-      ],
-      "analyzed_at": "2026-12-12T11:55:05.702243+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-08T07:46:07.474690+00:00"
-  },
-  {
-    "id": "arxiv:2612.09263v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "SoK: The Practical Robustness Frontier: Cost-Aware Vulnerability Analysis for Deepfake Detectors",
-    "authors": [
-      "Shaikh Akib Shahriyar",
-      "Ben Brown",
-      "Armon Barton",
-      "Ning Zhang",
-      "Matthew Wright"
-    ],
-    "abstract": "Deepfake detection is a natural target for adversarial examples: digital data that are meant to fool both humans and detection algorithms alike. Yet adversarial robustness studies for visual face-forgery detection remain fragmented across isolated attacks, detector families, and defenses. In this Systematization of Knowledge (SoK), we evaluate 15 detectors across four families (Naive CNNs, Spatial, Frequency, and Video) and nine representative defenses on FaceForensics++ (FF++) and a modified DF40 benchmark spanning 23 modern face-swapping and face-reenactment pipelines. We introduce the \\emph{Practical Robustness Frontier (PRF)}, which tracks Attack Success Rate (ASR) as a function of query budget (zero-query transfer, low-query score-based probing, high-query hard-label estimation, and adaptive white-box attacks) and uses thresholds to quantify when detectors become operationally vulnerable. Across both datasets, zero-query transfer already threatens closed-API deployments (reaching 90.0\\% median ASR within Frequency detectors on modified DF40 and exposing CLIP--Effort backbone leakage). Under low-query attacks, frequency-aware detectors break earliest, while tightly coupled video architectures (I3D, TimeSformer, and TALL) delay black-box convergence by more than 3.6x on FF++ and more than 4.4x on modified DF40 relative to Naive CNNs (remaining right-censored beyond 25,000 queries). Representative defenses provide bounded early-query protection on tightly coupled video models, but none preserves reliable robustness across sustained querying, modified DF40, or adaptive attacks. Future evaluations should therefore report cost-aware attack frontiers under realistic deployment constraints.",
-    "published": "2026-12-06T00:09:43Z",
-    "updated": "2026-12-06T00:09:43Z",
-    "url": "https://arxiv.org/abs/2612.09263v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.09263v1",
-    "categories": [
-      "cs.CR"
-    ],
-    "analysis": {
-      "summary": "Deepfake detection is a natural target for adversarial examples: digital data that are meant to fool both humans and detection algorithms alike.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-cr"
-      ],
-      "analyzed_at": "2026-12-12T11:55:05.702311+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-08T07:46:07.474752+00:00"
-  },
-  {
-    "id": "arxiv:2612.09242v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "Societal and organisational drivers in AI safety",
-    "authors": [
-      "John H. R. May",
-      "Kelechi O. Uche",
-      "Neil Carhart"
-    ],
-    "abstract": "Artificial intelligence (AI) failures are already being reported, and failures in real-world applications could have serious consequences. As AI capabilities advance towards artificial superintelligence (ASI), the risks may become considerably greater. This paper takes as its premise that current technical assurance is inadequate to establish the safety of increasingly capable AI systems, and even more so for future ASI. It examines whether society's existing mechanisms for managing AI risks can provide the conditions necessary for effective assurance and governance to develop before vastly more capable AI systems emerge. Using causal loop diagrams (CLDs), the paper examines feedback structures linking markets, governments, regulators, public opinion and assurance science, and how their interactions collectively determine society's ability and willingness to wait for effective safety assurance and governance. The diagrams make complex arguments and interdependencies explicit, enabling them to be scrutinised and potentially addressed. They are argument models rather than empirically validated system models. The analysis finds many reasons for concern about society's ability to ensure the safety of increasingly capable AI systems. Its aim is to make these concerns and their underlying feedback structures explicit, so that they can be scrutinised and, hopefully, addressed. Using CLDs, it identifies a number of highly plausible systemic traps through which commercial incentives, competitive pressures, institutional constraints and weaknesses in assurance science could reinforce the under-development of and under-investment in AI safety, despite the risks. These traps could undermine society's ability and willingness to sustain the resources, commitment and time needed to develop effective assurance and governance before vastly more capable AI systems emerge.",
-    "published": "2026-12-05T23:29:24Z",
-    "updated": "2026-12-05T23:29:24Z",
-    "url": "https://arxiv.org/abs/2612.09242v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.09242v1",
-    "categories": [
-      "cs.CY"
-    ],
-    "analysis": {
-      "summary": "Artificial intelligence (AI) failures are already being reported, and failures in real-world applications could have serious consequences.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-cy"
-      ],
-      "analyzed_at": "2026-12-12T11:55:05.702388+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-08T07:46:07.474814+00:00"
-  },
-  {
-    "id": "arxiv:2612.09027v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "Sentinel: Vetting Agent Skills at the NLIP Tool Boundary",
-    "authors": [
-      "Uday Bhardwaj",
-      "Sagar Samtani"
-    ],
-    "abstract": "AI agents are increasingly used to automate software engineering and other high-impact tasks. However, these agents often rely on third-party agent skills (i.e., folders of instructions and scripts) that can harbor malicious code and instructions. Marketplaces use skill scanners to identify malicious skills when they are uploaded. However, vetting a skill becomes challenging due to changes after the scan and a lack of scanning for the copy that an agent loads. In this study, we designed Sentinel, a security extension for the Natural Language Interaction Protocol (NLIP), to automatically check the exact version of a skill with published rule-based and LLM-based scanners at the moment an agent loads it and return an allow, review, or block verdict. We systematically evaluated Sentinel with two rule-based scanners on 3,214 malicious skills (verified at run time) and 3,914 benign skills from MalSkillBench, and with two LLM-based scanners on a 1,300-skill sample. The rule-based scanners detected 56.8% of the malicious skills, but only 32.0% of the skills that attack through plain-language instructions (i.e., prompt injection). Replacing the weaker rule-based scanner with an LLM-based scanner on an open model increased the prompt-injection skills that Sentinel flagged from 34.3% to 56.0% and decreased the benign skills that it wrongly blocked from 6.8% to 2.8%, with a first check of about 18 s compared to 5 s. However, the scanners flagged 91% of prompt injections that ask the agent for a harmful action compared to 41% of those that target the agent's own role, goal, safety rules, or output. We also found that LLM-based scanners can report a successful scan when their model has failed, and one scanner changed its answer between scans on 20.7% of skills. Since ECMA-434 (the NLIP security standard) has no requirement for third-party components that an agent loads, we propose one.",
-    "published": "2026-12-05T16:51:51Z",
-    "updated": "2026-12-05T16:51:51Z",
-    "url": "https://arxiv.org/abs/2612.09027v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.09027v1",
-    "categories": [
-      "cs.CR",
-      "cs.AI"
-    ],
-    "analysis": {
-      "summary": "AI agents are increasingly used to automate software engineering and other high-impact tasks.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-cr",
-        "cs-ai"
-      ],
-      "analyzed_at": "2026-12-13T09:43:52.409818+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-08T07:46:07.474950+00:00"
-  },
-  {
-    "id": "arxiv:2612.07401v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "CouncilAttack: Red Teaming LLMs with a Deliberative Council over Fabricated Multi-Turn Dialogues",
-    "authors": [
-      "Francisco J. Cortés-Delgado",
-      "Mario Rodríguez Béjar",
-      "Giulio Zizzo",
-      "William F. Shen",
-      "Antonio Skarmeta",
-      "Stefano Braghin",
-      "Jose L. Hernandez-Ramos"
-    ],
-    "abstract": "Automated red teaming is widely used to surface LLM jailbreaks before deployment, yet most automated attackers draw their proposals from a single model. We present CouncilAttack, a closed-loop red-teaming framework in which a council of peer attacker LLMs independently generate candidate fabricated multi-turn dialogues, cross-critique and rank them, aggregate first-place preferences using Borda tie-breaking, and pass the ranked output to a chairman that refines or combines it into the attack sent to the target, with an in-loop 0-5 harm judge steering the next turn. To the best of our knowledge, this is the first attacker-side red-teaming framework to aggregate preferences across peer attack proposers through an explicit social-choice rule. Evaluated on HarmBench against four open-weight targets under a single fixed judge, a single configuration reaches 96% ASR$_{\\geq 4}$ on gpt-oss:20b and the union of five configurations reaches 98-100% across all four targets, outperforming strong single- and multi-turn baselines under the same judge. An independent judge, mistral-large, is stricter, rating the hardest target at 64% ASR$_{\\geq 4}$ versus 86% under the search judge, narrowly ahead of the re-scored baselines (FITD 62%, Crescendo 56%). The source-selected maximum-harm attacks then transfer verbatim to seven closed frontier models, reaching 58.8% ASR$_{\\geq 4}$ on gpt-5. At a matched target-query budget, a same-model council significantly improves strict full-jailbreak success over that model attacking alone (45.8 vs 36.9% ASR$_{\\geq 5}$, unadjusted $p=0.018$), whereas a heterogeneous roster does not; component ablations show that removing the cross-critique stage lowers attack success from 86% to 48% ASR$_{\\geq 4}$.",
-    "published": "2026-12-04T12:47:09Z",
-    "updated": "2026-12-04T12:47:09Z",
-    "url": "https://arxiv.org/abs/2612.07401v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.07401v1",
-    "categories": [
-      "cs.CR",
-      "cs.CL"
-    ],
-    "analysis": {
-      "summary": "Automated red teaming is widely used to surface LLM jailbreaks before deployment, yet most automated attackers draw their proposals from a single model.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-cr",
-        "cs-cl"
-      ],
-      "analyzed_at": "2026-12-07T03:40:51.658503+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-07T03:39:15.747344+00:00"
-  },
-  {
-    "id": "arxiv:2612.07331v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
-    "authors": [
-      "Keuntae Kim",
-      "Yong Suk Choi"
-    ],
-    "abstract": "That a refused attack colours later answers is expected of a model that reads the whole conversation; what carries it forward inside the model, and whether its cost can be removed without losing its protection, is unknown. Here we trace this carry-over to a compact neural circuit in eight open-weight models. After a harmful request or jailbreak attempt is refused, the same user's later harmless requests are refused more often, in real and in controlled conversations. The cause is a suspicion of the user, inferred from the user's actions rather than from their statements about themselves, that leaves the representation of the new request unchanged. A few attention heads that read past user turns drive late-layer neurons that shift every request towards refusal where the answer is produced, and excess refusals after real jailbreak attempts pass through the same site. The suspicion is also a defence: in Llama models it lies along the direction that refuses jailbreaks which split a harmful goal into harmless-looking steps. Resetting only the subspace that holds it restores harmless answers where the defence lies elsewhere, and checking the model's own output restores the defence where it does not. Over-refusal and protection against decomposed attacks can thus be one internal quantity, and locating it is what allows the cost to be removed without giving up the protection.",
-    "published": "2026-12-04T11:36:34Z",
-    "updated": "2026-12-04T11:36:34Z",
-    "url": "https://arxiv.org/abs/2612.07331v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.07331v1",
-    "categories": [
-      "cs.AI"
-    ],
-    "analysis": {
-      "summary": "That a refused attack colours later answers is expected of a model that reads the whole conversation; what carries it forward inside the model, and whether its cost can be removed without losing its protection, is unknown.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-ai"
-      ],
-      "analyzed_at": "2026-12-07T03:40:51.658572+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-07T03:39:15.747437+00:00"
   }
 ]
