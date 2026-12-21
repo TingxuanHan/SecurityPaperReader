@@ -1,6 +1,6 @@
 # Security Paper Reader
 
-自动抓取并总结安全相关论文。更新时间：2026-12-20 09:14 Asia/Shanghai
+自动抓取并总结安全相关论文。更新时间：2026-12-21 09:25 Asia/Shanghai
 
 ## 今日论文
 
