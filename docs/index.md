@@ -1,8 +1,208 @@
 # Security Paper Reader
 
-自动抓取并总结安全相关论文。更新时间：2026-12-22 11:24 Asia/Shanghai
+自动抓取并总结安全相关论文。更新时间：2026-12-23 10:40 Asia/Shanghai
 
 ## 今日论文
+
+### [Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models](https://arxiv.org/abs/2612.36131v1)
+
+**作者**：Georgios Politis, Evangelos Pappas
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-22 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.36131v1)
+
+**摘要总结**：Modern AI agents save compute by editing or deleting parts of their own prompt mid-task.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-ai` `cs-cl`
+
+---
+
+### [FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems](https://arxiv.org/abs/2612.35728v1)
+
+**作者**：Shuquan Wang, Erfan Pirmorad, Jack Ji
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-21 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.35728v1)
+
+**摘要总结**：LLM agents are increasingly deployed as teams, in which some agents read untrusted external data while more privileged agents take consequential actions.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-ai` `cs-cr` `cs-ma`
+
+---
+
+### [Provenance-Grounded Runtime Enforcement for Agentic SOC Assistants under Prompt Injection](https://arxiv.org/abs/2612.34533v1)
+
+**作者**：Georgios Koutidis, Nikolaos Kekatos, Theodoros Nestoridis, Alexios Lekidis, Panagiotis Katsaros, Tom Nianios
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-21 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.34533v1)
+
+**摘要总结**：In this paper, we study how to stop a large language model assistant in a security operations centre (SOC) from executing response actions that an attacker has planted in the data it reads.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-ai`
+
+---
+
+### [Best-of-Both-Worlds Bandits under Global Differential Privacy](https://arxiv.org/abs/2612.34531v1)
+
+**作者**：Keqin Chen, Yulian Wu, Canzhe Zhao, Vincent Y. F. Tan
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-21 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.34531v1)
+
+**摘要总结**：Best-of-both-worlds bandit algorithms exploit stochastic losses while retaining worst-case guarantees against adversarial losses, without knowing the environment in advance.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-lg` `cs-it`
+
+---
+
+### [Causal Pathways of Residual Steering and Its Complementarity with Prompt Defenses Against Indirect Prompt Injection in Mixture-of-Experts Language Models](https://arxiv.org/abs/2612.34443v1)
+
+**作者**：Takufumi Abe, Chonho Lee
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-21 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.34443v1)
+
+**摘要总结**：Indirect prompt injection (IPI) causes large language models (LLMs) to follow instructions embedded in external data.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cl`
+
+---
+
+### [REPLAIER: Investigation of Cross-platform Isolation and Monitoring Mechanisms for AI Agents](https://arxiv.org/abs/2612.34437v1)
+
+**作者**：Fabio Aliberti, Utkarsh Gupta, Lara Magdalena Lazier, Aritra Dhar
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-21 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.34437v1)
+
+**摘要总结**：AI agents execute code, commands, and API calls chosen by an LLM.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr`
+
+---
+
+### [BadPhoneAgent: Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misuse](https://arxiv.org/abs/2612.34327v1)
+
+**作者**：Yiming Sun, Chunyu Hong, Mi Zhang
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-21 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.34327v1)
+
+**摘要总结**：Phone-use agents operate mobile apps through native GUIs, giving them access to functions that social platforms rarely expose through public APIs, such as reporting.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cl` `cs-cr` `cs-cv`
+
+---
+
+### [Seeing the Past or Reading the Label? Claim-Level Measurement of Text Reliance and Error Propagation in VLM Descriptions of Historical Photographs](https://arxiv.org/abs/2612.33987v1)
+
+**作者**：Lin Du, Haolin Li, Deqian Kong, Zhuangzhuang Song
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-21 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.33987v1)
+
+**摘要总结**：National libraries and archives hold millions of under-catalogued historical images.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cv`
+
+---
+
+### [On the Role of Model Robustness in CLIP-Based Generation](https://arxiv.org/abs/2612.33587v1)
+
+**作者**：Mika Yagoda, Raja Giryes
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-20 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.33587v1)
+
+**摘要总结**：暂无
+
+**创新点**
+
+- 暂无
+
+**推荐理由**：暂无
+
+---
+
+### [Become a MindReadAR: Improving Shared Mental Models during AR-HRC through Epistemically Informed AR Guidance](https://arxiv.org/abs/2612.33090v1)
+
+**作者**：Christian Fronk, Zhehan Qu, Nicola Bezzo, Maria Gorlatova
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-20 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.33090v1)
+
+**摘要总结**：暂无
+
+**创新点**
+
+- 暂无
+
+**推荐理由**：暂无
+
+---
+
+### [PhantomMail: Misleading LLM Email Assistants with Hidden Text and Impostor Replies](https://arxiv.org/abs/2612.32569v1)
+
+**作者**：Mengxiao Wang, Nitesh Saxena
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-19 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.32569v1)
+
+**摘要总结**：暂无
+
+**创新点**
+
+- 暂无
+
+**推荐理由**：暂无
+
+---
 
 ### [Robustness After Specialization: Installing Adversarial Robustness in Speech Foundation Model Descendants](https://arxiv.org/abs/2612.32518v1)
 
@@ -1300,212 +1500,3 @@
 **推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
 
 `cs-cl` `cs-ir`
-
----
-
-### [Towards Safe Robotic Perception: A Black-Box Defense Against Typographic and Visual Jailbreak Attacks in LVLMs](https://arxiv.org/abs/2612.14241v1)
-
-**作者**：Ahmed Abdelnaby, Mohamed Elmahallawy
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-09 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.14241v1)
-
-**摘要总结**：Large Vision--Language Models (LVLMs) are increasingly deployed in embodied AI and robotic systems, where compromised visual perception can propagate to unsafe downstream decisions.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cv` `cs-ro`
-
----
-
-### [GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests](https://arxiv.org/abs/2612.14080v1)
-
-**作者**：Daniele Comi
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-08 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.14080v1)
-
-**摘要总结**：AI agents act under a declaration: a task, a mandate, or an objective announced to another agent.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cr` `cs-ai` `cs-lg` `cs-ma`
-
----
-
-### [GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests](https://arxiv.org/abs/2612.14080v2)
-
-**作者**：Daniele Comi
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-08 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.14080v2)
-
-**摘要总结**：AI agents act under a declaration: a task, a mandate, or an objective announced to another agent.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cr` `cs-ai` `cs-lg` `cs-ma`
-
----
-
-### [CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs](https://arxiv.org/abs/2612.13899v1)
-
-**作者**：Zijian Zhang, Zhen Zeng, Zhongshu Gu, Sandeep Pisharody
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-08 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.13899v1)
-
-**摘要总结**：Coding agents can now program robots by iteratively developing code in simulation and delivering a standalone program that runs without the agent in the loop.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-ro` `cs-ai` `cs-cr` `cs-cv`
-
----
-
-### [IGAS: Imagination-Guided Automated Attack Search for World Models](https://arxiv.org/abs/2612.12801v1)
-
-**作者**：Junjian Zhang, Hao Tan, Ruonan Li, Zhiyang Cui, Dong Zhu, Aiping Li, Zhaoquan Gu
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-08 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.12801v1)
-
-**摘要总结**：World-model agents have achieved strong performance across a broad range of control tasks, yet their adversarial robustness remains underexplored.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-ai`
-
----
-
-### [Adaptive SLM-Based Guardrails via Hybrid Loss LoRA Fine-tuning for Adversarial Robustness](https://arxiv.org/abs/2612.12682v1)
-
-**作者**：Tran Sinh Phuong Pham
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-08 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.12682v1)
-
-**摘要总结**：This work presents a lightweight adaptive guardrail framework that combines supervised contrastive learning with cross-entropy loss through a novel hybrid objective, enabling rapid adaptation to new threats while maintaining computational efficiency.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-ai` `cs-lg`
-
----
-
-### [Nullspan: Single-Pass Grounded Extraction, Calibrated Abstention, and Tree-Isolated 8K Typed Decisions with Zero Output Tokens](https://arxiv.org/abs/2612.12539v1)
-
-**作者**：Hemanth HM
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-08 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.12539v1)
-
-**摘要总结**：Production data extraction and workflow routing pipelines rely on autoregressive LLMs constrained to emit JSON token by token, causing four structural failure modes: per-token latency and output-token billing on multi-field documents, forged values under indirect prompt injection, uncalibrated hallucinations instead of abstention on missing fields, and option-order bias across candidate labels.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-ai`
-
----
-
-### [SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents](https://arxiv.org/abs/2612.12436v1)
-
-**作者**：Qiang Yu, Chuanyi Liu
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-08 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.12436v1)
-
-**摘要总结**：Indirect prompt injection (IPI) embeds malicious instructions in tool responses and induces large language model (LLM) agents to issue unauthorized tool calls.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cr` `cs-ai` `cs-cl` `cs-lg`
-
----
-
-### [Layered Role Authorization for LLM-Enabled Smart-Home Assistants: Execution-Time Enforcement Against Prompt Injection](https://arxiv.org/abs/2612.12274v1)
-
-**作者**：Shazid Bin Zaman, Sohan Gyawali, Ciprian Popoviciu, Yili Jiang, Jiaqi Huang, Robin Chataut
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-08 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.12274v1)
-
-**摘要总结**：Large language model (LLM)-enabled smart-home assistants translate natural-language requests and contextual information into operations that change the state of Internet of Things (IoT) devices.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cr`
-
----
-
-### [Obfuscation as the Next Stage of Prompt Injections](https://arxiv.org/abs/2612.11588v1)
-
-**作者**：Andrei Baroian, Jie Zhang, Avital Shafran, Florian Tramèr
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-07 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.11588v1)
-
-**摘要总结**：Prompt injection attacks are typically written in plain text, so anyone who finds one can read what it does.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cr` `cs-ai` `cs-lg`
-
----
-
-### [Keeping Safety Monitors When the Model Changes](https://arxiv.org/abs/2612.11554v1)
-
-**作者**：Antonio-Gabriel Chacón Menke, Marcos Galván-López
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-07 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.11554v1)
-
-**摘要总结**：Linear detectors on an LLM's activations can scan every reply for safety-relevant behaviours, such as harmful content, prompt injection or a drift away from its assistant persona.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-ai`
