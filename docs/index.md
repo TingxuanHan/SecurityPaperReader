@@ -1,8 +1,141 @@
 # Security Paper Reader
 
-自动抓取并总结安全相关论文。更新时间：2026-12-23 10:40 Asia/Shanghai
+自动抓取并总结安全相关论文。更新时间：2026-12-24 10:50 Asia/Shanghai
 
 ## 今日论文
+
+### [Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems](https://arxiv.org/abs/2612.37946v1)
+
+**作者**：Marlena Flüh, Tolga Erdönmez, Johannes Lohmöller, Soo-Yon Kim, Sandra Geisler, Daniel Truhn, Klaus Wehrle, Jan Pennekamp
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-22 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.37946v1)
+
+**摘要总结**：In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-ai` `cs-ma`
+
+---
+
+### [Multigenerational dynamics of safety mechanism contamination in cross-border AI distillation](https://arxiv.org/abs/2612.37084v1)
+
+**作者**：Miao-Miao Yi, C. P. Sun
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-22 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.37084v1)
+
+**摘要总结**：Safety policies for artificial intelligence (AI) models vary by deployment region, so cross-border knowledge distillation poses a risk of safety mechanism contamination that warrants attention.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-ai` `cond-mat-stat-mech`
+
+---
+
+### [AGENTGUARD: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents](https://arxiv.org/abs/2612.36688v1)
+
+**作者**：Radouane Bouchekir, Damir Safin, Dian Balta
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-22 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.36688v1)
+
+**摘要总结**：Large language model (LLM) agents increasingly act on users' behalf through external tools and services, exposing a gap between authentication and task-level authorization.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr`
+
+---
+
+### [Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents](https://arxiv.org/abs/2612.36512v1)
+
+**作者**：Mohammed Alshaalan, Miguel R. D. Rodrigues
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-22 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.36512v1)
+
+**摘要总结**：Tool-using large language model (LLM) agents are vulnerable to indirect prompt injection: an adversarial instruction hidden in a tool observation.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-ai` `cs-lg`
+
+---
+
+### [Safety and KV Compression Do Not Couple: Harmfulness-Refusal-Guided Token Deletion against Jailbreaks](https://arxiv.org/abs/2612.37759v1)
+
+**作者**：Xue Piao, Xuying Li, Huizhen Shu, Wenjie Sun
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-22 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.37759v1)
+
+**摘要总结**：KV-cache compression has recently been repurposed as a training-free, input-level jailbreak defense, on the assumption that attention-importance rankings (RobustKV) and key-space geometry (AnchorKV) can contribute to a safety decision.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-ai`
+
+---
+
+### [RidgeSteer: Ridge-Regularized Activation Steering for Large Language Models](https://arxiv.org/abs/2612.36331v1)
+
+**作者**：Mingxu Zhang, Ying Sun, Dazhong Shen, Yuhan Li, Lujundong Li, Shan Huang, Hui Xiong
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-22 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.36331v1)
+
+**摘要总结**：Activation steering modifies LLM behavior at inference time by adding direction vectors to intermediate representations.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-ai`
+
+---
+
+### [DepthGate: Depth-Aware Gated Steering for Instruction-Data Separation in LLMs](https://arxiv.org/abs/2612.36208v1)
+
+**作者**：Guiyi Zeng, Wei Liu, Junqing Yu, Wei Yang, Zikai Song
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-22 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.36208v1)
+
+**摘要总结**：Large language models often process trusted instructions that specify the task and untrusted data that supply task-relevant content within the same context.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-cl` `cs-lg`
+
+---
 
 ### [Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models](https://arxiv.org/abs/2612.36131v1)
 
@@ -162,13 +295,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-20 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.33587v1)
 
-**摘要总结**：暂无
+**摘要总结**：We conduct an in-depth study of the generative capabilities of CLIP, specifically exploring the extent to which text-guided image generation can be achieved without relying on complex, pretrained diffusion models.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`eess-iv` `eess-sp`
 
 ---
 
@@ -1367,136 +1503,3 @@
 **推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
 
 `cs-cr` `cs-cl`
-
----
-
-### [SafeGuide: From Refusal to Positive Guidance, A Large-Scale Bilingual Dataset for LLM Safety Alignment](https://arxiv.org/abs/2612.15066v1)
-
-**作者**：Qingyuan Zhong, Zhan Yu, Jing Zhao, Hao Li, Zhe Zhao, Yanlin Wang, Zhenxiang Yan, Jiachi Chen
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-09 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.15066v1)
-
-**摘要总结**：The rapid advancement of Large Language Models (LLMs) has highlighted the importance of ensuring their safety.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-ai`
-
----
-
-### [Monitorability Is Not Portability: Directed Evidence for Runtime Monitor Reuse](https://arxiv.org/abs/2612.14846v1)
-
-**作者**：Zhuang Qiang Bok, Zhongtian Sun
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-09 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.14846v1)
-
-**摘要总结**：AI safety monitors cannot be assumed to remain reliable when the underlying agent changes, even when upgrading to a more capable model.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-ai`
-
----
-
-### [GeoHyper: A Geometry-Constrained Hypernetwork for Context-Conditioned LoRA Generation in Multimodal Jailbreak Defense](https://arxiv.org/abs/2612.14611v1)
-
-**作者**：Xi Wang, Songlei Jian, Yiming Zhang, Xiaopeng Li, Bin Ji, Ma Jun, Baosheng Wang, Jie Yu
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-09 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.14611v1)
-
-**摘要总结**：Despite advances in safety alignment, Vision-Language Models (VLMs) frequently fail to generalize across structurally diverse and evasive attack scenarios.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-ai`
-
----
-
-### [Dynamic Discriminative Residual Experts for Continual Adversarial Defense](https://arxiv.org/abs/2612.14569v1)
-
-**作者**：Yusen Chen, Fei Ye, Qihe Liu, Adrian Bors, Shijie Zhou, JiGuo Yu
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-09 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.14569v1)
-
-**摘要总结**：Adversarial robustness in continual learning remains a challenging problem because new attack distributions arrive sequentially, previous adversarial data are typically unavailable, and test-time attack identities are unknown.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-lg`
-
----
-
-### [Chimera: Jailbreaking Text-to-Image Models via Multilingual Syllable Mixing](https://arxiv.org/abs/2612.14330v1)
-
-**作者**：Minjae Seo, Junhyuk Kang, Junhyung Oh, Myoungsung You, Wonwoo Choi, Hankyul Baek, Taekyoung Kwon
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-09 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.14330v1)
-
-**摘要总结**：Text-to-image (T2I) models are widely used for realistic image generation, and their misuse for harmful content generation is growing.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cr`
-
----
-
-### [Agentic AI Systems as Digital Insiders: The MA-STITM Framework for Multi-Agent Insider Threat Detection and Control](https://arxiv.org/abs/2612.14289v1)
-
-**作者**：Chandan Vedavyas, Anand Rao
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-09 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.14289v1)
-
-**摘要总结**：Autonomous AI agents deployed in enterprises hold valid credentials, operate inside organizational trust boundaries, and execute consequential actions without per-action human approval: the same structural conditions that insider threat research identifies as preconditions for insider risk.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cr`
-
----
-
-### [BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection](https://arxiv.org/abs/2612.14246v1)
-
-**作者**：Xinlong Xu, Leiming Yan
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-09 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.14246v1)
-
-**摘要总结**：Graph Retrieval-Augmented Generation (GraphRAG) can expose source text that was not itself ranked for query relevance.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cl` `cs-ir`
