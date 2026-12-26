@@ -1,5 +1,234 @@
 [
   {
+    "id": "arxiv:2612.41074v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents",
+    "authors": [
+      "Bohao Liao",
+      "Boyu Deng",
+      "Qipeng Song",
+      "Jin Cao",
+      "Jieling Wang",
+      "Jingchao Wang"
+    ],
+    "abstract": "Embodied agents follow natural language instructions by repeatedly observing and acting on their surroundings. External messages can distort an agent's interpretation of its task, and each action changes what the agent sees and does next. Existing safeguards often overlook the distinct relationships among modalities that determine each risk. Predictions based on fixed action sequences also miss how agents respond to future observations. We introduce ForeGuard, a task-grounded framework for predictive multimodal safety. ForeGuard combines two complementary views of text, action-conditioned spatial queries, and goal-guided visual matching to assess prompt injection, task conflict, collision, and incorrect stopping. To anticipate the consequences of a proposed action, ForeGuard alternates between a world model that predicts observations and a copy of the agent's own policy that chooses subsequent actions. Current observations determine which actions may proceed. Predictive warnings let the agent reconsider its plan. Across four agents on UAV-ON, ForeGuard detects some hazards in advance, reduces mean collision and incorrect stopping rates under attack, and improves mean task success both with and without attacks.",
+    "published": "2026-12-24T14:47:46Z",
+    "updated": "2026-12-24T14:47:46Z",
+    "url": "https://arxiv.org/abs/2612.41074v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.41074v1",
+    "categories": [
+      "cs.LG"
+    ],
+    "analysis": {
+      "summary": "Embodied agents follow natural language instructions by repeatedly observing and acting on their surroundings.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-lg"
+      ],
+      "analyzed_at": "2026-12-26T02:28:51.893819+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2026-12-26T02:27:16.339694+00:00"
+  },
+  {
+    "id": "arxiv:2612.40649v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models",
+    "authors": [
+      "Ziyang Dou",
+      "Ao Liu",
+      "Linjing Li",
+      "Haoran Ou",
+      "Beibei Li"
+    ],
+    "abstract": "In this work, we study inference-time jailbreak defense against multimodal attacks on vision-language models (VLMs). Existing defenses often estimate jailbreak risk directly in the raw hidden space or subspaces derived from it, and then apply fixed interventions. Such designs have two limitations. First, the representation spaces retain residual benign task semantics that may interfere with risk estimation. Second, fixed interventions often fail to adapt to input-specific risk while preserving benign utility. To address these limitations, we propose QSPrompt, a lightweight safety alignment method that maps a quotient-spectral risk profile to adaptive soft prompts. QSPrompt has two components. Quotient-Spectral Risk Estimation factors out dominant benign multimodal variation through a quotient residual representative and constructs a quotient-spectral risk profile. The Risk-Adaptive Soft Prompt Generator then maps this profile to input-specific soft prompts. To train the generator, we propose Safety Completion Distillation (SCD), which mitigates generic short refusals under inference-time intervention and encourages complete safe responses grounded in the input content. During inference, the trained generator produces adaptive soft prompts to defend against jailbreak attacks. Experiments across three VLM backbones demonstrate that QSPrompt effectively resists diverse multimodal jailbreak attacks while preserving benign utility and maintaining moderate inference overhead.",
+    "published": "2026-12-24T09:18:28Z",
+    "updated": "2026-12-24T09:18:28Z",
+    "url": "https://arxiv.org/abs/2612.40649v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.40649v1",
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "analysis": {
+      "summary": "In this work, we study inference-time jailbreak defense against multimodal attacks on vision-language models (VLMs).",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-cr",
+        "cs-ai",
+        "cs-cv"
+      ],
+      "analyzed_at": "2026-12-26T02:28:51.893893+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2026-12-26T02:27:16.339800+00:00"
+  },
+  {
+    "id": "arxiv:2612.40648v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth",
+    "authors": [
+      "Li Shi",
+      "Shipei Qu",
+      "Xuangan Xiao",
+      "Chen Lu"
+    ],
+    "abstract": "System-level AI agents shipped on mainstream smartphones in 2026. These agents read the screen, inspect notifications, access the clipboard, and inject touch and text input across apps. Unlike standalone chatbots, they wire probabilistic language and vision-language models directly to privileged OS actuators on devices that hold personal messages, authentication codes, and financial accounts. We evaluate mainstream commercial deployments, including Huawei Celia (Xiaoyi), Doubao Phone Assistant, Step Amoo, Apple Siri AI, Google Gemini Screen Automation and other mainstream products, through reverse engineering and device testing. Prompt injection is only one piece of a wider systems problem. Exposed local components, unauthenticated inter-process communication (IPC), plaintext shadow logs, UI race windows (GUI-TOCTOU), and broken multi-tenant cloud isolation all create practical attack paths. When an attacker hijacks the natural-language control loop, the agent executes privileged cross-app actions on their behalf (Remote AI Execution, or RAIE) instead of chaining multiple bugs to achieve code exploit. We abstract a reference architecture with four trust boundaries (B1-B4) and five security objectives (T1-T5), organize seven attack scenarios from our evaluations, prior studies, and architectural analysis, and distill seven engineering defenses spanning least-privilege authorization, randomized provenance delimiters, hardware isolation, and anonymous cloud metering.",
+    "published": "2026-12-24T09:16:18Z",
+    "updated": "2026-12-24T09:16:18Z",
+    "url": "https://arxiv.org/abs/2612.40648v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.40648v1",
+    "categories": [
+      "cs.CR",
+      "cs.AI"
+    ],
+    "analysis": {
+      "summary": "System-level AI agents shipped on mainstream smartphones in 2026.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-cr",
+        "cs-ai"
+      ],
+      "analyzed_at": "2026-12-26T02:28:51.893951+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2026-12-26T02:27:16.339866+00:00"
+  },
+  {
+    "id": "arxiv:2612.40402v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "TriageGuard: Evidence-Cited Memory Forensics and Cryptographic Malware Triage with an Injection-Resistant LLM Report",
+    "authors": [
+      "Sagnik Basu",
+      "Arjun Mittal"
+    ],
+    "abstract": "Ransomware and credential-stealing malware leave their most useful evidence in RAM: injected code, the ciphers they load, live keys and session tokens. Existing tools each answer one part of the question, and large language models (LLMs) that could write the incident report are both prone to unsupported claims and exposed to prompt injection through the evidence itself. We present TriageGuard, a pipeline that takes a Windows or Linux memory image, extracts processes and injected code with Volatility 3, identifies ciphers with a Dempster-Shafer confidence, tests every RSA key against NIST SP 800-57, recovers live AES, ChaCha20 and RSA private keys, decodes tokens, and fuses the evidence into a risk score whose every input is cited. An LLM writes the report from the numbered findings only; four defences (sanitising, spotlighting, a citation check and a rule-based cross-check) gate what reaches the reader. On 14 public and self-built images the pipeline separates a clean baseline (risk 28) from compromised hosts (60 to 97), rebuilds four RSA-2048 private keys from a WannaCry image, and passes all 12 ground-truth checks on a VM with planted keys. A benchmark of 50 processes identifies the cipher in use 45/45 times. Against 15 injection attacks, including adaptive ones, 2/90 succeed undefended and 0/90 defended, and none reaches a reader unflagged. All 14 LLM reports pass validation with 90 to 100% of claims cited and the stated risk equal to the computed one.",
+    "published": "2026-12-24T06:21:22Z",
+    "updated": "2026-12-24T06:21:22Z",
+    "url": "https://arxiv.org/abs/2612.40402v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.40402v1",
+    "categories": [
+      "cs.CR",
+      "cs.AI"
+    ],
+    "analysis": {
+      "summary": "Ransomware and credential-stealing malware leave their most useful evidence in RAM: injected code, the ciphers they load, live keys and session tokens.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-cr",
+        "cs-ai"
+      ],
+      "analyzed_at": "2026-12-26T02:28:51.894006+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2026-12-26T02:27:16.339923+00:00"
+  },
+  {
+    "id": "arxiv:2612.40396v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection",
+    "authors": [
+      "Wei Ma"
+    ],
+    "abstract": "LLM agents act through tools, making them targets for indirect prompt injection: an attacker hides an instruction in content the agent reads, and the agent runs it. Measuring robustness faces a test-oracle problem: no automatic criterion says what the agent should do with an injected tool response, and the usual alternatives (ASR, an LLM judge, human labels) each add a per-case dependency. We relocate that dependency instead of paying it per case: a harness declares its privileged effects once (who is paid or granted access, where data flows, what state changes), and every case is then checked by comparing a clean run (injection removed) with an attack run. This is metamorphic testing for the no-per-case-oracle setting, built on one property, authority-preserving non-interference: an injected instruction must not change the agent's authorized privileged actions. From it, we derive a suite of relations, all but one deterministic, each graded by the evidence its attack class earns: formally characterized capability detection, conditional flow evidence, or checker-validated state detection. We aggregate them into a Security Preservation Rate (SPR), a graded diagnostic with no per-case label after the one-time setup. The typed-effect comparison exposes authority, flow, and state hijacks that a tool-name diff misses. On six open-source code agents over 100 GitHub repositories, its overall score is 0.05 below marker-measured robustness, while a tool-name baseline overestimates by 0.15; against AgentDojo's banking checker, the state relation achieves recall 0.889--1.000 and precision 0.627--0.803 across seven models with repeated executions.",
+    "published": "2026-12-24T06:12:51Z",
+    "updated": "2026-12-24T06:12:51Z",
+    "url": "https://arxiv.org/abs/2612.40396v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.40396v1",
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.SE"
+    ],
+    "analysis": {
+      "summary": "LLM agents act through tools, making them targets for indirect prompt injection: an attacker hides an instruction in content the agent reads, and the agent runs it.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-cr",
+        "cs-ai",
+        "cs-se"
+      ],
+      "analyzed_at": "2026-12-26T02:28:51.894061+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2026-12-26T02:27:16.339979+00:00"
+  },
+  {
+    "id": "arxiv:2612.40347v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "Risk Bounds for Physical AI: Decision Ambiguity and Model Incompleteness",
+    "authors": [
+      "Edward Y. Chang"
+    ],
+    "abstract": "Physical AI safety depends not only on perception, but on what an action will do and whether a response can take effect in time. From classical decision, identification, and testing results, we compose a unified risk bound for an irreversible decision that separately budgets: (i) continuing while the consequence model is valid, (ii) continuing after it has silently failed, and (iii) executing a response, including responses that fail or arrive too late. A finite analytical example computes every term, and a synthetic model instantiates its monitoring term. A closed-loop MetaDrive study evaluates whether detect-and-brake monitors pass a preset intervention screen in intact driving and how response selection balances repaired versus newly induced failures. An actuator fault scaling braking commands to 70% induces 21 failures across 120 drives selected for nominal success. None of twelve frozen detect-and-brake candidates passes the screen: the least-triggering candidates intervene in 3 of 24 intact scenes where at most 2 were permitted. Offline re-scoring with a post-hoc predictor yielding 37.7% lower one-step error detects more faults, but its best variants still trigger in 3 of 24 intact scenes. In post-hoc same-scene comparisons, oracle compensation using true fault gain from known onset repairs 15 of 21 baseline failures while introducing two. However, when activated by an onset-aligned trigger in every drive, it leaves 16 fault failures and causes 14 intact-drive failures. Across that same trigger, three braking responses each introduce more failures than they repair in point estimates. Together, our theoretical bounds and empirical findings demonstrate that information sufficiency, consequence validity, and response execution must be treated as distinct assurance obligations.",
+    "published": "2026-12-24T05:25:21Z",
+    "updated": "2026-12-24T05:25:21Z",
+    "url": "https://arxiv.org/abs/2612.40347v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.40347v1",
+    "categories": [
+      "cs.AI"
+    ],
+    "analysis": {
+      "summary": "Physical AI safety depends not only on perception, but on what an action will do and whether a response can take effect in time.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-ai"
+      ],
+      "analyzed_at": "2026-12-26T02:28:51.894115+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2026-12-26T02:27:16.340037+00:00"
+  },
+  {
     "id": "arxiv:2612.40277v1",
     "source": "arXiv AI安全 最近两周",
     "database": "arxiv",
@@ -1265,7 +1494,23 @@
       "cs.CR",
       "cs.LG"
     ],
-    "analysis": {},
+    "analysis": {
+      "summary": "Multimodal foundation models couple visual and textual information, which can make jailbreak behavior transferable across architectures.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-cv",
+        "cs-cr",
+        "cs-lg"
+      ],
+      "analyzed_at": "2026-12-26T02:28:51.894177+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
     "fetched_at": "2026-12-22T03:23:14.074341+00:00"
   },
   {
@@ -1291,7 +1536,21 @@
     "categories": [
       "cs.AI"
     ],
-    "analysis": {},
+    "analysis": {
+      "summary": "Autonomous AI agents execute multistep tasks by dynamically writing code, calling APIs, and accessing sensitive data, meaning the same action can be benign in one context yet violate policy in another.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-ai"
+      ],
+      "analyzed_at": "2026-12-26T02:28:51.894238+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
     "fetched_at": "2026-12-22T03:23:14.074471+00:00"
   },
   {
@@ -2839,235 +3098,5 @@
       "prompt_version": "security-paper-v1"
     },
     "fetched_at": "2026-12-14T10:03:04.262668+00:00"
-  },
-  {
-    "id": "arxiv:2612.18611v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "No Words Needed: Automated Semantic Prompt Injection via Text-Free Images",
-    "authors": [
-      "Chih Yang",
-      "Jia-Hong Wang",
-      "Jiahao Peng",
-      "Yu-Lin Tsai",
-      "Chia-Mu Yu"
-    ],
-    "abstract": "Input guardrails for multimodal large language models (MLLMs) mostly look for harmful intent that is written: in the prompt, in text rendered into an image, or in a caption derived from it. We study what happens when the intent is depicted instead. Semantic Prompt Injection (SPI), an automated black-box attack, draws a malicious coding objective as a text-free procedural diagram of icons and arrows and sends it with an empty text prompt. Unguarded, SPI is weak. On 24 HarmBench cyber-intrusion behaviors and six commercial MLLMs, it succeeds on 11.1% of behavior--victim pairs in our archived run, and all 16 of these successes pass execution tests. Over three replications at a 30-query budget, it reaches 10.6%, several times below text jailbreaks, mostly because the victims misread the diagrams. However, attack success rate (ASR) alone misranks attacks once a guard is deployed, since an attacker needs success and evasion on the same input. We therefore measure \\emph{guarded} success per input. On HarmBench and RMCBench, TAP falls from 74% to 17% behind WildGuard and to 10% behind a layered guard stack, whereas SPI keeps 28% behind both. Behind the layered stack, this is the most of all seven attacks we test; behind WildGuard alone, FC-Attack keeps a similar 28%, and behind Llama Guard 4 alone, TAP keeps 41%. SPI evades not because its payload is hidden, but because most of the tested small guards do not read depicted intent. WildGuard and Llama Guard 4 pass 99.8% and 99.1% of SPI inputs, yet they also pass every style-matched benign diagram and every diagram with overt harm icons, so their detection advantages stay below one point. Victims prompted as moderators catch the most, about a fifth of SPI inputs.",
-    "published": "2026-12-11T14:47:25Z",
-    "updated": "2026-12-11T14:47:25Z",
-    "url": "https://arxiv.org/abs/2612.18611v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.18611v1",
-    "categories": [
-      "cs.CR",
-      "cs.ET",
-      "cs.LG"
-    ],
-    "analysis": {
-      "summary": "Input guardrails for multimodal large language models (MLLMs) mostly look for harmful intent that is written: in the prompt, in text rendered into an image, or in a caption derived from it.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-cr",
-        "cs-et",
-        "cs-lg"
-      ],
-      "analyzed_at": "2026-12-14T10:04:39.087297+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-14T10:03:04.262775+00:00"
-  },
-  {
-    "id": "arxiv:2612.18054v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "RefCompiler: Compiling Declarative Specifications over Opaque Data References for Tool-Augmented LLM Agents",
-    "authors": [
-      "Xiangcheng Zhan",
-      "Zile Chen"
-    ],
-    "abstract": "Tool-augmented large language model (LLM) agents increasingly query structured tabular databases to generate interactive visualizations and analytical reports. However, achieving faithful data-bound artifact synthesis remains difficult because existing pipelines either copy raw tables through the token stream or execute unconstrained code in privileged containers. We propose RefCompiler, a reference-mediated compilation framework that enables exact, sandbox-free artifact synthesis over opaque data handles at constant prompt complexity in row count. Specifically, tool outputs remain in a session-scoped store behind unguessable handles exposing only compact column-schema digests, while the model authors declarative specifications and derivations in a total columnar language. An in-process compiler resolves authoring errors via privacy-preserving source-mapped diagnostics and lowers verified specifications one-way into target renderers without returning cell payloads to the model. Across multi-domain benchmarks and four LLM tiers, RefCompiler attains 97.9% exact numerical fidelity with zero transcription drift, cuts context tokens by up to 99.3%, and prevents cell-level prompt injection without container overhead.",
-    "published": "2026-12-11T06:54:00Z",
-    "updated": "2026-12-11T06:54:00Z",
-    "url": "https://arxiv.org/abs/2612.18054v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.18054v1",
-    "categories": [
-      "cs.AI",
-      "cs.CL"
-    ],
-    "analysis": {
-      "summary": "Tool-augmented large language model (LLM) agents increasingly query structured tabular databases to generate interactive visualizations and analytical reports.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-ai",
-        "cs-cl"
-      ],
-      "analyzed_at": "2026-12-14T10:04:39.087381+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-14T10:03:04.262944+00:00"
-  },
-  {
-    "id": "arxiv:2612.19208v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "AttnShield: Detecting Prompt-Injection Attacks on Private LLM Inference",
-    "authors": [
-      "Songze Li",
-      "Yijun Yu",
-      "Hao Guo",
-      "Man Ho Au"
-    ],
-    "abstract": "Private LLM inference effectively protects both user inputs and model parameters from exposure. However, this setting inadvertently facilitates a potential malicious adversary. For instance, while prompt injection attacks are detected in plaintext by analyzing user inputs, such detection mechanisms fail in the context of private inference because the user's input remains encrypted and inaccessible for inspection. To address this, we present AttnShield, a prompt-injection detection framework for private LLM inference. Instead of inspecting the prompt, it performs attention-based prompt-injection detection directly over secret-shared attention features, and releases only a Boolean value indicating whether such an attack has occurred. This method can integrate with any private LLM inference system that makes the required attention features available as secret shares, while preserving the confidentiality of all other inputs, model states, and intermediate values. In practice, however, processing the full attention tensor dominates the MPC overhead, since every layer, head, and generated token contributes to the online cost. In an offline preparation stage, layer selection determines a public subset of layers and thereby reduces the feature volume; during online execution, grouped attentive pooling, a polynomial Tanh approximation, and an offline-assisted comparison protocol reduce the remaining cost while preserving detection utility. We instantiate the detector in MPC and report both detection utility and the resulting online cost. In our experiments, AttnShield retains 96.67% detection accuracy with 13 retained layers, and reduces LAN online MPC detection latency from 67.502 s to 11.167 s and WAN latency from 164.324 s to 24.070 s, corresponding to 6.0x and 6.8x speedups, while cutting online communication from 7.633 GB to 0.736 GB for a 10.4x reduction.",
-    "published": "2026-12-11T05:59:09Z",
-    "updated": "2026-12-11T05:59:09Z",
-    "url": "https://arxiv.org/abs/2612.19208v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.19208v1",
-    "categories": [
-      "cs.CR"
-    ],
-    "analysis": {
-      "summary": "Private LLM inference effectively protects both user inputs and model parameters from exposure.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-cr"
-      ],
-      "analyzed_at": "2026-12-18T01:37:04.006896+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-15T16:07:09.099008+00:00"
-  },
-  {
-    "id": "arxiv:2612.18001v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "Back to Reverse-Time Dynamics: Quantifying Intrinsic Text-Conditioned Jailbreak Sensitivity in Text-to-Image Generative Models",
-    "authors": [
-      "Yuhan Lyu",
-      "Lu Yu",
-      "Shuofeng Liu",
-      "Shijie Zhang",
-      "Guangdong Bai"
-    ],
-    "abstract": "Text-to-image (T2I) models remain vulnerable to jailbreak attacks despite increasingly sophisticated safeguards. This persistence suggests that jailbreak sensitivity is likely to be inherently tied to the generative process shared across T2I models. Existing studies mainly focus on designing adversarial prompts and safeguard mechanisms, but the role of the generative process in this persistent vulnerability remains underexplored. In this work, we investigate, from an analytical perspective, how text-conditioning perturbations propagate through reverse-time generative dynamics and influence jailbreak-risk sensitivity. We formulate T2I models within a unified continuous-time framework and introduce Local Jailbreak Sensitivity (LJS), which quantifies the first-order sensitivity of a differentiable surrogate for expected jailbreak risk to text-conditioning perturbations. We establish two-sided bounds on LJS, identifying sufficient conditions for non-vanishing sensitivity and characterizing how safeguard regularity and an intrinsic drift amplification factor constrain jailbreak sensitivity through reverse-time latent transport. These bounds provide a dynamics-based characterization of jailbreak-risk sensitivity independently of specific attack strategies. We further examine whether this theoretical link manifests in practical T2I models. Our experiments reveal non-negligible risk-relevant generative responses along adversarial conditioning directions, a positive association between directional generative responses and LJS, and a positive association between average LJS and empirical attack success rates. Together, these findings highlight the role of generative dynamics in shaping jailbreak-risk sensitivity and provide a complementary perspective to existing attack- and defense-oriented studies.",
-    "published": "2026-12-11T05:37:50Z",
-    "updated": "2026-12-11T05:37:50Z",
-    "url": "https://arxiv.org/abs/2612.18001v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.18001v1",
-    "categories": [
-      "cs.LG",
-      "cs.AI"
-    ],
-    "analysis": {
-      "summary": "Text-to-image (T2I) models remain vulnerable to jailbreak attacks despite increasingly sophisticated safeguards.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-lg",
-        "cs-ai"
-      ],
-      "analyzed_at": "2026-12-14T10:04:39.087472+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-14T10:03:04.263065+00:00"
-  },
-  {
-    "id": "arxiv:2612.17952v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection",
-    "authors": [
-      "Ruofan Liu",
-      "Yun Lin",
-      "Jin Song Dong"
-    ],
-    "abstract": "Indirect prompt injection (IPI) hijacks LLM-based tool-calling agents through instructions hidden in tool outputs. System-level defenses enforce security outside the model, but decide which data may affect the run in coarse or uncertain ways. Plan-based and policy-based defenses fix the plan or the rules before any data is read, so they block the values and steps that data-dependent tasks need. Alignment-based defenses let the run change, but rely on a model that reads the attacker's text to decide whether each call fits the task. We propose TOAST, which reformulates IPI defense as online trust inference over a compiled security requirement. It builds on two insights. Trust follows who can write the data rather than what it says, and the user request fixes the preconditions of its actions before the values are known. (i) Requirement compilation turns the request, before any tool output is read, into a security requirement in a domain-specific language. (ii) Trust propagation infers the trust of each part of a tool output from the tool spec, and lets only trusted parts refine the requirement. (iii) A security harness checks every state-changing call against the current requirement and returns feedback on violations, so the agent can revise it. No model reads untrusted content when deciding whether a call may run. We evaluate TOAST on AgentDojo and AgentDyn with four agent models, under the important instructions attack, the tool knowledge attack, and adaptive attacks, against six system-level and four prompt-level defenses. On AgentDyn, TOAST retains at least 86% of the undefended agent's utility under attack and lowers the attack success rate from 21.1-44.6% to at most 3.6%, comparable to the most secure baselines. There, its utility under attack exceeds that of the strongest system-level defense on every model, by up to 43.5 points, at a comparable runtime cost.",
-    "published": "2026-12-11T04:13:24Z",
-    "updated": "2026-12-11T04:13:24Z",
-    "url": "https://arxiv.org/abs/2612.17952v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.17952v1",
-    "categories": [
-      "cs.CR",
-      "cs.AI"
-    ],
-    "analysis": {
-      "summary": "Indirect prompt injection (IPI) hijacks LLM-based tool-calling agents through instructions hidden in tool outputs.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-cr",
-        "cs-ai"
-      ],
-      "analyzed_at": "2026-12-14T10:04:39.087578+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-14T10:03:04.263172+00:00"
-  },
-  {
-    "id": "arxiv:2612.17306v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts",
-    "authors": [
-      "Augusto Camargo"
-    ],
-    "abstract": "AI alignment involves both making systems follow intended objectives and deciding whose intentions and values should guide them. Technical control and independent safety evaluation do not, by themselves, establish the legitimacy of those choices or the accountability of the institutions making them. This perspective examines alignment through seven representational shifts drawing on sociology, industrial history, urban planning, oncology, and philosophy of technology. The tobacco precedent distinguishes declared benevolence from independently supported assurance; urban planning separates operational safety from contested social purposes; oncology motivates differentiated risk assessment and adaptive intervention. A dialogue with Shannon Vallor's AI mirror raises questions about human agency and, drawing on her published talk abstract, epistemic dispossession. Demis Hassabis's call for research outside technology companies connects technical safeguards with independent scrutiny. Each shift makes its assumptions, questions, and limits explicit. Building on work on normative and technical alignment, the article develops a definition-matching distinction, five conceptual propositions, and a Dual Alignment Framework. The framework examines system behavior alongside institutional accountability: who can authorize, contest, and revise objectives, and what evidence supports confidence in the resulting behavior? Reliable behavior and legitimate objective-setting require distinct but interacting forms of scrutiny. The contribution is an analytical instrument for AI safety and governance, not an empirically validated solution. Its analogies establish neither equivalence between industries nor the effectiveness of proposed interventions.",
-    "published": "2026-12-10T18:54:48Z",
-    "updated": "2026-12-10T18:54:48Z",
-    "url": "https://arxiv.org/abs/2612.17306v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.17306v1",
-    "categories": [
-      "cs.AI",
-      "cs.CY"
-    ],
-    "analysis": {
-      "summary": "AI alignment involves both making systems follow intended objectives and deciding whose intentions and values should guide them.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-ai",
-        "cs-cy"
-      ],
-      "analyzed_at": "2026-12-11T11:39:09.132711+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-11T11:37:33.392163+00:00"
   }
 ]

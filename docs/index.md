@@ -1,8 +1,122 @@
 # Security Paper Reader
 
-自动抓取并总结安全相关论文。更新时间：2026-12-25 10:41 Asia/Shanghai
+自动抓取并总结安全相关论文。更新时间：2026-12-26 10:28 Asia/Shanghai
 
 ## 今日论文
+
+### [ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents](https://arxiv.org/abs/2612.41074v1)
+
+**作者**：Bohao Liao, Boyu Deng, Qipeng Song, Jin Cao, Jieling Wang, Jingchao Wang
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-24 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.41074v1)
+
+**摘要总结**：Embodied agents follow natural language instructions by repeatedly observing and acting on their surroundings.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-lg`
+
+---
+
+### [QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models](https://arxiv.org/abs/2612.40649v1)
+
+**作者**：Ziyang Dou, Ao Liu, Linjing Li, Haoran Ou, Beibei Li
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-24 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.40649v1)
+
+**摘要总结**：In this work, we study inference-time jailbreak defense against multimodal attacks on vision-language models (VLMs).
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-ai` `cs-cv`
+
+---
+
+### [Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth](https://arxiv.org/abs/2612.40648v1)
+
+**作者**：Li Shi, Shipei Qu, Xuangan Xiao, Chen Lu
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-24 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.40648v1)
+
+**摘要总结**：System-level AI agents shipped on mainstream smartphones in 2026.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-ai`
+
+---
+
+### [TriageGuard: Evidence-Cited Memory Forensics and Cryptographic Malware Triage with an Injection-Resistant LLM Report](https://arxiv.org/abs/2612.40402v1)
+
+**作者**：Sagnik Basu, Arjun Mittal
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-24 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.40402v1)
+
+**摘要总结**：Ransomware and credential-stealing malware leave their most useful evidence in RAM: injected code, the ciphers they load, live keys and session tokens.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-ai`
+
+---
+
+### [Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection](https://arxiv.org/abs/2612.40396v1)
+
+**作者**：Wei Ma
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-24 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.40396v1)
+
+**摘要总结**：LLM agents act through tools, making them targets for indirect prompt injection: an attacker hides an instruction in content the agent reads, and the agent runs it.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-ai` `cs-se`
+
+---
+
+### [Risk Bounds for Physical AI: Decision Ambiguity and Model Incompleteness](https://arxiv.org/abs/2612.40347v1)
+
+**作者**：Edward Y. Chang
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-24 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.40347v1)
+
+**摘要总结**：Physical AI safety depends not only on perception, but on what an action will do and whether a response can take effect in time.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-ai`
+
+---
 
 ### [Improving Attacks on Agents with Adversarial Decision Support](https://arxiv.org/abs/2612.40277v1)
 
@@ -618,13 +732,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-18 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.30987v1)
 
-**摘要总结**：暂无
+**摘要总结**：Multimodal foundation models couple visual and textual information, which can make jailbreak behavior transferable across architectures.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cv` `cs-cr` `cs-lg`
 
 ---
 
@@ -634,13 +751,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-18 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.30197v1)
 
-**摘要总结**：暂无
+**摘要总结**：Autonomous AI agents execute multistep tasks by dynamically writing code, calling APIs, and accessing sensitive data, meaning the same action can be benign in one context yet violate policy in another.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-ai`
 
 ---
 
@@ -1395,117 +1515,3 @@
 **推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
 
 `cs-cr`
-
----
-
-### [No Words Needed: Automated Semantic Prompt Injection via Text-Free Images](https://arxiv.org/abs/2612.18611v1)
-
-**作者**：Chih Yang, Jia-Hong Wang, Jiahao Peng, Yu-Lin Tsai, Chia-Mu Yu
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-11 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.18611v1)
-
-**摘要总结**：Input guardrails for multimodal large language models (MLLMs) mostly look for harmful intent that is written: in the prompt, in text rendered into an image, or in a caption derived from it.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cr` `cs-et` `cs-lg`
-
----
-
-### [RefCompiler: Compiling Declarative Specifications over Opaque Data References for Tool-Augmented LLM Agents](https://arxiv.org/abs/2612.18054v1)
-
-**作者**：Xiangcheng Zhan, Zile Chen
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-11 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.18054v1)
-
-**摘要总结**：Tool-augmented large language model (LLM) agents increasingly query structured tabular databases to generate interactive visualizations and analytical reports.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-ai` `cs-cl`
-
----
-
-### [AttnShield: Detecting Prompt-Injection Attacks on Private LLM Inference](https://arxiv.org/abs/2612.19208v1)
-
-**作者**：Songze Li, Yijun Yu, Hao Guo, Man Ho Au
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-11 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.19208v1)
-
-**摘要总结**：Private LLM inference effectively protects both user inputs and model parameters from exposure.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cr`
-
----
-
-### [Back to Reverse-Time Dynamics: Quantifying Intrinsic Text-Conditioned Jailbreak Sensitivity in Text-to-Image Generative Models](https://arxiv.org/abs/2612.18001v1)
-
-**作者**：Yuhan Lyu, Lu Yu, Shuofeng Liu, Shijie Zhang, Guangdong Bai
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-11 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.18001v1)
-
-**摘要总结**：Text-to-image (T2I) models remain vulnerable to jailbreak attacks despite increasingly sophisticated safeguards.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-lg` `cs-ai`
-
----
-
-### [TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection](https://arxiv.org/abs/2612.17952v1)
-
-**作者**：Ruofan Liu, Yun Lin, Jin Song Dong
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-11 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.17952v1)
-
-**摘要总结**：Indirect prompt injection (IPI) hijacks LLM-based tool-calling agents through instructions hidden in tool outputs.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cr` `cs-ai`
-
----
-
-### [Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts](https://arxiv.org/abs/2612.17306v1)
-
-**作者**：Augusto Camargo
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-10 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.17306v1)
-
-**摘要总结**：AI alignment involves both making systems follow intended objectives and deciding whose intentions and values should guide them.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-ai` `cs-cy`
