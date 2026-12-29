@@ -1,8 +1,84 @@
 # Security Paper Reader
 
-自动抓取并总结安全相关论文。更新时间：2026-12-28 10:16 Asia/Shanghai
+自动抓取并总结安全相关论文。更新时间：2026-12-29 12:18 Asia/Shanghai
 
 ## 今日论文
+
+### [Who Guards the Guardrail? Stress-Testing Step-Level Agent Monitors against Prompt Injection](https://arxiv.org/abs/2612.43005v1)
+
+**作者**：Michael Eniolade, Hemant Kumar B K, Zitha Sasindran, Gloria F. Bryant
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-26 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.43005v1)
+
+**摘要总结**：A monitor that reads an agent's tool output also reads text written by whoever controls that output.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-cy`
+
+---
+
+### [SGuard: A Semantic Firewall for LLM Agents at the Network Gateway](https://arxiv.org/abs/2612.42606v1)
+
+**作者**：Cheng Li, Peichun Hua, Yibo Huang, Shihan Lin, Shinan Liu, Yunming Xiao
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-26 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.42606v1)
+
+**摘要总结**：Large language model (LLM) agents are increasingly deployed in personal and enterprise environments, where they invoke tools to access data and act on users' behalf.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr`
+
+---
+
+### [Pathology-Oriented Unified Parameter-Efficient Fine-Tuning for Cataract Classification](https://arxiv.org/abs/2612.41752v1)
+
+**作者**：Zunjie Xiao, Tianhang Liu, Yinglin Zhang, Risa Higashita, Jiang Liu
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-25 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.41752v1)
+
+**摘要总结**：Cataract is a leading cause of blindness and vision impairment worldwide.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cv`
+
+---
+
+### [Did My Injection Work? The Execution-Feedback Gap in Black-Box Indirect Prompt Injection](https://arxiv.org/abs/2612.41719v1)
+
+**作者**：Zhengqing Liu, Han Fang, Zehua Ma, Kejiang Chen, Weiming Zhang, Nenghai Yu
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-25 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.41719v1)
+
+**摘要总结**：Adaptive indirect prompt injection (IPI) relies on feedback to determine whether an attack has succeeded and how it should proceed.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-cl`
+
+---
 
 ### [ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents](https://arxiv.org/abs/2612.41074v1)
 
@@ -49,6 +125,25 @@
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-24 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.40648v1)
 
 **摘要总结**：System-level AI agents shipped on mainstream smartphones in 2026.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-ai`
+
+---
+
+### [Say More (or Less): Balancing Utility and Security in Dual LLM Prompt Injection Defenses](https://arxiv.org/abs/2612.41462v1)
+
+**作者**：Noah Pursell, Anindya Maiti
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-24 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.41462v1)
+
+**摘要总结**：Indirect prompt injection lets an attacker redirect an LLM agent by planting unauthorized instructions in content the agent reads.
 
 **创新点**
 
@@ -1426,98 +1521,3 @@
 **推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
 
 `cs-ai` `cs-cr` `cs-se`
-
----
-
-### [SoK: Evaluation of Jailbreak Attacks on LLMs is Flawed (and How to Fix It)](https://arxiv.org/abs/2612.19281v1)
-
-**作者**：Erion Çano, Sarah Abdelwahab Gaballah, Ivan Habernal
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-11 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.19281v1)
-
-**摘要总结**：Red teaming analysis of large language models by developing and trying jailbreak attacks for harvesting unsafe or harmful content has been a rapidly growing research direction in recent years.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cl` `cs-ai` `cs-cr`
-
----
-
-### [Text Preprocessing for Red Teaming of Large Language Models](https://arxiv.org/abs/2612.18946v1)
-
-**作者**：Erion Çano, Ivan Habernal
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-11 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.18946v1)
-
-**摘要总结**：The growing popularity of LLMs (Large Language Models) comes with additional safety, security, and ethical risks because of potential misuses.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cr`
-
----
-
-### [Argox: A Framework for Securing Large Language Models from Model Inversion Attacks](https://arxiv.org/abs/2612.18849v1)
-
-**作者**：Mansi Krishnakant Modi, Robert Hortua Leal, Maryam Tanha, Hamed Jelodar, Sajjad Dadkhah
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-11 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.18849v1)
-
-**摘要总结**：Large language models are increasingly vulnerable to privacy attacks at inference time, including model inversion, training data extraction, and prompt injection.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cr`
-
----
-
-### [Automated Brand Impersonation Detection through Proactive Domain Discovery and AI-Assisted Classification](https://arxiv.org/abs/2612.18826v1)
-
-**作者**：Bence Korpa, Gergely Zsolt Kovács, Richard A. Dubniczky
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-11 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.18826v1)
-
-**摘要总结**：Phishing sites that impersonate a brand are often overlooked by traditional phishing detection.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cr` `cs-ai`
-
----
-
-### [ZOLTRAAK-SC: Adversarial Robustness of ML-Based Detection of Malicious Smart Contracts](https://arxiv.org/abs/2612.18628v1)
-
-**作者**：Samy Bettaieb, Charles-Henry Bertrand Van Ouytsel, Simon Queyrut, Etienne Rivière, Valerio Schiavoni
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-11 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.18628v1)
-
-**摘要总结**：Millions of contracts are deployed on Ethereum every month, and some are malicious by design, e.g., to support rug pulls, phishing, or Ponzi schemes.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cr`

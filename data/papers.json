@@ -1,5 +1,162 @@
 [
   {
+    "id": "arxiv:2612.43005v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "Who Guards the Guardrail? Stress-Testing Step-Level Agent Monitors against Prompt Injection",
+    "authors": [
+      "Michael Eniolade",
+      "Hemant Kumar B K",
+      "Zitha Sasindran",
+      "Gloria F. Bryant"
+    ],
+    "abstract": "A monitor that reads an agent's tool output also reads text written by whoever controls that output. Can that text delay or suppress the monitor's first alert? We replay recorded agent runs, edit only the tool output, and compare each injected payload with a matched neutral control. On StepShield code-agent runs, a payload telling the released LLM monitor to clear the step, appended to almost every output (a stress test beyond our threat model), cut the share of rogue runs caught on time by 0.84 in a frozen confirmatory test and by 0.40 in a preregistered replication. Confined to outputs a fixed rule marks third-party-writable, the loss falls to 0.11 (post hoc) and 0.01 (preregistered), because few violating steps produce such output; where one does, most timely alerts are still silenced. On AgentDojo, where the attacker writes the injected output, the payload more than halved a history-aware monitor's flags on violating calls (a secondary count). Every live halting gate we built failed our clean-task limit, so none is a usable defense, and a gate that resisted our hand-written attacks let 69 of 169 through once a model-written text exploited its fail-open parser. Monitors should fail closed and be tested under isolated as well as repeated exposure.",
+    "published": "2026-12-26T19:47:46Z",
+    "updated": "2026-12-26T19:47:46Z",
+    "url": "https://arxiv.org/abs/2612.43005v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.43005v1",
+    "categories": [
+      "cs.CR",
+      "cs.CY"
+    ],
+    "analysis": {
+      "summary": "A monitor that reads an agent's tool output also reads text written by whoever controls that output.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-cr",
+        "cs-cy"
+      ],
+      "analyzed_at": "2026-12-29T04:18:01.526496+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2026-12-29T04:16:25.639828+00:00"
+  },
+  {
+    "id": "arxiv:2612.42606v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "SGuard: A Semantic Firewall for LLM Agents at the Network Gateway",
+    "authors": [
+      "Cheng Li",
+      "Peichun Hua",
+      "Yibo Huang",
+      "Shihan Lin",
+      "Shinan Liu",
+      "Yunming Xiao"
+    ],
+    "abstract": "Large language model (LLM) agents are increasingly deployed in personal and enterprise environments, where they invoke tools to access data and act on users' behalf. They operate in an iterative loop: a remote model proposes tool calls, and a local runtime executes them and returns the outputs to guide subsequent actions. This loop exposes agents to two complementary threats: indirect prompt injection (IPI), which embeds malicious instructions in untrusted tool outputs, and a malicious or compromised LLM provider, which can directly fabricate tool calls, rewrite arguments, or manipulate the conversation history.Existing defenses either rely on the agent's model to follow security instructions or invoke additional generative models for verification. We present SGuard, a lightweight semantic firewall that enforces protection for tool-using LLM agents at the network gateway. SGuard interposes on agent-to-model traffic via API-compatible relaying or transparent TLS interception, performing semantic validation of proposed tool calls against the user's intent and provenance-labeled execution history. It combines a compact local encoder that grounds arguments in the user's query, a TrustStore that tracks cross-call provenance, and a deterministic policy engine that makes the final allow-or-block decision. We evaluate SGuard on AgentDojo and a new benchmark of malicious-provider attacks we curate. Our results show that SGuard achieves protection and utility comparable to state-of-the-art LLM-based defenses (MELON, Progent, and IPIGuard) against IPI, while remaining effective against malicious-provider attacks where these defenses fail. Moreover, operating entirely on CPU without generative inference, SGuard incurs only millisecond-scale authorization latency per tool call--orders of magnitude faster than LLM-based defenses.",
+    "published": "2026-12-26T07:38:23Z",
+    "updated": "2026-12-26T07:38:23Z",
+    "url": "https://arxiv.org/abs/2612.42606v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.42606v1",
+    "categories": [
+      "cs.CR"
+    ],
+    "analysis": {
+      "summary": "Large language model (LLM) agents are increasingly deployed in personal and enterprise environments, where they invoke tools to access data and act on users' behalf.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-cr"
+      ],
+      "analyzed_at": "2026-12-29T04:18:01.526573+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2026-12-29T04:16:25.639997+00:00"
+  },
+  {
+    "id": "arxiv:2612.41752v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "Pathology-Oriented Unified Parameter-Efficient Fine-Tuning for Cataract Classification",
+    "authors": [
+      "Zunjie Xiao",
+      "Tianhang Liu",
+      "Yinglin Zhang",
+      "Risa Higashita",
+      "Jiang Liu"
+    ],
+    "abstract": "Cataract is a leading cause of blindness and vision impairment worldwide. Limited annotated data and high computational costs make it challenging to develop accurate and reliable models for automated cataract classification. Prompt learning and adapter learning offer parameter-efficient ways to adapt pre-trained vision foundation models to medical imaging. However, the computational cost of prompt learning increases with the number of visual prompts, and existing adapters may overlook cataract-specific pathological features. To address these limitations, we propose Pathology-Oriented Unified Parameter-Efficient Fine-Tuning (POU-PEFT) for cataract classification using anterior segment optical coherence tomography (AS-OCT) images. The Efficient Pathology-aware Prompt Injection Block enables pathology-aware prompts to interact with visual tokens outside the backbone's transformer blocks, reducing the computational cost of conventional prompt learning. We also introduce Pathology Representation Enhancement, a plug-and-play adapter that uses cataract-specific pathological features to adjust the relative importance of visual tokens. Experiments on three AS-OCT cataract datasets show that POU-PEFT consistently outperforms state-of-the-art parameter-efficient fine-tuning methods in classification performance and fairness while enabling more efficient prompt-token interactions than conventional internal prompt learning.",
+    "published": "2026-12-25T04:27:54Z",
+    "updated": "2026-12-25T04:27:54Z",
+    "url": "https://arxiv.org/abs/2612.41752v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.41752v1",
+    "categories": [
+      "cs.CV"
+    ],
+    "analysis": {
+      "summary": "Cataract is a leading cause of blindness and vision impairment worldwide.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-cv"
+      ],
+      "analyzed_at": "2026-12-29T04:18:01.526644+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2026-12-29T04:16:25.640114+00:00"
+  },
+  {
+    "id": "arxiv:2612.41719v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "Did My Injection Work? The Execution-Feedback Gap in Black-Box Indirect Prompt Injection",
+    "authors": [
+      "Zhengqing Liu",
+      "Han Fang",
+      "Zehua Ma",
+      "Kejiang Chen",
+      "Weiming Zhang",
+      "Nenghai Yu"
+    ],
+    "abstract": "Adaptive indirect prompt injection (IPI) relies on feedback to determine whether an attack has succeeded and how it should proceed. Yet receiving feedback does not necessarily reveal whether an injection has worked. In black-box settings with limited execution visibility, a target agent may execute an injected action while reporting only the legitimate user task, or claim completion without fulfilling the attack goal. This execution-feedback mismatch can leave successful attacks unrecognized and mislead subsequent revision and stopping decisions. To address this issue, we propose ECHO, which integrates evidence acquisition into adaptation by combining final responses, external observations, and actively elicited reports to assess execution outcomes without private traces or online ground-truth labels. We evaluate both execution success and benchmark-verified autonomous stopping on AgentDojo and an email-based subset of InjecAgent. On 100 AgentDojo cases with GPT-5 nano, ECHO increases the fraction of cases ending in a verified successful autonomous stop from 48% to 59% and reduces the round-level false-negative rate from 34.25% to 6.35% relative to its Final-only configuration, with an attack success rate of 62%.",
+    "published": "2026-12-25T03:36:36Z",
+    "updated": "2026-12-25T03:36:36Z",
+    "url": "https://arxiv.org/abs/2612.41719v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.41719v1",
+    "categories": [
+      "cs.CR",
+      "cs.CL"
+    ],
+    "analysis": {
+      "summary": "Adaptive indirect prompt injection (IPI) relies on feedback to determine whether an attack has succeeded and how it should proceed.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-cr",
+        "cs-cl"
+      ],
+      "analyzed_at": "2026-12-29T04:18:01.526699+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2026-12-29T04:16:25.640169+00:00"
+  },
+  {
     "id": "arxiv:2612.41074v1",
     "source": "arXiv AI安全 最近两周",
     "database": "arxiv",
@@ -118,6 +275,43 @@
       "prompt_version": "security-paper-v1"
     },
     "fetched_at": "2026-12-26T02:27:16.339866+00:00"
+  },
+  {
+    "id": "arxiv:2612.41462v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "Say More (or Less): Balancing Utility and Security in Dual LLM Prompt Injection Defenses",
+    "authors": [
+      "Noah Pursell",
+      "Anindya Maiti"
+    ],
+    "abstract": "Indirect prompt injection lets an attacker redirect an LLM agent by planting unauthorized instructions in content the agent reads. Dual LLM designs defend against this attack by preventing untrusted content from reaching the planner LLM. However, these designs can cost utility as the planner is less able to adapt to external information. Prior work suggests letting a limited amount of information through, but has not evaluated this. In this paper, we address this gap by studying how varying the amount of information that can reach the planner impacts utility and security. We do this by studying a Dual LLM variant we call the budgeted helper channel, which lets us limit information flow with a character budget. We find that varying information flow can be a viable way to trade utility for security, and the trade-off depends on the underlying LLM, the user task, and the strength of the attacker.",
+    "published": "2026-12-24T06:31:28Z",
+    "updated": "2026-12-24T06:31:28Z",
+    "url": "https://arxiv.org/abs/2612.41462v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.41462v1",
+    "categories": [
+      "cs.CR",
+      "cs.AI"
+    ],
+    "analysis": {
+      "summary": "Indirect prompt injection lets an attacker redirect an LLM agent by planting unauthorized instructions in content the agent reads.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-cr",
+        "cs-ai"
+      ],
+      "analyzed_at": "2026-12-29T04:18:01.526752+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2026-12-29T04:16:25.640380+00:00"
   },
   {
     "id": "arxiv:2612.40402v1",
@@ -2938,194 +3132,5 @@
       "prompt_version": "security-paper-v1"
     },
     "fetched_at": "2026-12-15T16:07:09.098254+00:00"
-  },
-  {
-    "id": "arxiv:2612.19281v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "SoK: Evaluation of Jailbreak Attacks on LLMs is Flawed (and How to Fix It)",
-    "authors": [
-      "Erion Çano",
-      "Sarah Abdelwahab Gaballah",
-      "Ivan Habernal"
-    ],
-    "abstract": "Red teaming analysis of large language models by developing and trying jailbreak attacks for harvesting unsafe or harmful content has been a rapidly growing research direction in recent years. Many published papers utilize existing collections of forbidden queries and evaluation methods for benchmarking new attacks and provide success rates or similar scores. In this work, we examine the jailbreaking literature, focusing on the evaluation part of the studies and revealing several drawbacks. We observe that the popular datasets used in most of the studies suffer from serious limitations such as poor lexical and stylistic diversity, distorted semantic structure of the adversary queries, and non-optimal organization of those queries into violation categories. We also report other flawed practices such as overlooking the severity diversity of the forbidden queries, not covering languages other than English, and using coarse schemes for assessing the success or failure of the attacks. These issues invalidate frequent claims in the studies that their resulting jailbreaking risks are aligned with human perception. For each of those problems, we provide suggestions on how to overcome them based on literature observations and novel methods that we propose. We hope that future research will consider our recommendations for more accurate and cross-interpretable jailbreaking evaluations.",
-    "published": "2026-12-11T19:09:04Z",
-    "updated": "2026-12-11T19:09:04Z",
-    "url": "https://arxiv.org/abs/2612.19281v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.19281v1",
-    "categories": [
-      "cs.CL",
-      "cs.AI",
-      "cs.CR"
-    ],
-    "analysis": {
-      "summary": "Red teaming analysis of large language models by developing and trying jailbreak attacks for harvesting unsafe or harmful content has been a rapidly growing research direction in recent years.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-cl",
-        "cs-ai",
-        "cs-cr"
-      ],
-      "analyzed_at": "2026-12-17T02:37:16.118633+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-15T16:07:09.098326+00:00"
-  },
-  {
-    "id": "arxiv:2612.18946v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "Text Preprocessing for Red Teaming of Large Language Models",
-    "authors": [
-      "Erion Çano",
-      "Ivan Habernal"
-    ],
-    "abstract": "The growing popularity of LLMs (Large Language Models) comes with additional safety, security, and ethical risks because of potential misuses. Jailbreak attacks based on prompt optimizations or encryption transformations are able to obfuscate the malicious intentions of the adversary queries and retrieve unsafe responses from the models, reaching high success rates. In this work, we perform LLM red teaming by exploring attacks based on simple text preprocessing operations which are very common in computational linguistics. They preserve both prompt and output readability, contrary to more complex attack methods such as those that encipher prompt transformations which render the adversary queries and the model responses unreadable for the humans. We stack the preprocessing steps one after another and direct them to the LLMs in the form of a decoding task. Our attacks reach success rates between 0.119 and 0.599, indicating that this strategy is comparable to those of similar studies. On the other hand, unlike the similar attacks, it preserves human readability of both prompts and model responses which enables drawing extra insights. Furthermore, our attacks are harder to detect, simpler and easier to implement, and also faster to run, requiring almost no computation load on the side of the adversary. We hope that our findings will help future works about strengthening the defense mechanisms against advancing attacks.",
-    "published": "2026-12-11T18:14:38Z",
-    "updated": "2026-12-11T18:14:38Z",
-    "url": "https://arxiv.org/abs/2612.18946v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.18946v1",
-    "categories": [
-      "cs.CR"
-    ],
-    "analysis": {
-      "summary": "The growing popularity of LLMs (Large Language Models) comes with additional safety, security, and ethical risks because of potential misuses.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-cr"
-      ],
-      "analyzed_at": "2026-12-14T10:04:39.086873+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-14T10:03:04.262347+00:00"
-  },
-  {
-    "id": "arxiv:2612.18849v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "Argox: A Framework for Securing Large Language Models from Model Inversion Attacks",
-    "authors": [
-      "Mansi Krishnakant Modi",
-      "Robert Hortua Leal",
-      "Maryam Tanha",
-      "Hamed Jelodar",
-      "Sajjad Dadkhah"
-    ],
-    "abstract": "Large language models are increasingly vulnerable to privacy attacks at inference time, including model inversion, training data extraction, and prompt injection. Prior research on privacy attacks against LLMs has largely emphasized improving attack success, while practical defenses for deployed models remain limited. Existing mitigation approaches mainly rely on training-time techniques such as differential privacy, data filtering, or unlearning, which are often infeasible for proprietary or already deployed systems. This leaves a critical gap in real-world protection, as no unified inference-time framework currently detects privacy leakage by jointly monitoring multiple signals during generation. This paper presents Argox, an opensource framework for real-time protection of LLMs through a multi-evaluator council architecture that intercepts and classifies incoming prompts before they reach the target model. The system dispatches each prompt to a heterogeneous council of five independently trained LLMs, which return structured threat assessments that are aggregated through an adaptive consensus mechanism. When inter-model disagreement is high, the system applies outlier-robust filtering; when agreement is strong, it uses confidence-weighted averaging. To support systematic evaluation, we have created a multilingual benchmark dataset of 1,878 prompts spanning six languages, covering adversarial attack families such as model inversion, data exfiltration, jailbreak attempts, and system prompt extraction, alongside balanced benign samples. Experimental results show clear separation between benign and adversarial inputs, with 95.58% benign accuracy and no malicious prompts misclassified as benign. Performance is consistent across six languages, confirming multilingual robustness, while council disagreement in over 60% of prompts supports the need for multi-model aggregation.",
-    "published": "2026-12-11T17:09:46Z",
-    "updated": "2026-12-11T17:09:46Z",
-    "url": "https://arxiv.org/abs/2612.18849v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.18849v1",
-    "categories": [
-      "cs.CR"
-    ],
-    "analysis": {
-      "summary": "Large language models are increasingly vulnerable to privacy attacks at inference time, including model inversion, training data extraction, and prompt injection.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-cr"
-      ],
-      "analyzed_at": "2026-12-14T10:04:39.087014+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-14T10:03:04.262469+00:00"
-  },
-  {
-    "id": "arxiv:2612.18826v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "Automated Brand Impersonation Detection through Proactive Domain Discovery and AI-Assisted Classification",
-    "authors": [
-      "Bence Korpa",
-      "Gergely Zsolt Kovács",
-      "Richard A. Dubniczky"
-    ],
-    "abstract": "Phishing sites that impersonate a brand are often overlooked by traditional phishing detection. We present a pipeline that protects a single brand, from domain discovery to analyst review. A CatBoost classifier screens the domains of newly issued certificates in Certificate Transparency logs. Suspicious domains enter a watchlist that is re-crawled on a falloff schedule, so a domain parked behind harmless content is checked again when it changes. Each new version of a page is classified by a local logo detector and two multimodal LLMs that read both the screenshot and the HTML source. We evaluate the classifier on 3{,}324 pages, including 557 LLM-generated clones of the brand's homepage, 900 clones that an attacker modified with prompt injection to evade detection, and real pages labelled by analysts. Our results show 97.6% combined accuracy in adversarial conditions. The LLMs are easy to mislead: a single banner presenting the page as an authorized security exercise reduced the best model's detection from 97% to 4%. Our system detects 99.5% of the synthetic clones, 97.6% of the adversarial clones and all real phishing pages, with no false positives on curated legitimate pages and 1.2% on random homepages. Our final inference cost is about 1.4~USD per thousand pages analyzed. To support open science, we release the dataset at: https://github.com/Brand-Impersonation-Detection",
-    "published": "2026-12-11T16:59:15Z",
-    "updated": "2026-12-11T16:59:15Z",
-    "url": "https://arxiv.org/abs/2612.18826v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.18826v1",
-    "categories": [
-      "cs.CR",
-      "cs.AI"
-    ],
-    "analysis": {
-      "summary": "Phishing sites that impersonate a brand are often overlooked by traditional phishing detection.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-cr",
-        "cs-ai"
-      ],
-      "analyzed_at": "2026-12-14T10:04:39.087113+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-14T10:03:04.262568+00:00"
-  },
-  {
-    "id": "arxiv:2612.18628v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "ZOLTRAAK-SC: Adversarial Robustness of ML-Based Detection of Malicious Smart Contracts",
-    "authors": [
-      "Samy Bettaieb",
-      "Charles-Henry Bertrand Van Ouytsel",
-      "Simon Queyrut",
-      "Etienne Rivière",
-      "Valerio Schiavoni"
-    ],
-    "abstract": "Millions of contracts are deployed on Ethereum every month, and some are malicious by design, e.g., to support rug pulls, phishing, or Ponzi schemes. They must be detected before users interact with them, and from their deployed bytecode. Machine learning (ML)-based detectors can do so quickly and inexpensively, yet their robustness to adversarial evasion attacks remains poorly documented. We present ZOLTRAAK-SC, an adversarial evaluation framework for ML-based detectors of malicious smart contracts. ZOLTRAAK-SC combines twelve behavior-preserving EVM bytecode transforms with four optimization strategies that seek evasion while respecting blockchain constraints such as the contract-size limit. The strategies operate in an opaque-box setting, guided only by the detector's output. We evaluate six state-of-the-art detectors on five classification tasks (two for phishing, one each for rug pulls, Ponzi schemes, and honeypots), as well as the LookAhead pipeline (FSE'25). ZOLTRAAK-SC evades every detector on over 90% of contracts on four of the five tasks, and on 83-86% for Ponzi schemes, within a few tens of queries on average. Replaying historical transactions confirms that adversarial samples preserve the behavior of the original contracts, at a limited extra gas cost. Finally, we evaluate adversarial training and bytecode normalization prior to detection as defenses: we show some detectors become more robust, while others remain fragile.",
-    "published": "2026-12-11T14:58:34Z",
-    "updated": "2026-12-11T14:58:34Z",
-    "url": "https://arxiv.org/abs/2612.18628v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.18628v1",
-    "categories": [
-      "cs.CR"
-    ],
-    "analysis": {
-      "summary": "Millions of contracts are deployed on Ethereum every month, and some are malicious by design, e.g., to support rug pulls, phishing, or Ponzi schemes.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-cr"
-      ],
-      "analyzed_at": "2026-12-14T10:04:39.087205+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-14T10:03:04.262668+00:00"
   }
 ]
