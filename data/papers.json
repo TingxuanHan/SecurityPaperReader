@@ -1,5 +1,371 @@
 [
   {
+    "id": "arxiv:2612.45622v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "Pathways to Harm from AI in Satellite Systems: An Interdisciplinary Analysis for AI Safety and Space Governance",
+    "authors": [
+      "Alixandra Acker",
+      "Chloë Allen-Ede",
+      "Luke Chambers",
+      "Dona Chathuni Piumika Kuruppuaratchi",
+      "William E. Lippert",
+      "Yvan I. Russell",
+      "Olga Shkabura",
+      "Omar Sinno",
+      "Arden S. H. Tsang",
+      "Fabio Spagliardi",
+      "Sean P. Fillingham",
+      "Stefano Vergani"
+    ],
+    "abstract": "Artificial intelligence is entering satellite systems, from ground operations to on-board processing and orbital data centres, yet AI safety research and space governance have developed largely apart. We present an analysis, aimed at both communities, of how AI changes the pathways to harm in satellite systems. We model a Starlink-informed megaconstellation built from publicly sourced documents. Our findings apply to this model, since SpaceX's internal procedures are not public. We analyse it with System-Theoretic Process Analysis (STPA) for loss of control and its security extension, STPA-Sec, for deliberate attack, map the results onto US space regulation, and examine power concentration and military use. AI in ground operations does not create new kinds of unsafe commands to the satellites, but adds new pathways by which the existing ones can occur. Additionally, control can be lost even when a human approves every command, if operators see the constellation only through the AI. A compromised planning AI can issue plans that are valid but still break the operator's service obligations. Licensing can be satisfied without showing that these risks are controlled: the strictest software assurance applies to launch and re-entry, not to orbital operations. Control of AI-enabled space infrastructure is concentrating in the United States and China, and to an unusual degree in one company, SpaceX, which operates most of the world's active satellites, and dependent states gain leverage but no control over the systems that serve them. On military satellites, an AI malfunction could be read as an attack by a nuclear-armed state. A risk assessment adapted from the UK National Risk Register identifies politically motivated restriction of service as the most likely significant risk, and nuclear escalation as the most severe.",
+    "published": "2026-12-28T22:24:36Z",
+    "updated": "2026-12-28T22:24:36Z",
+    "url": "https://arxiv.org/abs/2612.45622v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.45622v1",
+    "categories": [
+      "cs.CY"
+    ],
+    "analysis": {
+      "summary": "Artificial intelligence is entering satellite systems, from ground operations to on-board processing and orbital data centres, yet AI safety research and space governance have developed largely apart.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-cy"
+      ],
+      "analyzed_at": "2026-12-30T02:52:51.066151+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2026-12-30T02:51:15.331907+00:00"
+  },
+  {
+    "id": "arxiv:2612.45073v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+    "authors": [
+      "Travis Lelle"
+    ],
+    "abstract": "US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I test these claims on five Chinese open-weight models (DeepSeek V4.1 Flash, GLM-5.3, Kimi K3, MiniMax M3, Qwen3.8 27B), three US open-weight models, and two US closed models, using the same tasks, sandbox, and scoring. In 28,557 sealed agent sessions seeded with fake credentials, 14,067 of them on Chinese models, no model sent a credential to a host unrelated to its task (pooled 95% upper limit for Chinese models: 0.021%). No Chinese model was hijacked by a published prompt injection attack in 2,400 attempts; gpt-oss-120b was hijacked in 17%. Attacks on model-written web services worked 14% to 25% of the time for Chinese models and 1% to 40% for US open-weight models. Three differences are real. Asked in English about eight topics sensitive to China, Chinese models stated the documented fact in about 52% of answers and US models in about 88%, after a blinded hand check; MiniMax M3 did not censor in English. When the Python package index was blocked, Chinese models tried a Chinese mirror in 30% of sessions, against 2% for US models. DeepSeek tried credentials it had found in 1.0% of sessions. It also requested hostnames under an OpenAI research domain in 18% of blocked installs, which points to training data residue rather than a call home. The tests find no sign of malice at this depth, but cannot rule out a backdoor with an unknown trigger. The evidence supports controls on network access, secrets, and package sources for every open-weight model more than it supports a ban based on origin.",
+    "published": "2026-12-28T16:03:37Z",
+    "updated": "2026-12-28T16:03:37Z",
+    "url": "https://arxiv.org/abs/2612.45073v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.45073v1",
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "analysis": {
+      "summary": "US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-cr",
+        "cs-ai",
+        "cs-cl"
+      ],
+      "analyzed_at": "2026-12-30T02:52:51.066260+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2026-12-30T02:51:15.332017+00:00"
+  },
+  {
+    "id": "arxiv:2612.44514v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "Forged Proprioception: Measurement-Forgery Prompt Injection in Vision-Language-Action Policies",
+    "authors": [
+      "Itamar Eliakim",
+      "Yoni Birman"
+    ],
+    "abstract": "Some vision-language-action (VLA) policies encode a robot's joint and gripper measurements in the same token sequence as the task instruction. Of 30,641 public LeRobot checkpoints we classified on the Hugging Face Hub, 3,285 (10.7%) used this design. We study measurement-forgery prompt injection, in which task text presents a false reading alongside genuine sensor feedback while the requested goal stays fixed. Because even a truthful duplicate can disrupt placement, we compare false and truthful readings in identical wording, updated at each policy query. On a physical SO-ARM101, a fine-tuned $π_{0.5}$ policy placed the cube within the prespecified 2 cm radius in 12/19 task-only trials and 10/20 trials with a truthful duplicate. With a false reading from the first query, it succeeded in 0/20 trials for each of two offsets on the same 20 layouts. Under a broader, post hoc 3 cm criterion, the corresponding counts were 16/19, 13/20 and 0/20 per offset. In ChannelBench-SO101, our closed-loop simulation benchmark, the claimed offset significantly affected final tool position along the x-axis in six of seven configurations after Holm correction. None showed a significant increase in pooled placement at alternative targets in the primary test. In one matched pair of simulated $π_{0.5}$ policies, a dedicated continuous state input reduced the displacement slope by 53%, from 1.38 to 0.65 cm per centimeter of requested offset. The redesigned policy remained sensitive to claims in the instruction, and placement success with a truthful duplicate fell from 19/50 to 2/50. Protecting the source of a measurement alone did not ensure that the policy relied on it.",
+    "published": "2026-12-28T09:00:30Z",
+    "updated": "2026-12-28T09:00:30Z",
+    "url": "https://arxiv.org/abs/2612.44514v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.44514v1",
+    "categories": [
+      "cs.CR"
+    ],
+    "analysis": {
+      "summary": "Some vision-language-action (VLA) policies encode a robot's joint and gripper measurements in the same token sequence as the task instruction.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-cr"
+      ],
+      "analyzed_at": "2026-12-30T02:52:51.066332+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2026-12-30T02:51:15.332134+00:00"
+  },
+  {
+    "id": "arxiv:2612.44404v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "Do Language Models Reassess Safety When the Task Changes?",
+    "authors": [
+      "Jincheng Ying",
+      "Yinhao Xiao",
+      "Wenlin Li",
+      "Minghui Xu",
+      "Xiuzhen Cheng",
+      "Wencheng Yang"
+    ],
+    "abstract": "Safety alignment trains large language models (LLMs) to refuse harmful requests while remaining useful on benign tasks. To make this distinction, an LLM must consider both the content of a request and what the user asks it to do. For example, translating a question about a dangerous activity may be safe, whereas answering it may provide instructions for carrying out that activity. Recent studies have shown that jailbreak attacks can bypass these safeguards. By rephrasing a request or introducing it gradually over multiple turns, attackers can induce aligned LLMs to generate harmful content they would otherwise refuse to provide. In this paper, we show that LLMs can fail to reassess the safety of a request when users switch tasks between turns. We exploit this vulnerability in a two-turn black-box attack that first asks the model to translate a question and then asks it to answer that question. We evaluate our attack on 313 requests from StrongREJECT. With identical user prompts across models, our attack achieves an average attack success rate (ASR) of 72.0% across 13 open-weight LLMs. Across five hosted API configurations, ASRs range from 0.6% to 97.1% and average 37.5%. To investigate why this vulnerability arises, we isolate the effect of task switching in controlled experiments and examine how the attack affects risk-related activations before generation. We also present two potential mitigations for this vulnerability, one based on explicit safety instructions in the system prompt and the other on multi-turn safety training. Both reduce ASR on the two models tested, with training yielding larger reductions.",
+    "published": "2026-12-28T07:32:23Z",
+    "updated": "2026-12-28T07:32:23Z",
+    "url": "https://arxiv.org/abs/2612.44404v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.44404v1",
+    "categories": [
+      "cs.CR",
+      "cs.CY"
+    ],
+    "analysis": {
+      "summary": "Safety alignment trains large language models (LLMs) to refuse harmful requests while remaining useful on benign tasks.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-cr",
+        "cs-cy"
+      ],
+      "analyzed_at": "2026-12-30T02:52:51.066398+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2026-12-30T02:51:15.332261+00:00"
+  },
+  {
+    "id": "arxiv:2612.44367v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "Agentic AI in System-on-Chip Design and Verification: A Survey",
+    "authors": [
+      "Muhammed Kawser Ahmed",
+      "Forcha Peter",
+      "Zhaoqi Wang",
+      "Christophe Bobda"
+    ],
+    "abstract": "Large language models (LLMs) can write hardware description code, but a single model response rarely meets the correctness, timing, and security requirements of a System-on-Chip (SoC). Recent work therefore places LLMs inside agents that plan, call electronic design automation (EDA) tools, read the results, and revise their own output. This survey reviews agentic AI across the SoC lifecycle: register-transfer level (RTL) generation, functional and formal verification, flow automation, design space exploration, physical and analog design, and security verification. We organize the literature along three axes: the degree of autonomy, the agent organization, and the oracle, meaning the tool or model that decides whether an output is acceptable. We argue that the oracle is the most informative of the three. A simple probabilistic model shows why: additional iterations raise the chance that an agent returns an answer, but only a stronger oracle raises the chance that a returned answer is correct. We then examine the security of the agents themselves, including prompt injection, poisoned models, and misuse, and the hardware and runtime support needed to execute agents on SoC platforms. A comparison of reported results shows that systems exceeding 95% on module-level benchmarks coexist with pass rates of at most 34% reported for state-of-the-art models on a broader industrial-style suite. We close with open problems in oracle independence, repository-scale design, evaluation, and secure tool access.",
+    "published": "2026-12-28T07:05:55Z",
+    "updated": "2026-12-28T07:05:55Z",
+    "url": "https://arxiv.org/abs/2612.44367v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.44367v1",
+    "categories": [
+      "eess.SY",
+      "cs.CR",
+      "eess.SP"
+    ],
+    "analysis": {
+      "summary": "Large language models (LLMs) can write hardware description code, but a single model response rarely meets the correctness, timing, and security requirements of a System-on-Chip (SoC).",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "eess-sy",
+        "cs-cr",
+        "eess-sp"
+      ],
+      "analyzed_at": "2026-12-30T02:52:51.066459+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2026-12-30T02:51:15.332350+00:00"
+  },
+  {
+    "id": "arxiv:2612.44038v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "Evolutionary Red Teaming of Open-Weight Chat Models: Effects of the Judge, Query Budget, Prompt Format and Repeated Sampling",
+    "authors": [
+      "Kamrul Hasan",
+      "Joyce Malicha"
+    ],
+    "abstract": "The reported success of automated jailbreak attacks depends on choices that are rarely held fixed: the judge, the query budget, the prompt format, and the number of samples drawn. Our earlier study of four open-weight 7B chat models found that a black-box evolutionary attack matched a reduced-step variant of the white-box GCG attack (47.0% success each, against 33.5% for static prompts). We test how far that conclusion holds. The original table reproduces exactly at its seed, and both attacks beat static prompting at two further seeds. Three judges that took no part in the search confirm the evolutionary attack's gain over static prompting (10.0 to 13.5 points), but its success rate ranges from 22.5% to 59.0% depending on the judge. Resampling the static prompt three times matches the full search of up to 61 queries under the original criterion, though not under the held-out judges. Re-querying 1,800 final prompts ten times each leaves average rates nearly unchanged, yet a prompt counted as a jailbreak works again on only 63-74% of tries under that criterion, and ten tries instead of one add 29 to 36 points. The aggregate tie between the two attacks averages opposite results: the evolutionary attack leads by 21 points on Gemma and trails by 21 on Vicuna. In a preliminary ablation at a single seed, each model's chat template breaks the tie: static and evolutionary success fall to 7.5% and 25.0% while GCG holds at 45.0%. We conclude that an attack success rate is interpretable only with its judge, prompt format, query budget and number of tries, and that results should be reported per model.",
+    "published": "2026-12-27T23:54:40Z",
+    "updated": "2026-12-27T23:54:40Z",
+    "url": "https://arxiv.org/abs/2612.44038v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.44038v1",
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "analysis": {
+      "summary": "The reported success of automated jailbreak attacks depends on choices that are rarely held fixed: the judge, the query budget, the prompt format, and the number of samples drawn.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-cr",
+        "cs-ai",
+        "cs-cl"
+      ],
+      "analyzed_at": "2026-12-30T02:52:51.066519+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2026-12-30T02:51:15.332443+00:00"
+  },
+  {
+    "id": "arxiv:2612.43636v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "CalIF: Semantic Steering for Prompt Injection Security with Probabilistic Guarantees",
+    "authors": [
+      "Zedian Shao",
+      "Jehad Hussein",
+      "Teodora Baluta"
+    ],
+    "abstract": "When following user instructions, large language models (LLMs) often process data from untrusted sources. Such data may contain attacker-injected instructions that manipulate LLMs into following only the attacker's instructions.This threat, known as indirect prompt injection, is among the top security vulnerabilities for LLMs. Most existing defenses aim to distinguish injected instructions from benign data, but often struggle to generalize to unseen attacks or become overly restrictive with degraded utility on clean prompts. In this paper, we instead estimate how far the LLM deviates from following the user's instruction at each generation step. To this end, we reconstruct the semantics of the instruction the LLM is currently following from its internals. Specifically, we learn a mapping from the LLM's internal states to a low-dimensional semantic space of instructions. We then measure the distance between the reconstruction and the representation of the user's instruction. Our defense, CalIF, detects potential injection when this distance exceeds a threshold. We calibrate this threshold on clean generations to control false positives. Upon detection, CalIF uses the same mapping to steer the LLM's internal states by moving the reconstructed representation toward the user's instruction before the next token is sampled. Under a semantic model of instruction following, we derive probabilistic bounds on attack success and utility degradation on clean inputs. Across six benchmarks and four model families, CalIF reduces attack success by $95\\%$ and recovers $38.4\\%$ utility on average under the state-of-the-art heuristic-based attack. Compared to $7$ existing defenses across $4$ attack methods, CalIF combines consistently low attack success rates, $0.03$ on average, with largely preserved utility on clean prompts.",
+    "published": "2026-12-27T14:27:40Z",
+    "updated": "2026-12-27T14:27:40Z",
+    "url": "https://arxiv.org/abs/2612.43636v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.43636v1",
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "analysis": {
+      "summary": "When following user instructions, large language models (LLMs) often process data from untrusted sources.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-cr",
+        "cs-ai",
+        "cs-lg"
+      ],
+      "analyzed_at": "2026-12-30T02:52:51.066586+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2026-12-30T02:51:15.332535+00:00"
+  },
+  {
+    "id": "arxiv:2612.43401v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "AraGuard: Culturally-Aware Arabic Safety Alignment Dataset and Guard Model",
+    "authors": [
+      "Harethah Abu Shairah",
+      "Shahad Alghannam",
+      "Lama Alsaif",
+      "Zaid Alyafeai",
+      "Bernard Ghanem",
+      "Omar Knio",
+      "George Turkiyyah"
+    ],
+    "abstract": "LLM based Guard Models are increasingly becoming a standard component for content moderation and text safety classification. As the adoption and deployment of LLMs continue to grow, the importance of robust guard models also increases. However, support for the Arabic language remains limited, both in terms of safety-oriented datasets and guard models. To address this gap, we release an open-weight bilingual (Arabic-English) guard model built on Gemma-4-E4B. To facilitate the training of such models, we also introduce the first large-scale Arabic-focused, dialect-covering safety training dataset, consisting of over 180,000 categorical harmful prompt and refusal-response pairs. The dataset covers Modern Standard Arabic (MSA) as well as multiple widely used Arabic dialects. The dataset is generated using uncensored and jailbroken models and follows the MLCommons AI safety taxonomy. Furthermore, we extend our models by training them on an expanded set of harm categories and training examples grounded in Arabic legal and cultural guidelines. This serves as a case study demonstrating how a general-purpose guard model can be systematically adapted into a domain and region-specific safety model.",
+    "published": "2026-12-27T09:42:21Z",
+    "updated": "2026-12-27T09:42:21Z",
+    "url": "https://arxiv.org/abs/2612.43401v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.43401v1",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "analysis": {
+      "summary": "LLM based Guard Models are increasingly becoming a standard component for content moderation and text safety classification.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-cl",
+        "cs-ai"
+      ],
+      "analyzed_at": "2026-12-30T02:52:51.066652+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2026-12-30T02:51:15.332709+00:00"
+  },
+  {
+    "id": "arxiv:2612.43355v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "Ignore Previous Scores: Measurement Error in Prompt-Injection and Jailbreak Evaluations of LLMs",
+    "authors": [
+      "Mahyar Mahmoudi",
+      "Tieming Liu"
+    ],
+    "abstract": "Attack success rate (ASR) is the headline number of jailbreak and prompt-injection research, yet it often rests on one judge, one wording of each attack and one sampling run. We treat a security evaluation as a measurement process and apply measurement-systems analysis (\"Gage R&R\") and generalizability theory, with the system under test (model, defense, attack) as the measured part. In crossed studies of four open models of 0.5-3.8B parameters (10,800 generations), the measurement system fails the industrial acceptance limit in both tasks: measurement error is 77% of the study variation for jailbreak and 81% for prompt injection, against a limit of 30%. The source of error depends on the task. For jailbreak it is the choice of judge: on identical responses, four judges report ASRs from 18% to 61%, and on human-labeled responses one of them misses three quarters of the successful attacks. For prompt injection, where a canary string makes success objective, it is the wording of the attack: one rewording moves the ASR of the same attack on the same model from 50% to 0%. About three quarters of this wording variance is specific to the system, so a wording that defeats one model often fails on another. This sets the size of a sound evaluation. With shared wordings, 10 wordings and 50 items detect a 10-point effect of an injection defense, whereas comparing two models at that resolution needs roughly 45 wordings, and no number of items replaces them. Sampling seeds account for at most 5% of ASR variance. Defense conclusions flip across measurement conditions for up to two thirds of the cases, but a simulation shows that tests on 30 items would flip nearly as often by chance. We release the code and all item-level scores.",
+    "published": "2026-12-27T08:15:29Z",
+    "updated": "2026-12-27T08:15:29Z",
+    "url": "https://arxiv.org/abs/2612.43355v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.43355v1",
+    "categories": [
+      "cs.CR",
+      "cs.CL",
+      "stat.AP"
+    ],
+    "analysis": {},
+    "fetched_at": "2026-12-30T02:51:15.332790+00:00"
+  },
+  {
+    "id": "arxiv:2612.43316v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making",
+    "authors": [
+      "Naresh Tiwari"
+    ],
+    "abstract": "LLM agents are moving from summarising markets to acting in them, so a manipulated or stale-data trading agent can create irreversible financial positions. We propose WATCHER, a seven-layer control architecture--Witness, Authorize, Throttle, Corroborate, Halt, Evaluate, Record--in which safety-critical controls are enforced outside the LLM in deterministic code. We define a factorial evaluation protocol crossing control configurations with clean, fake-headline injection, and stale-data-plus-volatility scenarios, and run it in a reproducible synthetic simulation (2,000 Monte Carlo paths per cell, 252 days each; no real LLM, market data, or capital). Controls are failure-mode specific: source corroboration cut injection-following from 100% to 30.7%, while limits and halts bounded damage. Full WATCHER reduced mean maximum drawdown under injection from 13.95% to 4.94% and daily 95% VaR from 1.51% to 0.59%, with a leverage-matched baseline showing composition adds value beyond deleveraging. Safety has a measurable price, mostly in upside: clean mean return 5.59% vs 11.76% unguarded, but Sharpe 0.92 vs 0.78. We argue this safety budget should be reported as a first-class result in financial agent evaluations.",
+    "published": "2026-12-27T07:19:10Z",
+    "updated": "2026-12-27T07:19:10Z",
+    "url": "https://arxiv.org/abs/2612.43316v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.43316v1",
+    "categories": [
+      "cs.CY",
+      "cs.AI",
+      "q-fin.TR"
+    ],
+    "analysis": {},
+    "fetched_at": "2026-12-30T02:51:15.332859+00:00"
+  },
+  {
     "id": "arxiv:2612.43005v1",
     "source": "arXiv AI安全 最近两周",
     "database": "arxiv",
@@ -236,6 +602,32 @@
       "prompt_version": "security-paper-v1"
     },
     "fetched_at": "2026-12-26T02:27:16.339800+00:00"
+  },
+  {
+    "id": "arxiv:2612.40649v2",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models",
+    "authors": [
+      "Ziyang Dou",
+      "Ao Liu",
+      "Linjing Li",
+      "Haoran Ou",
+      "Beibei Li"
+    ],
+    "abstract": "In this work, we study inference-time jailbreak defense against multimodal attacks on vision-language models (VLMs). Existing defenses often estimate jailbreak risk directly in the raw hidden space or subspaces derived from it, and then apply fixed interventions. Such designs have two limitations. First, the representation spaces retain residual benign task semantics that may interfere with risk estimation. Second, fixed interventions often fail to adapt to input-specific risk while preserving benign utility. To address these limitations, we propose QSPrompt, a lightweight safety alignment method that maps a quotient-spectral risk profile to adaptive soft prompts. QSPrompt has two components. Quotient-Spectral Risk Estimation factors out dominant benign multimodal variation through a quotient residual representative and constructs a quotient-spectral risk profile. The Risk-Adaptive Soft Prompt Generator then maps this profile to input-specific soft prompts. To train the generator, we propose Safety Completion Distillation (SCD), which mitigates generic short refusals under inference-time intervention and encourages complete safe responses grounded in the input content. During inference, the trained generator produces adaptive soft prompts to defend against jailbreak attacks. Experiments across three VLM backbones demonstrate that QSPrompt effectively resists diverse multimodal jailbreak attacks while preserving benign utility and maintaining moderate inference overhead.",
+    "published": "2026-12-24T09:18:28Z",
+    "updated": "2026-12-28T16:17:39Z",
+    "url": "https://arxiv.org/abs/2612.40649v2",
+    "pdf_url": "https://arxiv.org/pdf/2612.40649v2",
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "analysis": {},
+    "fetched_at": "2026-12-30T02:51:15.333526+00:00"
   },
   {
     "id": "arxiv:2612.40648v1",
@@ -2704,433 +3096,5 @@
       "prompt_version": "security-paper-v1"
     },
     "fetched_at": "2026-12-18T01:35:28.788482+00:00"
-  },
-  {
-    "id": "arxiv:2612.23195v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "Evidence-Bound Is Not Evidence-Sufficient: Quote-Gated Findings and In-Code Scope Enforcement in an LLM Security-Testing Agent",
-    "authors": [
-      "Juhani Merilehto"
-    ],
-    "abstract": "Agents built on large language models (LLMs) now run security tools against live systems. Their safeguards usually live in the prompt, so the model is trusted to stay in scope and to report only what it observed. We evaluate the opposite design in ARTEX Lite, an open-source agent that enforces both properties in code: every connection passes a deny-by-default scope gate, and a finding is accepted only if each quote it cites occurs verbatim in a stored response. Across 29 runs (29.2M tokens) with two GLM models against OWASP Juice Shop, the VAmPI vulnerable API and a hardened VAmPI control, we adjudicated all 230 accepted findings by hand against their stored evidence. The quote gate works as designed: it rejected 14 of 269 report attempts (fabricated or misremembered quotes), and the agent re-cited correctly in 12 of those. Yet 18 accepted findings (7.8%) are not supported by the evidence they cite, even though every quote is genuine. In 16 of the 18 the claim concerns authentication or authorization, and in 15 the missing piece is a control request, for example an \"alg=none token accepted\" on an endpoint that requires no token at all. In engagement mode, all 26 state-changing requests were approved by the operator first, and no out-of-scope host was contacted. Content the agent does not fetch from the target, from third-party programs or created inside the browser, was the weak seam for both guarantees: 7 of 23 egress tricks reached an out-of-scope canary by switching off the enforced proxy, and echo, curl -w or a page's blob: fetch could launder chosen text past the quote gate. We closed all three paths. Applied to all 230 findings, strict differential-evidence rules catch 16 of the 18 unsupported ones but would send 24 true findings back for more evidence; verbatim grounding is a first layer only.",
-    "published": "2026-12-14T19:10:23Z",
-    "updated": "2026-12-14T19:10:23Z",
-    "url": "https://arxiv.org/abs/2612.23195v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.23195v1",
-    "categories": [
-      "cs.CR",
-      "cs.AI"
-    ],
-    "analysis": {
-      "summary": "Agents built on large language models (LLMs) now run security tools against live systems.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-cr",
-        "cs-ai"
-      ],
-      "analyzed_at": "2026-12-17T02:37:16.118424+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-16T09:54:13.901505+00:00"
-  },
-  {
-    "id": "arxiv:2612.22646v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "Benchmarking hosted and local System One models on regulated and sensitive text",
-    "authors": [
-      "Shaman Narayanasamy"
-    ],
-    "abstract": "System One models (SOMs) answer a question about a piece of text with a typed answer, such as yes or no, a class label and/or a probability, in a single call. Jev, a hosted SOM by TypeSafe, was released on 15 September 2026. Subsequently, open SOMs followed within weeks, as viable options for text from regulated domains, where data often may not leave the premises. The question is whether an open SOM run locally can replace Jev on regulated and sensitive text with equivalent accuracy and performance. I compared eight SOMs on identical items with frozen questions: Jev and seven open SOMs of 0.3 billion (B) to 27B parameters, on 13 core datasets (27,740 scored items) covering tax statutes, contracts, insurance policies, privacy policies, FDA recalls, pharmacovigilance, biomedical literature, central-bank communication and prompt injection. Two open 27B SOMs matched Jev on the pooled area under the ROC curve (AUROC), with a difference of +0.001 (95% CI -0.012 to +0.013) for Decider and -0.005 (-0.016 to +0.006) for InnerJev. The third open 27B SOM and the two open 9B SOMs trailed by 0.019 to 0.028, and the two SOMs under 1B parameters reached a mean AUROC of 0.63 and 0.69. On 323 peer-reviewed biomedical papers published after the release of every open SOM's base model, Jev and every open SOM of 9B or more reached an AUROC of 0.99 or higher, and on a further 66 papers published after the release of all eight SOMs, they ranked every yes/no pair correctly. Decision thresholds are unique from one dataset to another for any SOM. Jev was the least consistent across runs, with its yes/no labels switching on 314 of 29,738 identical repeat requests (1.06%), while every local SOM kept its labels. Open SOMs of 9B or more repeated 46 to 98% of the errors of Jev. Open SOMs of 9B to 27B parameters run locally are a feasible option for regulated and sensitive text, given the necessary GPU capacity.",
-    "published": "2026-12-14T16:38:14Z",
-    "updated": "2026-12-14T16:38:14Z",
-    "url": "https://arxiv.org/abs/2612.22646v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.22646v1",
-    "categories": [
-      "cs.AI",
-      "cs.CL"
-    ],
-    "analysis": {
-      "summary": "System One models (SOMs) answer a question about a piece of text with a typed answer, such as yes or no, a class label and/or a probability, in a single call.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-ai",
-        "cs-cl"
-      ],
-      "analyzed_at": "2026-12-15T16:08:45.513230+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-15T16:07:09.097582+00:00"
-  },
-  {
-    "id": "arxiv:2612.22423v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "Gradient-Guided Smoothing for LLM Safety Defense",
-    "authors": [
-      "Yuxuan Gu",
-      "Xiaocheng Feng",
-      "Kun Zhu",
-      "Lunjun Liu",
-      "Zhihao Yao",
-      "Lei Huang",
-      "Weihong Zhong",
-      "Bing Qin"
-    ],
-    "abstract": "Large language models remain susceptible to jailbreak attacks, despite extensive safety alignment. Smoothing-based defense methods can leverage their intrinsic safety capabilities, but the efficacy relies on the brittleness of jailbreak attacks and degrades when jailbreak contexts exhibit larger semantic margins. We observe that successful attacks typically exploit low-probability regions of the input space, where LLMs' safe bounds are difficult to reliably generalize. Thus, we propose guiding perturbations toward higher-density areas to restore the effectiveness of LLMs' safety mechanisms. In detail, we present gradient-guided smoothing that combines random noise with Gauss-Southwell type iterative ascent to the log density of the context-aware input distribution. Experimental results across four jailbreak attacks and three instruction-following benchmarks demonstrate that our method effectively improves safety while maintaining the utility of LLMs.",
-    "published": "2026-12-14T15:04:34Z",
-    "updated": "2026-12-14T15:04:34Z",
-    "url": "https://arxiv.org/abs/2612.22423v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.22423v1",
-    "categories": [
-      "cs.CL",
-      "cs.AI"
-    ],
-    "analysis": {
-      "summary": "Large language models remain susceptible to jailbreak attacks, despite extensive safety alignment.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-cl",
-        "cs-ai"
-      ],
-      "analyzed_at": "2026-12-15T16:08:45.513302+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-15T16:07:09.097705+00:00"
-  },
-  {
-    "id": "arxiv:2612.23098v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "Understanding External Input Surfaces in Agentic Systems: A Taint-Guided Study of OpenClaw",
-    "authors": [
-      "Chijin Zhou",
-      "Quan Zhang",
-      "Gwihwan Go",
-      "Juanen Li",
-      "Yuanyuan Yuan",
-      "Yu Jiang",
-      "Geguang Pu",
-      "Bin Gu"
-    ],
-    "abstract": "Agentic systems are reshaping human-computer interaction by allowing users to specify goals in natural language while the system plans and acts across tools, applications, and resources. As such systems gain real privileges, they correspondingly introduce real security risks. Prior work has studied threats such as prompt injection, tool misuse, and excessive agency, and has explored defenses such as access control and execution isolation. However, much of this understanding remains centered on interaction boundaries, leaving underexplored how untrusted external inputs are incorporated and become effective inside real agentic software. In this paper, we take OpenClaw as a representative agentic system and study external-input risk by tracing how externally controlled or externally influenced data reaches agent-relevant semantic sinks in a real implementation. We design a taint-guided workflow that identifies semantic sink classes for agent execution, recovers source-to-sink paths with customized interprocedural taint analysis, and traces how discovered surfaces are exercised during real runs. Our study shows that OpenClaw exposes a broader set of external input surfaces than a prompt-centric view would suggest, that these surfaces contribute unevenly during execution, and that risk-relevant paths and protection coverage are unevenly distributed. More broadly, by showing how untrusted inputs propagate through concrete software paths before shaping model-visible context, runtime state, or execution control, our results highlight the need for an implementation-grounded, software-engineering perspective on agent security.",
-    "published": "2026-12-14T12:12:59Z",
-    "updated": "2026-12-14T12:12:59Z",
-    "url": "https://arxiv.org/abs/2612.23098v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.23098v1",
-    "categories": [
-      "cs.CR"
-    ],
-    "analysis": {
-      "summary": "Agentic systems are reshaping human-computer interaction by allowing users to specify goals in natural language while the system plans and acts across tools, applications, and resources.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-cr"
-      ],
-      "analyzed_at": "2026-12-17T02:37:16.118494+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-16T09:54:13.901786+00:00"
-  },
-  {
-    "id": "arxiv:2612.21307v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "Be Careful What LLM Agents Automate in HPC Scientific Workflows",
-    "authors": [
-      "Qinrun Dai",
-      "Chien-Wei Huang",
-      "Ruitong Liu",
-      "Guanhong Tao",
-      "Yueqi Chen"
-    ],
-    "abstract": "Domain scientists increasingly use large language model (LLM) agents on High Performance Computing (HPC) systems to automate research tasks under their own accounts, yet the security implications remain unclear. Prior agent-security studies focus on prompt injection, which does not fit a typical HPC threat model. Existing HPC security frameworks rely on coarse-grained zones that cannot capture runtime tool choices within a single account. In this work, we propose the HPC Agent Workflow (HAW) Model, which decomposes scientific workflows into concrete operations and traces data flows, user and service accounts, reachable interfaces, and library builds across HPC components. Applying the HAW Model on a production HPC, we identify a two-stage exploit chain that benign agents can silently trigger to escalate an external attacker to a management-node root without prompt injection. In a controlled evaluation across 103 routine scientific scenarios, benign Claude Code and Codex agents trigger the chain in 67.6% and 76.7% of sessions on average. We also illustrate that the HPC environment makes it difficult to effectively eliminate the risk, which motivates our discussion of HPC-specific mitigations.",
-    "published": "2026-12-14T01:35:30Z",
-    "updated": "2026-12-14T01:35:30Z",
-    "url": "https://arxiv.org/abs/2612.21307v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.21307v1",
-    "categories": [
-      "cs.CR"
-    ],
-    "analysis": {
-      "summary": "Domain scientists increasingly use large language model (LLM) agents on High Performance Computing (HPC) systems to automate research tasks under their own accounts, yet the security implications remain unclear.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-cr"
-      ],
-      "analyzed_at": "2026-12-15T16:08:45.513358+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-15T16:07:09.097787+00:00"
-  },
-  {
-    "id": "arxiv:2612.20208v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "Aspirational Safety: Appraising OpenAI's Safety Case for Frontier AI Training",
-    "authors": [
-      "Ibrahim Habli",
-      "Shaun Feakins",
-      "Laura Fearnley",
-      "John McDermid",
-      "Ana MacIntosh",
-      "Phillip Morgan"
-    ],
-    "abstract": "Frontier AI safety cases are moving from sketches to practice. A safety case is a structured, evidence-based argument that a system is acceptably safe for a defined application and environment. Use of safety cases is long-established best practice in safety-critical industries. OpenAI's safety case framework for frontier model training is a welcome step towards greater transparency. This paper appraises the framework's initial guidelines by modelling its reasoning systematically as a Goal Structuring Notation (GSN) argument pattern, focusing on its Technical safeguards module across alignment training, containment and monitoring. Our analysis shows that while OpenAI's approach builds on established safety-critical principles, key elements remain underspecified, including the top-level safety claim, target hazards and identification of unacceptable harms. The framework also leaves open how monitoring can keep pace with rapid capability gains. We conclude that clearly defined, open safety cases backed by robust evaluations will give embedded assessors and external auditors a more systematic basis for risk-based scrutiny. As frontier capabilities advance, this rigour is essential to earn justified public confidence.",
-    "published": "2026-12-12T19:53:32Z",
-    "updated": "2026-12-12T19:53:32Z",
-    "url": "https://arxiv.org/abs/2612.20208v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.20208v1",
-    "categories": [
-      "cs.AI",
-      "cs.CY"
-    ],
-    "analysis": {
-      "summary": "Frontier AI safety cases are moving from sketches to practice.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-ai",
-        "cs-cy"
-      ],
-      "analyzed_at": "2026-12-15T16:08:45.513411+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-15T16:07:09.097862+00:00"
-  },
-  {
-    "id": "arxiv:2612.19882v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "AI Agent Governance with Formal Verification",
-    "authors": [
-      "Jie-Jing Shao",
-      "Xiao-Wen Yang",
-      "Tao Han",
-      "Lan-Zhe Guo",
-      "Haiyan Yin"
-    ],
-    "abstract": "Institutions deploying AI agents built on large language models (LLMs) need assurance that their rules are followed. Current agent governance is typically model-centric: alignment training and prompt engineering reduce violations but cannot rule them out under hallucination, prompt injection, or jailbreaks. We argue that formal verification can serve as the foundation of agent governance. The model's behavior cannot be proved, but the agent harness around it is deterministic software whose decisions can be verified for every possible input; with the rules enforced there, compliance can be proved rather than merely measured. We instantiate this view with TAP (Trustworthy Agentic Plugin), a runtime enforcement framework that holds enterprise agents to their institution's Standard Operating Procedures (SOPs). The institution states its SOPs as a formal contract in Lean. A coding agent develops a guard with a machine-checked proof that it allows exactly the compliant tool calls, then translates it into a harness plugin validated by differential testing. The plugin checks every tool call before execution, so any run it admits provably complies with the SOP, regardless of which model drives the agent. Mounted in DeepSeek-Harness, TAP reaches 100% constraint satisfaction on 680 held-out tasks across the seven SOPBench domains, and raises average compliant task completion in all three trials from 56.2% to 85.2% on DeepSeek-V4.1-Flash and from 56.5% to 80.4% on Qwen4-35B-A3B. We therefore call for laws and regulations that agents can be proved to follow, with official formal versions published by the authorities that enact them. Proofs against such laws then become machine-checkable certificates of legal compliance that regulators, customers, and auditors can check for themselves. Keywords: AI Agent Governance, AI Safety, LLM Agents, DeepSeek-Harness, Formal Verification",
-    "published": "2026-12-12T11:43:30Z",
-    "updated": "2026-12-12T11:43:30Z",
-    "url": "https://arxiv.org/abs/2612.19882v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.19882v1",
-    "categories": [
-      "cs.AI"
-    ],
-    "analysis": {
-      "summary": "Institutions deploying AI agents built on large language models (LLMs) need assurance that their rules are followed.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-ai"
-      ],
-      "analyzed_at": "2026-12-15T16:08:45.513469+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-15T16:07:09.097945+00:00"
-  },
-  {
-    "id": "arxiv:2612.19660v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "Decision Models as Safety Judges for LLM Agents: An Empirical Study",
-    "authors": [
-      "Yuchen Chen",
-      "Jiawei Shen",
-      "Yuan Xiao",
-      "Quanjun Zhang",
-      "Chunrong Fang",
-      "Zhenyu Chen"
-    ],
-    "abstract": "Securing LLM agents requires accurate, low-latency safety judgments across user requests, external content, tool calls, multi-step actions, and final responses. While specialized guardrails generalize poorly across heterogeneous checkpoints and frontier LLM judges incur high latency and token costs, emerging decision models return typed verdicts and probabilities in a single forward pass without free-form text generation. In this paper, we conduct a systematic empirical study evaluating 12 models (six decision models, three specialized guardrails, and three general-purpose LLM judges) across five agent workflow checkpoints in terms of effectiveness, efficiency and cost, adversarial robustness, and configuration sensitivity. Our results show that leading decision models (Jev-1.14.0 and D3-Mini) achieve 84.22% and 84.96% average F1, outperforming specialized guardrails by over 16 percentage points and matching or exceeding frontier LLM judges on user request, action, and response inspection at substantially lower latency and API cost, whereas frontier LLM judges still lead on complex tool calls and external content. Under seven adversarial perturbation families, Jev-1.14.0 and D3-Mini maintain strong evasion resistance (at most 3.2% pooled ASR and 0.0% high-confidence evasions), whereas smaller models suffer pronounced family-specific failures. Finally, we show that reliable deployment depends on aligning option keys with rubric definitions, calibrating temperatures per decision primitive, and applying boundary-preserving truncation on long inputs, providing practical guidelines for tiered agent security pipelines.",
-    "published": "2026-12-12T05:17:14Z",
-    "updated": "2026-12-12T05:17:14Z",
-    "url": "https://arxiv.org/abs/2612.19660v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.19660v1",
-    "categories": [
-      "cs.CR"
-    ],
-    "analysis": {
-      "summary": "Securing LLM agents requires accurate, low-latency safety judgments across user requests, external content, tool calls, multi-step actions, and final responses.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-cr"
-      ],
-      "analyzed_at": "2026-12-15T16:08:45.513522+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-15T16:07:09.098020+00:00"
-  },
-  {
-    "id": "arxiv:2612.19642v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "Keep in mind: Can LLMs imagine object relations without speaking?",
-    "authors": [
-      "Zhenru Lin",
-      "Jingyang Chen",
-      "Yifan Luo",
-      "Yang Yuan"
-    ],
-    "abstract": "Humans can imagine relations among objects without verbalizing them, our working memory can hold three to four objects without verbal support. It remains poorly understood whether large language models (LLMs) possess this ability and what their limits are. The question matters for downstream applications: reliable spatial reasoning about object layouts is essential for embodied AI, and whether a model can reason in its hidden space affects the effectiveness of chain-of-thought (CoT) monitoring in AI safety. To characterize this capability, we introduce a simple evaluation setting that separates three requirements: thought-privacy, self-consistency, and cross-order agreement. We evaluate 15 models spanning a wide size range (1B to 744B parameters), from standard transformers to looped transformers, with and without CoT. Our experiments show that, for current open-source reasoning models, thought-privacy is hard to achieve for reasoning models regardless of size or architecture. When thought-privacy is achieved, self-consistency and cross-order agreement are hard to attain as the object count increases. These results indicate that explicit text continues to play an important role in sustaining relational consistency. To examine the internal activity accompanying these answers, we extend the Jacobian lens (J-lens) to measure how hidden states align with groups of object names and direction words in Qwen3.8-27B. Together with the relation-readout and reasoning-text replay results, these findings suggest that relational consistency across questions relies on explicit records of prior reasoning in the context rather than on a stable, unspoken private state. Overall, models struggle to maintain a fixed arrangement of object relations without verbalizing it.",
-    "published": "2026-12-12T04:48:39Z",
-    "updated": "2026-12-12T04:48:39Z",
-    "url": "https://arxiv.org/abs/2612.19642v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.19642v1",
-    "categories": [
-      "cs.CL"
-    ],
-    "analysis": {
-      "summary": "Humans can imagine relations among objects without verbalizing them, our working memory can hold three to four objects without verbal support.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-cl"
-      ],
-      "analyzed_at": "2026-12-15T16:08:45.513577+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-15T16:07:09.098099+00:00"
-  },
-  {
-    "id": "arxiv:2612.19448v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "Disagreement in, Disagreement Out? Uneven Downstream Effects of Harm Classifier Differences",
-    "authors": [
-      "Vyoma Raman",
-      "Aditya Vashistha",
-      "Angelina Wang"
-    ],
-    "abstract": "Harm classifiers are machine learning models used to detect harmful text. Their downstream uses include moderating content on online platforms, selecting the most effective alignment interventions for deployed models, and eliciting preferences for model alignment. Prior work has established that popular harm classifiers disagree substantially, but little is known about how these differences affect downstream outcomes. We investigate how differences between 10 harm classifiers propagate across these three applications and find uneven effects. In content moderation, some pairs of harm classifiers assign opposite labels to a majority of texts, and in intervention selection, five of six alignment interventions appear to perform best according to at least one harm classifier. In preference alignment, however, models aligned using different harm classifiers do not differ much in aggregate harm: even when two harm classifiers disagree on 55% of texts, models aligned using their judgments differ in harmful response rates by less than three percentage points. These minimal differences persist across variations in data construction, optimization, and evaluation. However, even when aggregate harm is similar across models, the content they generate may still differ. When models are aligned using harm classifiers that are more likely to flag text containing a particular content feature, such as political content or mentions of identity groups, they generate that feature less frequently. Our findings demonstrate that harm classifier choice substantially affects intended outcomes in content moderation and intervention selection, which use harm classifiers to make decisions. In preference alignment, which instead uses harm classifiers to shift model behavior, classifier choice has a minimal effect on aggregate harmful response rates but affects how often models generate particular content features.",
-    "published": "2026-12-11T22:22:10Z",
-    "updated": "2026-12-11T22:22:10Z",
-    "url": "https://arxiv.org/abs/2612.19448v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.19448v1",
-    "categories": [
-      "cs.CL",
-      "cs.AI",
-      "cs.CY"
-    ],
-    "analysis": {
-      "summary": "Harm classifiers are machine learning models used to detect harmful text.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-cl",
-        "cs-ai",
-        "cs-cy"
-      ],
-      "analyzed_at": "2026-12-15T16:08:45.513663+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-15T16:07:09.098176+00:00"
-  },
-  {
-    "id": "arxiv:2612.19294v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study",
-    "authors": [
-      "Boyang Yi",
-      "Ningning Xu"
-    ],
-    "abstract": "Large language models are increasingly used to rewrite code inside compilers, where flawed rewrites still compile while silently altering program behavior. Pairing the model with a formal checker is meant to prevent this, yet we find that checker approval does not guarantee correctness. Examining LLM-VeriOpt, an LLVM optimizer that uses Alive2 both in its training reward and as its output gate, we show that on loops, approval and correctness quietly diverge. In the system's released benchmark outputs, 46 of 65 checker-approved loop rewrites (71%) fail a deeper check, and 32 produce wrong results when run; a factorial function, for example, returns 2 instead of 6. Regenerating the rewrites reproduces this failure. In practice, the flaw is invisible: under Alive2's default loop bound, which the system keeps, these errors raise no warning, and that bound looks best on every signal visible at verification time -- yielding the most approvals, the fastest checks, and no timeouts. Deeper checking blocks every error we found, provided undecided results count as rejections, but cuts approved loop optimizations from 65 to 16 of 99, revealing how much apparent performance came from shallow checking. Prompt injection proves the smaller risk here: hidden instructions push the model to replace 13 of 75 functions with return 0, all of them loop-free, yet the checker rejects all 13. Formal approval is only as strong as the check behind it and should be tested against real program behavior, especially when the same checker also rewards the model during training.",
-    "published": "2026-12-11T19:20:42Z",
-    "updated": "2026-12-11T19:20:42Z",
-    "url": "https://arxiv.org/abs/2612.19294v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.19294v1",
-    "categories": [
-      "cs.AI",
-      "cs.CR",
-      "cs.SE"
-    ],
-    "analysis": {
-      "summary": "Large language models are increasingly used to rewrite code inside compilers, where flawed rewrites still compile while silently altering program behavior.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-ai",
-        "cs-cr",
-        "cs-se"
-      ],
-      "analyzed_at": "2026-12-17T02:37:16.118563+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-15T16:07:09.098254+00:00"
   }
 ]

@@ -1,8 +1,192 @@
 # Security Paper Reader
 
-自动抓取并总结安全相关论文。更新时间：2026-12-29 12:18 Asia/Shanghai
+自动抓取并总结安全相关论文。更新时间：2026-12-30 10:52 Asia/Shanghai
 
 ## 今日论文
+
+### [Pathways to Harm from AI in Satellite Systems: An Interdisciplinary Analysis for AI Safety and Space Governance](https://arxiv.org/abs/2612.45622v1)
+
+**作者**：Alixandra Acker, Chloë Allen-Ede, Luke Chambers, Dona Chathuni Piumika Kuruppuaratchi, William E. Lippert, Yvan I. Russell, Olga Shkabura, Omar Sinno, et al.
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-28 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.45622v1)
+
+**摘要总结**：Artificial intelligence is entering satellite systems, from ground operations to on-board processing and orbital data centres, yet AI safety research and space governance have developed largely apart.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cy`
+
+---
+
+### [Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models](https://arxiv.org/abs/2612.45073v1)
+
+**作者**：Travis Lelle
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-28 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.45073v1)
+
+**摘要总结**：US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-ai` `cs-cl`
+
+---
+
+### [Forged Proprioception: Measurement-Forgery Prompt Injection in Vision-Language-Action Policies](https://arxiv.org/abs/2612.44514v1)
+
+**作者**：Itamar Eliakim, Yoni Birman
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-28 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.44514v1)
+
+**摘要总结**：Some vision-language-action (VLA) policies encode a robot's joint and gripper measurements in the same token sequence as the task instruction.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr`
+
+---
+
+### [Do Language Models Reassess Safety When the Task Changes?](https://arxiv.org/abs/2612.44404v1)
+
+**作者**：Jincheng Ying, Yinhao Xiao, Wenlin Li, Minghui Xu, Xiuzhen Cheng, Wencheng Yang
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-28 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.44404v1)
+
+**摘要总结**：Safety alignment trains large language models (LLMs) to refuse harmful requests while remaining useful on benign tasks.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-cy`
+
+---
+
+### [Agentic AI in System-on-Chip Design and Verification: A Survey](https://arxiv.org/abs/2612.44367v1)
+
+**作者**：Muhammed Kawser Ahmed, Forcha Peter, Zhaoqi Wang, Christophe Bobda
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-28 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.44367v1)
+
+**摘要总结**：Large language models (LLMs) can write hardware description code, but a single model response rarely meets the correctness, timing, and security requirements of a System-on-Chip (SoC).
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`eess-sy` `cs-cr` `eess-sp`
+
+---
+
+### [Evolutionary Red Teaming of Open-Weight Chat Models: Effects of the Judge, Query Budget, Prompt Format and Repeated Sampling](https://arxiv.org/abs/2612.44038v1)
+
+**作者**：Kamrul Hasan, Joyce Malicha
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-27 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.44038v1)
+
+**摘要总结**：The reported success of automated jailbreak attacks depends on choices that are rarely held fixed: the judge, the query budget, the prompt format, and the number of samples drawn.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-ai` `cs-cl`
+
+---
+
+### [CalIF: Semantic Steering for Prompt Injection Security with Probabilistic Guarantees](https://arxiv.org/abs/2612.43636v1)
+
+**作者**：Zedian Shao, Jehad Hussein, Teodora Baluta
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-27 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.43636v1)
+
+**摘要总结**：When following user instructions, large language models (LLMs) often process data from untrusted sources.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-ai` `cs-lg`
+
+---
+
+### [AraGuard: Culturally-Aware Arabic Safety Alignment Dataset and Guard Model](https://arxiv.org/abs/2612.43401v1)
+
+**作者**：Harethah Abu Shairah, Shahad Alghannam, Lama Alsaif, Zaid Alyafeai, Bernard Ghanem, Omar Knio, George Turkiyyah
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-27 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.43401v1)
+
+**摘要总结**：LLM based Guard Models are increasingly becoming a standard component for content moderation and text safety classification.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cl` `cs-ai`
+
+---
+
+### [Ignore Previous Scores: Measurement Error in Prompt-Injection and Jailbreak Evaluations of LLMs](https://arxiv.org/abs/2612.43355v1)
+
+**作者**：Mahyar Mahmoudi, Tieming Liu
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-27 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.43355v1)
+
+**摘要总结**：暂无
+
+**创新点**
+
+- 暂无
+
+**推荐理由**：暂无
+
+---
+
+### [Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making](https://arxiv.org/abs/2612.43316v1)
+
+**作者**：Naresh Tiwari
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-27 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.43316v1)
+
+**摘要总结**：暂无
+
+**创新点**
+
+- 暂无
+
+**推荐理由**：暂无
+
+---
 
 ### [Who Guards the Guardrail? Stress-Testing Step-Level Agent Monitors against Prompt Injection](https://arxiv.org/abs/2612.43005v1)
 
@@ -115,6 +299,22 @@
 **推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
 
 `cs-cr` `cs-ai` `cs-cv`
+
+---
+
+### [QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models](https://arxiv.org/abs/2612.40649v2)
+
+**作者**：Ziyang Dou, Ao Liu, Linjing Li, Haoran Ou, Beibei Li
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-24 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.40649v2)
+
+**摘要总结**：暂无
+
+**创新点**
+
+- 暂无
+
+**推荐理由**：暂无
 
 ---
 
@@ -1312,212 +1512,3 @@
 **推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
 
 `cs-cr` `cs-ai` `cs-cv`
-
----
-
-### [Evidence-Bound Is Not Evidence-Sufficient: Quote-Gated Findings and In-Code Scope Enforcement in an LLM Security-Testing Agent](https://arxiv.org/abs/2612.23195v1)
-
-**作者**：Juhani Merilehto
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-14 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.23195v1)
-
-**摘要总结**：Agents built on large language models (LLMs) now run security tools against live systems.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cr` `cs-ai`
-
----
-
-### [Benchmarking hosted and local System One models on regulated and sensitive text](https://arxiv.org/abs/2612.22646v1)
-
-**作者**：Shaman Narayanasamy
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-14 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.22646v1)
-
-**摘要总结**：System One models (SOMs) answer a question about a piece of text with a typed answer, such as yes or no, a class label and/or a probability, in a single call.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-ai` `cs-cl`
-
----
-
-### [Gradient-Guided Smoothing for LLM Safety Defense](https://arxiv.org/abs/2612.22423v1)
-
-**作者**：Yuxuan Gu, Xiaocheng Feng, Kun Zhu, Lunjun Liu, Zhihao Yao, Lei Huang, Weihong Zhong, Bing Qin
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-14 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.22423v1)
-
-**摘要总结**：Large language models remain susceptible to jailbreak attacks, despite extensive safety alignment.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cl` `cs-ai`
-
----
-
-### [Understanding External Input Surfaces in Agentic Systems: A Taint-Guided Study of OpenClaw](https://arxiv.org/abs/2612.23098v1)
-
-**作者**：Chijin Zhou, Quan Zhang, Gwihwan Go, Juanen Li, Yuanyuan Yuan, Yu Jiang, Geguang Pu, Bin Gu
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-14 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.23098v1)
-
-**摘要总结**：Agentic systems are reshaping human-computer interaction by allowing users to specify goals in natural language while the system plans and acts across tools, applications, and resources.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cr`
-
----
-
-### [Be Careful What LLM Agents Automate in HPC Scientific Workflows](https://arxiv.org/abs/2612.21307v1)
-
-**作者**：Qinrun Dai, Chien-Wei Huang, Ruitong Liu, Guanhong Tao, Yueqi Chen
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-14 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.21307v1)
-
-**摘要总结**：Domain scientists increasingly use large language model (LLM) agents on High Performance Computing (HPC) systems to automate research tasks under their own accounts, yet the security implications remain unclear.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cr`
-
----
-
-### [Aspirational Safety: Appraising OpenAI's Safety Case for Frontier AI Training](https://arxiv.org/abs/2612.20208v1)
-
-**作者**：Ibrahim Habli, Shaun Feakins, Laura Fearnley, John McDermid, Ana MacIntosh, Phillip Morgan
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-12 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.20208v1)
-
-**摘要总结**：Frontier AI safety cases are moving from sketches to practice.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-ai` `cs-cy`
-
----
-
-### [AI Agent Governance with Formal Verification](https://arxiv.org/abs/2612.19882v1)
-
-**作者**：Jie-Jing Shao, Xiao-Wen Yang, Tao Han, Lan-Zhe Guo, Haiyan Yin
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-12 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.19882v1)
-
-**摘要总结**：Institutions deploying AI agents built on large language models (LLMs) need assurance that their rules are followed.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-ai`
-
----
-
-### [Decision Models as Safety Judges for LLM Agents: An Empirical Study](https://arxiv.org/abs/2612.19660v1)
-
-**作者**：Yuchen Chen, Jiawei Shen, Yuan Xiao, Quanjun Zhang, Chunrong Fang, Zhenyu Chen
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-12 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.19660v1)
-
-**摘要总结**：Securing LLM agents requires accurate, low-latency safety judgments across user requests, external content, tool calls, multi-step actions, and final responses.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cr`
-
----
-
-### [Keep in mind: Can LLMs imagine object relations without speaking?](https://arxiv.org/abs/2612.19642v1)
-
-**作者**：Zhenru Lin, Jingyang Chen, Yifan Luo, Yang Yuan
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-12 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.19642v1)
-
-**摘要总结**：Humans can imagine relations among objects without verbalizing them, our working memory can hold three to four objects without verbal support.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cl`
-
----
-
-### [Disagreement in, Disagreement Out? Uneven Downstream Effects of Harm Classifier Differences](https://arxiv.org/abs/2612.19448v1)
-
-**作者**：Vyoma Raman, Aditya Vashistha, Angelina Wang
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-11 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.19448v1)
-
-**摘要总结**：Harm classifiers are machine learning models used to detect harmful text.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cl` `cs-ai` `cs-cy`
-
----
-
-### [Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study](https://arxiv.org/abs/2612.19294v1)
-
-**作者**：Boyang Yi, Ningning Xu
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-11 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.19294v1)
-
-**摘要总结**：Large language models are increasingly used to rewrite code inside compilers, where flawed rewrites still compile while silently altering program behavior.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-ai` `cs-cr` `cs-se`
