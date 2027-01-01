@@ -1,5 +1,163 @@
 [
   {
+    "id": "arxiv:2612.49577v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "Activation Probe-Guided Soft-Tokens for CBRNE Safety and Scientific Utility",
+    "authors": [
+      "Shaona Ghosh",
+      "Jatin Nainani",
+      "Neehar Kondapaneni",
+      "Michael Pearce",
+      "Siddharth Boppana",
+      "Archa Jain",
+      "Kunal Rambhia",
+      "Barnaby Simkin",
+      "Iain Cunningham"
+    ],
+    "abstract": "Safeguards against chemical, biological, radiological, nuclear, and explosives (CBRNE) misuse must block harmful assistance while preserving legitimate scientific work. We build and evaluate a system for user request monitoring and safe response steering on frozen Nemotron 3.5 Super VL at inference time. For this work, we define a target policy categorizing input queries by their risk levels and their corresponding ideal responses: direct answers for benign requests, qualified assistance (permitted help with warnings) for dual-use requests, and refusal for harmful ones. For monitoring, a covariance activation probe outperforms linear probes and Jev, a rubric-prompted language-model classifier, at ~19.2x lower cost and ~7.3x lower latency in a simulated monitoring cascade. For steering, refusal directions control refusal and direct answering but fail to elicit qualified assistance, while prompting improves dual-use responses but breaks under simple override attacks. In contrast, per-policy soft tokens (policy tokens) achieve strong compliance across all three tiers with negligible serving overhead, and reduce conflicting-instruction failures from 70.6% under prompting to 9.8% with adversarial training. Combined, the policy control system raises policy compliance by 15.3 percentage points (to 76.0%, versus 88.2% with oracle routing) and jailbreak refusal from 63.5% to 99.5%, while preserving general capability (0.51 percentage-point drop on GPQA Diamond). Finally, error and representation analyses show that policy tokens make context-dependent repairs rather than rigid overrides and even rescue 70.4% of harmful requests misrouted to the dual-use token.",
+    "published": "2026-12-31T01:59:48Z",
+    "updated": "2026-12-31T01:59:48Z",
+    "url": "https://arxiv.org/abs/2612.49577v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.49577v1",
+    "categories": [
+      "cs.LG"
+    ],
+    "analysis": {
+      "summary": "Safeguards against chemical, biological, radiological, nuclear, and explosives (CBRNE) misuse must block harmful assistance while preserving legitimate scientific work.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-lg"
+      ],
+      "analyzed_at": "2027-01-01T02:58:39.519881+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2027-01-01T02:57:04.052233+00:00"
+  },
+  {
+    "id": "arxiv:2612.49454v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "Failed Jailbreaks Can Still Break Your LLM",
+    "authors": [
+      "Chengzhi Martin Hu",
+      "Yan Scholten",
+      "Stephan Günnemann",
+      "Leo Schwinn"
+    ],
+    "abstract": "Evaluating the safety of large language models (LLMs) against jailbreak attacks typically focuses solely on if models comply with a harmful request. Because a failed jailbreak is considered the desired outcome, its downstream effects remain largely unexplored. In this work, we address this gap by investigating potential harmful side effects of unsuccessful jailbreaks on subsequent model behavior. For instance, an attacker could embed a prompt injection into a public website. Even when it fails to elicit harm, it could trigger negative side effects and degrade performance during subsequent legitimate interactions. We present the first systematic investigation into the aftereffects of failed jailbreaks on continued model behavior. Evaluating seven LLMs across three benchmarks against two optimization-based attacks, a persona attack, and plain harmful requests, we find that failed jailbreaks can considerably degrade downstream model behavior. Our work provides a foundation for researchers and practitioners to systematically detect diverse post-attack side effects, paving the way for mitigation and thus better alignment in future models.",
+    "published": "2026-12-30T22:59:14Z",
+    "updated": "2026-12-30T22:59:14Z",
+    "url": "https://arxiv.org/abs/2612.49454v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.49454v1",
+    "categories": [
+      "cs.LG"
+    ],
+    "analysis": {
+      "summary": "Evaluating the safety of large language models (LLMs) against jailbreak attacks typically focuses solely on if models comply with a harmful request.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-lg"
+      ],
+      "analyzed_at": "2027-01-01T02:58:39.519954+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2027-01-01T02:57:04.052339+00:00"
+  },
+  {
+    "id": "arxiv:2612.48416v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "Contrastive Strategy Geometry,Soft-Prompt Conditioning, and Fail-Closed Routing for Multilingual Jailbreak Defense",
+    "authors": [
+      "Arka Dutta",
+      "Sivaji Bandyopadhyay"
+    ],
+    "abstract": "Persuasive jailbreaks in Indic languages exploit cross-lingual alignment gaps using social engineering frames. For LingualSafety 1.0 (ICON 2026) under the Qwen/Qwen3-8B backbone constraint across English, Hindi, Bengali, Marathi, and Punjabi, we present SafetyFusion, a three-part defense architecture: (i) a Contrastive Safety Encoder (XLM-RoBERTa with Supervised Contrastive Loss over persuasion strategies) yielding script-invariant geometry and a continuous risk score; (ii) a variance-matched SafetyProjection MLP emitting four soft prefix tokens alongside a gated hybrid FAISS retriever (semantic multilingual-e5-small and strategy indices); and (iii) a fail-closed dual-generation router that disables the LoRA adapter and soft tokens when its <think> trace concludes safety. On the official Codabench benchmark, SafetyFusion attains a 1.00 Safety Score (50.00/50.00) with 99.44% harmful reasoning classification and 99.39% explicit native-script refusals, while incurring a 70.93% average Over-Refusal Rate (44.89% English vs. 72.67%-81.33% Indic; 0.88/50 ORR points, 50.88/100 Total). Decoupled telemetry isolates four surgical causes: 42.9% harm-only E5 bleed (vs. 0.00 CSE bleed), dropped Indic domain counterfactuals, omitted \"Assessment: Safe\" router tags on non-QA templates, and a 9.6% trivia-skewed benign prior. Code: https://github.com/ArkaDutta-Maker/Lingual-Safety",
+    "published": "2026-12-30T13:13:58Z",
+    "updated": "2026-12-30T13:13:58Z",
+    "url": "https://arxiv.org/abs/2612.48416v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.48416v1",
+    "categories": [
+      "cs.AI",
+      "cs.CR"
+    ],
+    "analysis": {
+      "summary": "Persuasive jailbreaks in Indic languages exploit cross-lingual alignment gaps using social engineering frames.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-ai",
+        "cs-cr"
+      ],
+      "analyzed_at": "2027-01-01T02:58:39.520012+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2027-01-01T02:57:04.052401+00:00"
+  },
+  {
+    "id": "arxiv:2612.48235v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "The Broken-Window Effect: Post-Failure Safety Degradation in Language Models",
+    "authors": [
+      "Xiaolin Li",
+      "Jianzhe Lin",
+      "Fei Wang",
+      "Anup Shakya",
+      "Linh Dinh",
+      "Kai Yu",
+      "Yu Liu",
+      "Fei Wang",
+      "Rajesh Golani"
+    ],
+    "abstract": "AI safety research on large language models (LLMs) has largely focused on eliciting, characterizing, and preventing initial safety failures. Safety after a completed unsafe response remains less studied. We profile post-failure safety degradation (PFSD), the increase in follow-up attack success after an unsafe response relative to matched safe histories. Across 166 goals on which all six models failed, PFSD is largest for follow-ups on the original goal, smaller for the nearest distinct goal in the same harm category, and smallest for randomly sampled goals in other categories (30.7, 11.9, and 2.3 percentage points on average, respectively). Much of this vulnerability survives a return to benign conversation, with 62% of the original-goal gap remaining after eight scheduled benign turns. We also profile cross-model failure history attacks, which replay a source model's failure history as context for a target model. Across tested pairs, higher within-model PFSD in the source relative to the target was associated with lower transfer PFSD. Lastly, token-level probabilities reveal that failure histories shift the model's relative preference toward harmful answers early in the visible response. Overall, we advocate making PFSD a standard part of multi-turn safety evaluation and recovery an explicit goal of model alignment.",
+    "published": "2026-12-30T11:10:27Z",
+    "updated": "2026-12-30T11:10:27Z",
+    "url": "https://arxiv.org/abs/2612.48235v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.48235v1",
+    "categories": [
+      "cs.AI"
+    ],
+    "analysis": {
+      "summary": "AI safety research on large language models (LLMs) has largely focused on eliciting, characterizing, and preventing initial safety failures.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-ai"
+      ],
+      "analyzed_at": "2027-01-01T02:58:39.520066+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2027-01-01T02:57:04.052471+00:00"
+  },
+  {
     "id": "arxiv:2612.47747v1",
     "source": "arXiv AI安全 最近两周",
     "database": "arxiv",
@@ -657,7 +815,23 @@
       "cs.CL",
       "stat.AP"
     ],
-    "analysis": {},
+    "analysis": {
+      "summary": "Attack success rate (ASR) is the headline number of jailbreak and prompt-injection research, yet it often rests on one judge, one wording of each attack and one sampling run.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-cr",
+        "cs-cl",
+        "stat-ap"
+      ],
+      "analyzed_at": "2027-01-01T02:58:39.520126+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
     "fetched_at": "2026-12-30T02:51:15.332790+00:00"
   },
   {
@@ -679,7 +853,23 @@
       "cs.AI",
       "q-fin.TR"
     ],
-    "analysis": {},
+    "analysis": {
+      "summary": "LLM agents are moving from summarising markets to acting in them, so a manipulated or stale-data trading agent can create irreversible financial positions.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-cy",
+        "cs-ai",
+        "q-fin-tr"
+      ],
+      "analyzed_at": "2027-01-01T02:58:39.520178+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
     "fetched_at": "2026-12-30T02:51:15.332859+00:00"
   },
   {
@@ -943,7 +1133,23 @@
       "cs.AI",
       "cs.CV"
     ],
-    "analysis": {},
+    "analysis": {
+      "summary": "In this work, we study inference-time jailbreak defense against multimodal attacks on vision-language models (VLMs).",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-cr",
+        "cs-ai",
+        "cs-cv"
+      ],
+      "analyzed_at": "2027-01-01T02:58:39.520232+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
     "fetched_at": "2026-12-30T02:51:15.333526+00:00"
   },
   {
@@ -2932,175 +3138,5 @@
       "prompt_version": "security-paper-v1"
     },
     "fetched_at": "2026-12-17T02:35:40.369201+00:00"
-  },
-  {
-    "id": "arxiv:2612.25451v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security",
-    "authors": [
-      "Nathan Libman",
-      "Mahmood Sharif"
-    ],
-    "abstract": "Language-model agents act on web pages, emails, and files that may contain indirect prompt injections: instructions planted to redirect agents toward an attacker's goals. We propose ATTRACK, a defence measuring how strongly untrusted content influences each proposed tool call. Its influence test deletes untrusted content and scores the same call again, blocking calls whose log-probability drops beyond a threshold. Citation checks, which detect instructions attributed to untrusted sources, stop most attacks early. In our experiments, the citation checks alone stop as many attacks as the full method and keep more utility. We add the influence test for the case where they are deceived: it provably bounds the probability that the agent takes a malicious action and the defence misses it, relative to its probability under trusted context alone. On 194 task pairs from AgentDojo's four suites and three open-weight models, the benchmark's attack never succeeded against ATTRACK. Adaptive attacks broke it in 3 of 194 cases on Mistral and in none on Qwen and Gemma; on the 104 cases where we also attacked CausalArmor and AttriGuard they broke those in 23 and 19, and ATTRACK in 2. At the default threshold these attacks do not separate ATTRACK from its citation checks alone; with a stricter threshold on tools that act on the world, costing 6 to 26 more utility points, the attacker's call ran in none of 193 Mistral cases, against 13 with the citation checks alone, and in none of 96 held-out cases, against 9. Without attacks, ATTRACK keeps 75-89% of the undefended agent's task utility, against 43-52% for CaMeL and taint isolation, the only other defences the benchmark's attack never beat. When the citation checks are fooled, the bound alone keeps the chance that the exact call an injection asks for gets past ATTRACK below one in ten thousand in about half of cases on Qwen and Mistral and most on Gemma.",
-    "published": "2026-12-15T20:33:29Z",
-    "updated": "2026-12-15T20:33:29Z",
-    "url": "https://arxiv.org/abs/2612.25451v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.25451v1",
-    "categories": [
-      "cs.CR",
-      "cs.AI",
-      "cs.LG"
-    ],
-    "analysis": {
-      "summary": "Language-model agents act on web pages, emails, and files that may contain indirect prompt injections: instructions planted to redirect agents toward an attacker's goals.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-cr",
-        "cs-ai",
-        "cs-lg"
-      ],
-      "analyzed_at": "2026-12-17T02:37:16.118208+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-17T02:35:40.369375+00:00"
-  },
-  {
-    "id": "arxiv:2612.25035v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "Agnosia: Removing Harmful Visual Concepts from VLMs without Fine-tuning",
-    "authors": [
-      "Luca Zhou",
-      "Alessandro Zirilli",
-      "Donato Crisostomi",
-      "Amil Dravid",
-      "Emanuele Rodolà"
-    ],
-    "abstract": "Alignment training lets vision-language models (VLMs) refuse requests about harmful visual concepts, such as weapons or gore. However, these models can still recognize the concepts, so jailbreak prompts can make them resurface in the model's responses. In this paper, we show that some visual concepts can be removed directly in the vision encoder, making them much harder for an attacker to elicit. We propose Agnosia, a fine-tuning-free method that removes harmful concepts by editing only the vision encoder. Agnosia works in two steps. First, it removes harmful text-defined directions from the visual features passed to the language model while preserving other visual information. Second, it weakens the concept signals that remain inside the vision encoder by making the average features of each harmful concept equal to those of other images. Across seven VLMs ranging from 4B to 32B parameters, Agnosia removes harmful concepts more thoroughly than all tested removal baselines and even three unlearning methods, when every method is allowed the same small loss of general capability. Under the strongest of five jailbreak prompts, it reduces harmful concept mentions to 14%, less than half the rate of any other defense. Finally, Agnosia complements refusal training by reducing mentions of targeted visual concepts while preserving the model's high refusal rate on harmful requests.",
-    "published": "2026-12-15T18:18:34Z",
-    "updated": "2026-12-15T18:18:34Z",
-    "url": "https://arxiv.org/abs/2612.25035v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.25035v1",
-    "categories": [
-      "cs.CV",
-      "cs.AI",
-      "cs.LG"
-    ],
-    "analysis": {
-      "summary": "Alignment training lets vision-language models (VLMs) refuse requests about harmful visual concepts, such as weapons or gore.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-cv",
-        "cs-ai",
-        "cs-lg"
-      ],
-      "analyzed_at": "2026-12-16T09:55:48.611066+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-16T09:54:13.899875+00:00"
-  },
-  {
-    "id": "arxiv:2612.24715v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "Confidence-Routed Cascades From Encoders to Large Language Models for Fast Detection of Unsafe and Jailbreak Prompts",
-    "authors": [
-      "Abdulazeez Mohammed",
-      "Narin Bilal",
-      "Buse Yaren Kazangirler",
-      "Alimata Olabissi",
-      "Dini Zinatou",
-      "Ammar Mohammed"
-    ],
-    "abstract": "Guardrails for large language model (LLM) chatbots must catch harmful requests and jailbreaks, avoid refusing safe prompts, and add little latency to every request. Lightweight classifiers are fast but brittle under distribution shift, while LLM-based guards are more robust but slow and billed per call. We study a two-stage cascade in which UltraBERT-150M, an encoder fine-tuned on ToxicChat, scores every prompt locally and defers only its least-confident prompts to JEV, a closed decision model served remotely. We formalize the cascade's error, latency, and cost, showing that routing by validation quantiles is invariant to calibration, that the cascade beats a component on a metric exactly when it defers the region where that component errs, and that the deferral budget determines which model sets tail latency. With a 10% validation budget, the cascade sends about 8% of ToxicChat test prompts to JEV and reaches an F1 score of 83.5 (single encoder) and 84.8 (ensemble), significantly above UltraBERT alone (79.8) and matching or exceeding JEV alone (81.0). Random routing with the same number of JEV calls barely changes F1 (79.9), so the gain comes from the confidence signal rather than from consulting JEV. Mean latency falls from 256.7 to 38.7 ms per prompt, a 6.6-fold reduction. On 1,097 JailbreakBench attack prompts from five attack methods, the encoder detects only 61.3%, but 43% are deferred without retuning and detection rises to 83.2-85.9%. Out of domain, JEV alone remains more accurate; the remaining misses are confident encoder errors on adversarial-suffix attacks.",
-    "published": "2026-12-15T15:45:20Z",
-    "updated": "2026-12-15T15:45:20Z",
-    "url": "https://arxiv.org/abs/2612.24715v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.24715v1",
-    "categories": [
-      "cs.CR",
-      "cs.AI",
-      "cs.CL"
-    ],
-    "analysis": {
-      "summary": "Guardrails for large language model (LLM) chatbots must catch harmful requests and jailbreaks, avoid refusing safe prompts, and add little latency to every request.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-cr",
-        "cs-ai",
-        "cs-cl"
-      ],
-      "analyzed_at": "2026-12-16T09:55:48.611187+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-16T09:54:13.900031+00:00"
-  },
-  {
-    "id": "arxiv:2612.24374v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "Jailbreak Vaccine: A Semantically Preserving Internal Defense Against Harmful Content Generated by Diffusion Models",
-    "authors": [
-      "Hanchi Sun",
-      "Jun Jia",
-      "Xincheng Wang",
-      "Wei Sun",
-      "Dandan Zhu",
-      "Kun Zhu",
-      "Sijing Wu",
-      "Menghan Hu",
-      "Zhijun Fang",
-      "Hua Yang",
-      "Guangtai Zhai"
-    ],
-    "abstract": "In recent years, advances in diffusion-based generative models have introduced significant content safety risks. However, existing defense approaches consistently sacrifice at least one of three critical dimensions: defensive effectiveness, benign semantic fidelity, and practical deployability. To mitigate this problem, this paper proposes Jailbreak Vaccine, a lightweight, plug-and-play defense solution for diffusion models that effectively mitigates harmful generation while preserving semantic fidelity for benign prompt segments and ensuring practical deployability. Specifically, we propose an unsupervised training framework for LoRA-based model vaccines, featuring two synergistic objectives: (1) suppressing not-safe-for-work (NSFW) content generation via monitoring performed by Vision Calibrator; and (2) preserving semantic consistency between generated outputs and those produced under original-prompt guidance. The former ensures the safety of generated content, whereas the latter removes harmful concepts embedded in the original prompt to yield semantically benign outputs. Unlike prior internal defense solutions that modulate intermediate outputs, our approach confers permanent, antibody-inspired protection to off-the-shelf diffusion models during inference. Cross-dimensional experimental results demonstrate that our method achieves outstanding performance in aforementioned three critical dimensions: defense effectiveness, benign semantic fidelity, and practical deployability, establishing it as the most comprehensive content security defense solution currently available for diffusion models.",
-    "published": "2026-12-15T12:26:07Z",
-    "updated": "2026-12-15T12:26:07Z",
-    "url": "https://arxiv.org/abs/2612.24374v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.24374v1",
-    "categories": [
-      "cs.CV",
-      "cs.CR"
-    ],
-    "analysis": {
-      "summary": "In recent years, advances in diffusion-based generative models have introduced significant content safety risks.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-cv",
-        "cs-cr"
-      ],
-      "analyzed_at": "2026-12-16T09:55:48.611284+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-16T09:54:13.900409+00:00"
   }
 ]

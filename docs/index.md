@@ -1,8 +1,84 @@
 # Security Paper Reader
 
-自动抓取并总结安全相关论文。更新时间：2026-12-31 10:53 Asia/Shanghai
+自动抓取并总结安全相关论文。更新时间：2027-01-01 10:58 Asia/Shanghai
 
 ## 今日论文
+
+### [Activation Probe-Guided Soft-Tokens for CBRNE Safety and Scientific Utility](https://arxiv.org/abs/2612.49577v1)
+
+**作者**：Shaona Ghosh, Jatin Nainani, Neehar Kondapaneni, Michael Pearce, Siddharth Boppana, Archa Jain, Kunal Rambhia, Barnaby Simkin, et al.
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-31 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.49577v1)
+
+**摘要总结**：Safeguards against chemical, biological, radiological, nuclear, and explosives (CBRNE) misuse must block harmful assistance while preserving legitimate scientific work.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-lg`
+
+---
+
+### [Failed Jailbreaks Can Still Break Your LLM](https://arxiv.org/abs/2612.49454v1)
+
+**作者**：Chengzhi Martin Hu, Yan Scholten, Stephan Günnemann, Leo Schwinn
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-30 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.49454v1)
+
+**摘要总结**：Evaluating the safety of large language models (LLMs) against jailbreak attacks typically focuses solely on if models comply with a harmful request.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-lg`
+
+---
+
+### [Contrastive Strategy Geometry,Soft-Prompt Conditioning, and Fail-Closed Routing for Multilingual Jailbreak Defense](https://arxiv.org/abs/2612.48416v1)
+
+**作者**：Arka Dutta, Sivaji Bandyopadhyay
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-30 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.48416v1)
+
+**摘要总结**：Persuasive jailbreaks in Indic languages exploit cross-lingual alignment gaps using social engineering frames.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-ai` `cs-cr`
+
+---
+
+### [The Broken-Window Effect: Post-Failure Safety Degradation in Language Models](https://arxiv.org/abs/2612.48235v1)
+
+**作者**：Xiaolin Li, Jianzhe Lin, Fei Wang, Anup Shakya, Linh Dinh, Kai Yu, Yu Liu, Fei Wang, et al.
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-30 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.48235v1)
+
+**摘要总结**：AI safety research on large language models (LLMs) has largely focused on eliciting, characterizing, and preventing initial safety failures.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-ai`
+
+---
 
 ### [Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems](https://arxiv.org/abs/2612.47747v1)
 
@@ -314,13 +390,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-27 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.43355v1)
 
-**摘要总结**：暂无
+**摘要总结**：Attack success rate (ASR) is the headline number of jailbreak and prompt-injection research, yet it often rests on one judge, one wording of each attack and one sampling run.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-cl` `stat-ap`
 
 ---
 
@@ -330,13 +409,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-27 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.43316v1)
 
-**摘要总结**：暂无
+**摘要总结**：LLM agents are moving from summarising markets to acting in them, so a manipulated or stale-data trading agent can create irreversible financial positions.
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cy` `cs-ai` `q-fin-tr`
 
 ---
 
@@ -460,13 +542,16 @@
 
 **来源**：arxiv · AI安全 · **发布日期**：2026-12-24 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.40649v2)
 
-**摘要总结**：暂无
+**摘要总结**：In this work, we study inference-time jailbreak defense against multimodal attacks on vision-language models (VLMs).
 
 **创新点**
 
-- 暂无
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
 
-**推荐理由**：暂无
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-ai` `cs-cv`
 
 ---
 
@@ -1436,79 +1521,3 @@
 **推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
 
 `cs-cr` `cs-dc` `cs-lg`
-
----
-
-### [ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security](https://arxiv.org/abs/2612.25451v1)
-
-**作者**：Nathan Libman, Mahmood Sharif
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-15 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.25451v1)
-
-**摘要总结**：Language-model agents act on web pages, emails, and files that may contain indirect prompt injections: instructions planted to redirect agents toward an attacker's goals.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cr` `cs-ai` `cs-lg`
-
----
-
-### [Agnosia: Removing Harmful Visual Concepts from VLMs without Fine-tuning](https://arxiv.org/abs/2612.25035v1)
-
-**作者**：Luca Zhou, Alessandro Zirilli, Donato Crisostomi, Amil Dravid, Emanuele Rodolà
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-15 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.25035v1)
-
-**摘要总结**：Alignment training lets vision-language models (VLMs) refuse requests about harmful visual concepts, such as weapons or gore.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cv` `cs-ai` `cs-lg`
-
----
-
-### [Confidence-Routed Cascades From Encoders to Large Language Models for Fast Detection of Unsafe and Jailbreak Prompts](https://arxiv.org/abs/2612.24715v1)
-
-**作者**：Abdulazeez Mohammed, Narin Bilal, Buse Yaren Kazangirler, Alimata Olabissi, Dini Zinatou, Ammar Mohammed
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-15 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.24715v1)
-
-**摘要总结**：Guardrails for large language model (LLM) chatbots must catch harmful requests and jailbreaks, avoid refusing safe prompts, and add little latency to every request.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cr` `cs-ai` `cs-cl`
-
----
-
-### [Jailbreak Vaccine: A Semantically Preserving Internal Defense Against Harmful Content Generated by Diffusion Models](https://arxiv.org/abs/2612.24374v1)
-
-**作者**：Hanchi Sun, Jun Jia, Xincheng Wang, Wei Sun, Dandan Zhu, Kun Zhu, Sijing Wu, Menghan Hu, et al.
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-15 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.24374v1)
-
-**摘要总结**：In recent years, advances in diffusion-based generative models have introduced significant content safety risks.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cv` `cs-cr`
