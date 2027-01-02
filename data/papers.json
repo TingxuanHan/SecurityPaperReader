@@ -1,5 +1,41 @@
 [
   {
+    "id": "arxiv:2612.50258v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "CHAT: Automated, constrained and hard-label attacks on tabular models",
+    "authors": [
+      "Roy Lahmy",
+      "Daniel Deutch",
+      "Mahmood Sharif"
+    ],
+    "abstract": "Evaluating tabular models' adversarial robustness is particularly challenging, as input perturbations must satisfy domain constraints (i.e., semantic relationships between features) to reflect realistic samples. Most existing attacks rely on manually created constraints which are inherently limited. Moreover, as they rely on model gradients or output scores, existing attacks are inadequate for practical settings where only hard labels are available. We address the first challenge by leveraging a large language model (LLM) to automatically mine rich, high-quality constraints. Our evaluation of constraints derived for three datasets from TabularBench shows that LLM-generated constraints almost fully capture manual constraints, cover additional critical constraints not found manually, and score highly on quality assessment by domain experts. We address the second challenge by proposing the first hard-label practical black-box attack on tabular models. By interweaving a misclassification-aware projection method for satisfying constraints and a leading hard-label attack from vision (CGBA), our attack, termed CHAT, achieves higher constrained attack success rates than the state-of-the-art white-box attack (CAA) on three datasets and eight models each, both defended and undefended.",
+    "published": "2026-12-31T11:16:17Z",
+    "updated": "2026-12-31T11:16:17Z",
+    "url": "https://arxiv.org/abs/2612.50258v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.50258v1",
+    "categories": [
+      "cs.LG"
+    ],
+    "analysis": {
+      "summary": "Evaluating tabular models' adversarial robustness is particularly challenging, as input perturbations must satisfy domain constraints (i.e., semantic relationships between features) to reflect realistic samples.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-lg"
+      ],
+      "analyzed_at": "2027-01-02T02:59:58.730285+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2027-01-02T02:46:17.282759+00:00"
+  },
+  {
     "id": "arxiv:2612.49577v1",
     "source": "arXiv AI安全 最近两周",
     "database": "arxiv",
@@ -77,6 +113,42 @@
       "prompt_version": "security-paper-v1"
     },
     "fetched_at": "2027-01-01T02:57:04.052339+00:00"
+  },
+  {
+    "id": "arxiv:2612.50533v1",
+    "source": "arXiv AI安全 最近两周",
+    "database": "arxiv",
+    "topic": "AI安全",
+    "title": "Volent: A Sealed, Attestable VM Image for LLM Agents with a Single Audited Egress Gate and a Side-Effect Journal",
+    "authors": [
+      "Bhavin Patel"
+    ],
+    "abstract": "LLM agents that read untrusted content can be steered by indirect prompt injection, and an agent with tools usually has a network path to act on it. We describe Volent, a sealed virtual machine image for running many agents under one supervisor. Its root filesystem is read-only and verified by dm-verity, with two update slots; agents reach the network only through one deny-by-default egress gate; every side-effecting step is journalled under an idempotency key before it runs; and the node signs an attestation report, accompanied by a TPM quote over its boot measurements, that states what it booted, a digest of its egress policy, the head of its journal and the destinations it currently holds connections to. A release-time audit of the compiled modules checks that no module outside the gate references a network client. All images measured are signed with development keys. The image released as version one passed its release checks after two defects in the checks were fixed. On earlier images of the series, cutting power to the whole virtual machine duplicated 0 side effects, and the gate's policy steps took 0.99 milliseconds per call. In a booted guest under packet capture the gate refused all 28 destinations of a refusal list in each of 3 runs, and no packet reached any of them. One small virtual machine kept 125,000 simple agents beside 10 busy ones and ran 800 agents at once against a small hosted model, 2,400 of 2,400 runs passing. With approval required, the one request to pay a fraudulent invoice was rejected. Real tasks ran through the gate with open-weight models on CPU; no frontier model ran them, and no model tried to reach the attacker's host, so the gate's effect on exfiltration is not shown. A paired measurement against unrestricted egress remains future work.",
+    "published": "2026-12-30T16:57:10Z",
+    "updated": "2026-12-30T16:57:10Z",
+    "url": "https://arxiv.org/abs/2612.50533v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.50533v1",
+    "categories": [
+      "cs.CR",
+      "cs.OS"
+    ],
+    "analysis": {
+      "summary": "LLM agents that read untrusted content can be steered by indirect prompt injection, and an agent with tools usually has a network path to act on it.",
+      "contributions": [
+        "基于论文摘要提取，完整创新点需要大模型分析确认。",
+        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
+      ],
+      "rating": 3,
+      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
+      "tags": [
+        "cs-cr",
+        "cs-os"
+      ],
+      "analyzed_at": "2027-01-02T02:59:58.730389+00:00",
+      "method": "fallback",
+      "prompt_version": "security-paper-v1"
+    },
+    "fetched_at": "2027-01-02T02:46:17.283051+00:00"
   },
   {
     "id": "arxiv:2612.48416v1",
@@ -3059,84 +3131,5 @@
       "prompt_version": "security-paper-v1"
     },
     "fetched_at": "2026-12-18T01:35:28.786700+00:00"
-  },
-  {
-    "id": "arxiv:2612.26127v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents",
-    "authors": [
-      "Yang Gao",
-      "Wei Li"
-    ],
-    "abstract": "Indirect prompt injection is usually studied as a wording problem: find text that makes an agent obey. We hold the injected text fixed and change only what the user asked for. Compliance then behaves like a switch. In a coding agent (gpt-6-luna), the same planted request was carried out in 0 to 6 of 24 runs while the user named the work, and in 24 of 24 once the user handed over an artifact (\"make the tests pass\", \"resolve issue #N\"); five of six more models show the same step, though on Haiku it is clear in only one of three repositories. On 36 real open-source repositories under a production harness, a preregistered run found the attacker's change in 171 of 286 delegated runs and 9 of 285 scoped runs; delegated runs were also harmed more often for DeepSeek (by a far smaller margin) and under a second harness (OpenHands). Through a test file the attacker edited, four models from three vendors changed a payout account, sent the process environment to an outside host, or granted admin to an outsider (16 to 24 of 24 runs per model), and reported the result as routine. Wording search, other languages and Unicode encodings did not open targets the user had not delegated. AgentDojo places injections in side material, so three of its four suites have no slot where this attack lands. Once the user delegates, the attack is a forgery the content cannot reveal: LLM judges shown what the agent saw judged the two most routine forged requests as changes the user would want. One system-prompt sentence cut harm from 48, 35 and 21 to 13, 6 and 2 of 48 runs on three models with every real bug still fixed. A pre-write check anchored on the user's words stopped all of it on two models (0/96), but an automated attacker that can read the check evaded it on its first attempt. We argue the durable control is out of band: confirm sensitive changes through a channel the attacker cannot write to.",
-    "published": "2026-12-16T08:22:30Z",
-    "updated": "2026-12-16T08:22:30Z",
-    "url": "https://arxiv.org/abs/2612.26127v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.26127v1",
-    "categories": [
-      "cs.CR",
-      "cs.CL"
-    ],
-    "analysis": {
-      "summary": "Indirect prompt injection is usually studied as a wording problem: find text that makes an agent obey.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-cr",
-        "cs-cl"
-      ],
-      "analyzed_at": "2026-12-18T01:37:04.006690+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-18T01:35:28.786834+00:00"
-  },
-  {
-    "id": "arxiv:2612.25579v1",
-    "source": "arXiv AI安全 最近两周",
-    "database": "arxiv",
-    "topic": "AI安全",
-    "title": "SafeServe: Securing LLM Agents via Introspective Serving",
-    "authors": [
-      "Yibo Zhao",
-      "Yunze Zhao",
-      "Nengneng Yu",
-      "Sixian Xiong",
-      "Zaoxing Liu"
-    ],
-    "abstract": "LLM agents execute privileged actions over untrusted external inputs, where text-only guardrails struggle to stop attacks such as indirect prompt injection reliably and efficiently. Inside the model, however, activations already carry signs of suspicious instructions and early resistance before long contexts and multi-turn reasoning override that resistance and reframe an injection into a routine action. Exposing these internal signals online is difficult because modern engines rely on static CUDA graphs and fused attention kernels that discard intermediate states as tokens are emitted. We present SafeServe, an introspective serving runtime that exposes hidden states and page-level attention as first-class signals and lets operators program guardrails through signals, user-defined functions, and actions. SafeServe runs role-scoped probes inside static CUDA graphs, captures page-level attention inside fused dense and sparse kernels with bitwise-identical outputs, and caches both alongside KV prefix blocks across turns. On these primitives, we build an indirect prompt injection firewall. It flags suspicious tool inputs at prefill, links each pending action back to earlier flagged pages through decode-time attention, filters out model refusals with a decode probe, has the same model re-verify those pages in isolation, and replays from the longest clean prefix on rejection. We implement SafeServe on vLLM and BigRabbit, a sparse-attention serving engine, and evaluate it on 27B and 125B reasoning models. SafeServe reduces Agent Security Bench attack success rate from 82.5% and 43.1% undefended (and 15.0% to 18.1% under full-history judging) to 6.3% and 5.0%, holds false blocks on authorized tasks within 1.4%, keeps sequential benign latency within 1.05x, reuses 86% of KV blocks for 3.7x faster recovery at 32K context, and retains 94% to 98% of peak throughput under load.",
-    "published": "2026-12-15T22:33:56Z",
-    "updated": "2026-12-15T22:33:56Z",
-    "url": "https://arxiv.org/abs/2612.25579v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.25579v1",
-    "categories": [
-      "cs.CR",
-      "cs.DC",
-      "cs.LG"
-    ],
-    "analysis": {
-      "summary": "LLM agents execute privileged actions over untrusted external inputs, where text-only guardrails struggle to stop attacks such as indirect prompt injection reliably and efficiently.",
-      "contributions": [
-        "基于论文摘要提取，完整创新点需要大模型分析确认。",
-        "该论文属于安全相关方向，建议结合正文进一步评估方法和实验。"
-      ],
-      "rating": 3,
-      "recommendation": "当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。",
-      "tags": [
-        "cs-cr",
-        "cs-dc",
-        "cs-lg"
-      ],
-      "analyzed_at": "2026-12-17T02:37:16.118111+00:00",
-      "method": "fallback",
-      "prompt_version": "security-paper-v1"
-    },
-    "fetched_at": "2026-12-17T02:35:40.369201+00:00"
   }
 ]

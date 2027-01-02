@@ -1,8 +1,27 @@
 # Security Paper Reader
 
-自动抓取并总结安全相关论文。更新时间：2027-01-01 10:58 Asia/Shanghai
+自动抓取并总结安全相关论文。更新时间：2027-01-02 10:59 Asia/Shanghai
 
 ## 今日论文
+
+### [CHAT: Automated, constrained and hard-label attacks on tabular models](https://arxiv.org/abs/2612.50258v1)
+
+**作者**：Roy Lahmy, Daniel Deutch, Mahmood Sharif
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-31 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.50258v1)
+
+**摘要总结**：Evaluating tabular models' adversarial robustness is particularly challenging, as input perturbations must satisfy domain constraints (i.e., semantic relationships between features) to reflect realistic samples.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-lg`
+
+---
 
 ### [Activation Probe-Guided Soft-Tokens for CBRNE Safety and Scientific Utility](https://arxiv.org/abs/2612.49577v1)
 
@@ -39,6 +58,25 @@
 **推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
 
 `cs-lg`
+
+---
+
+### [Volent: A Sealed, Attestable VM Image for LLM Agents with a Single Audited Egress Gate and a Side-Effect Journal](https://arxiv.org/abs/2612.50533v1)
+
+**作者**：Bhavin Patel
+
+**来源**：arxiv · AI安全 · **发布日期**：2026-12-30 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.50533v1)
+
+**摘要总结**：LLM agents that read untrusted content can be steered by indirect prompt injection, and an agent with tools usually has a network path to act on it.
+
+**创新点**
+
+- 基于论文摘要提取，完整创新点需要大模型分析确认。
+- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
+
+**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
+
+`cs-cr` `cs-os`
 
 ---
 
@@ -1483,41 +1521,3 @@
 **推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
 
 `cs-ai` `cs-cr` `cs-lg`
-
----
-
-### [Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents](https://arxiv.org/abs/2612.26127v1)
-
-**作者**：Yang Gao, Wei Li
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-16 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.26127v1)
-
-**摘要总结**：Indirect prompt injection is usually studied as a wording problem: find text that makes an agent obey.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cr` `cs-cl`
-
----
-
-### [SafeServe: Securing LLM Agents via Introspective Serving](https://arxiv.org/abs/2612.25579v1)
-
-**作者**：Yibo Zhao, Yunze Zhao, Nengneng Yu, Sixian Xiong, Zaoxing Liu
-
-**来源**：arxiv · AI安全 · **发布日期**：2026-12-15 · **推荐**：★★★☆☆ · [PDF](https://arxiv.org/pdf/2612.25579v1)
-
-**摘要总结**：LLM agents execute privileged actions over untrusted external inputs, where text-only guardrails struggle to stop attacks such as indirect prompt injection reliably and efficiently.
-
-**创新点**
-
-- 基于论文摘要提取，完整创新点需要大模型分析确认。
-- 该论文属于安全相关方向，建议结合正文进一步评估方法和实验。
-
-**推荐理由**：当前为规则降级结果；配置 Codex 后会生成更准确的推荐理由。
-
-`cs-cr` `cs-dc` `cs-lg`
